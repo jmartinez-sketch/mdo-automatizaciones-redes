@@ -1,21 +1,24 @@
 const { seg, eo, ei, eio, lerp, TextFx } = kit;
 kit.scene('titulo', {
   init(kit) {
-    const M = window.MDO;
-    // La frase entera, en renglones fijos para que ninguno quede cortado de más.
-    const fuerte = ['Si tu empresa', 'vende menos que', 'el año pasado,'];
-    const suave = ['puede estar', 'pagando Ganancias', 'de más.'];
-    let h = '<div class="ground claro">' + M.anIso(kit) + '<div class="words" style="left:110px;top:470px;width:860px;gap:0px">';
-    fuerte.forEach((s) => { h += '<h1 class="line titulo-l" style="font-size:92px">' + s + '</h1>'; });
-    suave.forEach((s) => { h += '<h2 class="line line2 titulo-l" style="font-size:92px">' + s + '</h2>'; });
-    kit.stage.append(kit.h(h + '</div></div>'));
+    // El titular de la placa, con sus mismos cortes; ya se lee entero en el primer cuadro.
+    kit.stage.append(kit.h('<div class="ground">' +
+      '<div class="words titulo-w" style="left:110px;top:700px;width:860px;gap:0px">' +
+      '<p class="fecha titulo-vol" style="margin-bottom:30px">Impuestos · Ganancias</p>' +
+      '<h1 class="line titulo-l" style="font-size:76px">Anticipos de Ganancias</h1>' +
+      '<h2 class="line line2 titulo-l" style="font-size:76px">calculados sobre</h2>' +
+      '<h2 class="line line2 titulo-l" style="font-size:76px">un año que ya no existe.</h2></div>' +
+      '<div class="paper titulo-p" style="left:98px;top:1700px;width:884px;height:676px"></div></div>'));
     this.els = [...kit.stage.querySelectorAll('.titulo-l')];
-    this.iso = kit.stage.querySelector('.an-iso').style;
+    this.vol = kit.stage.querySelector('.titulo-vol').style;
+    this.w = kit.stage.querySelector('.titulo-w').style;
+    this.p = kit.stage.querySelector('.titulo-p').style;
   },
   render(t) {
-    // El titular ya se lee en el primer cuadro: entra desde antes de que empiece la escena.
-    this.els.forEach((el, i) => TextFx.fadeFromRight(el, t, -1.4 + i * 0.12, { stagger: 0.05, dur: 0.5, dx: 30 }));
-    if (t > 3.45) this.els.forEach((el, i) => TextFx.fadeOutLeft(el, t, 3.45 + i * 0.05));
-    this.iso.transform = 'scale(' + lerp(1, 1.03, eio(seg(t, 0, 4.2))).toFixed(4) + ')';
+    this.els.forEach((el, i) => TextFx.inOut(el, t, -1.4 + i * 0.12, 2.7 + i * 0.06, { stagger: 0.05, dur: 0.5, dx: 30 }));
+    this.vol.opacity = (eo(seg(t, -1.2, -0.6)) * (1 - ei(seg(t, 2.65, 3.05)))).toFixed(3);
+    this.w.transform = 'translateY(' + lerp(0, -14, seg(t, 0, 2.7)).toFixed(2) + 'px)';
+    // Al final asoma, desde abajo, el papel de la escena siguiente.
+    this.p.transform = 'translateY(' + lerp(260, 0, eio(seg(t, 2.85, 3.6))).toFixed(1) + 'px)';
   },
 });

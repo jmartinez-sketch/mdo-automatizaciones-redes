@@ -1,45 +1,48 @@
 const { seg, eo, ei, eio, lerp, TextFx } = kit;
 kit.scene('este-anio', {
   init(kit) {
-    const M = window.MDO, A = M.AN;
-    const fuerte = ['Este año la empresa', 'vende menos'];
-    const suave = ['y el impuesto', 'es más chico.'];
-    let h = '<div class="ground claro">' + M.anIso(kit) + '<div class="words" style="left:110px;top:300px;width:860px;gap:0px">';
-    fuerte.forEach((s) => { h += '<h2 class="line este-anio-l" style="font-size:76px">' + s + '</h2>'; });
-    suave.forEach((s) => { h += '<h2 class="line line2 este-anio-l" style="font-size:76px">' + s + '</h2>'; });
-    const nivel = M.anNivel();
-    h += '</div>' + M.anPila('este-anio-i', A.xi, A.ni, false) + M.anRotulo('este-anio-roti', A.xi, 'Anticipos pagados') +
-      M.anPila('este-anio-d', A.xd, A.nd, true) + M.anRotulo('este-anio-rotd', A.xd, 'Impuesto de este año') +
-      '<div class="an-nivel este-anio-n" style="left:' + (A.xi - 20) + 'px;top:' + nivel + 'px;width:' + (A.xd + A.w - A.xi + 40) + 'px"></div>' +
-      '<svg class="art" viewBox="0 0 1080 1920"><path class="ink-dark este-anio-f" style="stroke-width:6px" d="' + M.anFlecha() + '"/></svg>' +
-      '<div class="words este-anio-mas" style="left:' + (A.xd + 10) + 'px;top:' + (M.anTop(A.ni - 2) - 26) + 'px;width:300px;gap:0px">' +
-      '<p class="an-rot" style="font-size:52px">Pagado</p><p class="an-rot" style="font-size:52px">de más</p></div></div>';
-    kit.stage.append(kit.h(h));
-    this.iso = kit.stage.querySelector('.an-iso').style;
-    this.iso.transform = 'scale(1.03)';
+    const M = window.MDO;
+    // Tres frases cortas que se suman: las dos primeras en el segundo tono, la última fuerte.
+    kit.stage.append(kit.h('<div class="ground"><div class="cam este-anio-cam">' + M.dj(kit, 'este-anio') + '</div>' +
+      '<div class="words" style="left:110px;top:400px;width:860px;gap:0px">' +
+      '<h2 class="line line2 este-anio-l" style="font-size:80px">Las ventas bajan.</h2>' +
+      '<h2 class="line line2 este-anio-l" style="font-size:80px">El impuesto baja.</h2>' +
+      '<h2 class="line este-anio-l" style="font-size:80px">Los anticipos, no.</h2></div></div>'));
+    const q = (s) => kit.stage.querySelector('.este-anio-' + s);
+    this.cam = q('cam');
+    this.a0 = q('a0').style;
+    this.a1 = q('a1').style;
+    this.b0 = q('b0').style;
+    this.b1 = q('b1').style;
+    this.b3 = q('b3').style;
+    this.f0 = q('f0').style;
+    this.f1 = q('f1').style;
+    this.m = q('m').style;
     this.els = [...kit.stage.querySelectorAll('.este-anio-l')];
-    this.bd = [...kit.stage.querySelectorAll('.este-anio-d-bl')].map((e) => e.style);
-    this.raya = [...kit.stage.querySelectorAll('.este-anio-i-raya')].map((e) => e.style);
-    this.rotd = kit.stage.querySelector('.este-anio-rotd').style;
-    this.n = kit.stage.querySelector('.este-anio-n').style;
-    this.f = M.trazo(kit.stage.querySelector('.este-anio-f'));
-    this.mas = kit.stage.querySelector('.este-anio-mas').style;
+    ['copia', 'ok', 'b3'].forEach((s) => { q(s).style.opacity = 0; });
+    this.K = [Object.assign({ t: 0 }, M.CAM0), Object.assign({ t: 1.1 }, M.CAM1)];
   },
   render(t) {
-    const A = window.MDO.AN;
-    this.els.forEach((el, i) => TextFx.fadeFromRight(el, t, 0.05 + i * 0.15, { stagger: 0.05, dur: 0.5, dx: 28 }));
-    if (t > 5.7) this.els.forEach((el, i) => TextFx.fadeOutLeft(el, t, 5.7 + i * 0.05));
-    // La pila del impuesto de este año: más baja, de bloques huecos.
-    this.bd.forEach((s, i) => {
-      const p = eio(seg(t, 0.8 + i * 0.28, 1.15 + i * 0.28));
-      s.opacity = p.toFixed(3);
-      s.transform = 'translateY(' + lerp(-40, 0, p).toFixed(1) + 'px)';
-    });
-    this.rotd.opacity = eo(seg(t, 1.0, 1.5)).toFixed(3);
-    // La línea punteada marca hasta dónde corresponde pagar; lo de arriba, a la izquierda, sobra.
-    this.n.transform = 'scaleX(' + eio(seg(t, 2.5, 3.2)).toFixed(4) + ')';
-    this.raya.forEach((s, i) => { s.opacity = i < A.nd ? 0 : eio(seg(t, 3.3 + (i - A.nd) * 0.12, 3.8 + (i - A.nd) * 0.12)).toFixed(3); });
-    this.f(eio(seg(t, 4.0, 4.5)));
-    this.mas.opacity = eo(seg(t, 4.2, 4.7)).toFixed(3);
+    const M = window.MDO, D = M.DJ;
+    // La cámara se aleja y deja lugar arriba para el texto.
+    M.applyCam(this.cam, M.camAt(this.K, t, eio));
+    // El papel pasa de «Año pasado» a «Este año».
+    const f = eio(seg(t, 0.3, 0.9));
+    this.a0.transform = 'translateY(' + (-84 * f).toFixed(1) + 'px)';
+    this.a0.opacity = (1 - f).toFixed(3);
+    this.a1.transform = 'translateY(' + (84 * (1 - f)).toFixed(1) + 'px)';
+    this.a1.opacity = f.toFixed(3);
+    [1.0, 2.1, 3.3].forEach((a, i) => TextFx.fadeFromRight(this.els[i], t, a, { stagger: 0.07, dur: 0.5, dx: 28 }));
+    // Bajan las ventas y el impuesto; lo que medían queda punteado.
+    const v = eio(seg(t, 1.15, 1.85)), im = eio(seg(t, 2.25, 2.95));
+    this.b0.transform = 'scaleX(' + lerp(1, D.ventas[1] / D.ventas[0], v).toFixed(4) + ')';
+    this.f0.opacity = v.toFixed(3);
+    this.b1.transform = 'scaleX(' + lerp(1, D.imp[1] / D.imp[0], im).toFixed(4) + ')';
+    this.f1.opacity = im.toFixed(3);
+    // Los anticipos no se mueven: lo que pasa del impuesto de este año se marca «De más».
+    this.b3.opacity = eio(seg(t, 3.85, 4.35)).toFixed(3);
+    const m = eo(seg(t, 4.15, 4.65));
+    this.m.opacity = m.toFixed(3);
+    this.m.transform = 'translateY(' + lerp(10, 0, m).toFixed(1) + 'px)';
   },
 });

@@ -2,19 +2,21 @@ const { seg, eo, ei, eio, lerp, TextFx } = kit;
 kit.scene('firma', {
   init(kit) {
     const M = window.MDO;
-    kit.stage.append(kit.h('<div class="ground claro">' + M.anIso(kit) +
-      '<div class="firma-logo" style="position:absolute;left:250px;top:770px;width:580px;opacity:0">' + M.logo(kit, 'principal', true) + '</div>' +
-      '<div class="words" style="left:140px;top:1150px;width:800px;align-items:center">' +
-      '<p class="an-tag firma-t" style="font-size:46px">Impuestos nacionales</p></div></div>'));
-    this.iso = kit.stage.querySelector('.an-iso').style;
-    this.iso.transform = 'scale(1.035)';
-    this.logo = kit.stage.querySelector('.firma-logo').style;
-    this.t = kit.stage.querySelector('.firma-t');
+    kit.stage.append(kit.h('<div class="ground"><div class="firma-g" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 930px">' +
+      '<div class="firma-l" style="position:absolute;left:230px;top:770px;width:620px;transform-origin:50% 50%">' + M.logo(kit, 'principal', false) + '</div>' +
+      '<div class="words" style="left:140px;top:1090px;width:800px;align-items:center;text-align:center"><p class="vol firma-s" style="font-size:40px">Impuestos nacionales</p></div>' +
+      '<div class="firma-u" style="position:absolute;left:470px;top:1166px;width:140px;height:4px;background:var(--accent)"></div></div></div>'));
+    const q = (s) => kit.stage.querySelector('.firma-' + s);
+    this.g = q('g').style;
+    this.l = q('l').style;
+    this.s = q('s');
+    this.u = q('u').style;
   },
   render(t) {
-    const p = eo(seg(t, 0.15, 0.95));
-    this.logo.opacity = p.toFixed(3);
-    this.logo.transform = 'scale(' + lerp(0.96, 1, p).toFixed(4) + ')';
-    TextFx.fadeFromRight(this.t, t, 0.85, { stagger: 0.08, dur: 0.5, dx: 20 });
+    this.l.opacity = eo(seg(t, 0, 0.45)).toFixed(3);
+    this.l.transform = 'scale(' + lerp(0.86, 1, eo(seg(t, 0, 0.8))).toFixed(4) + ')';
+    TextFx.fadeFromRight(this.s, t, 0.5, { stagger: 0.1 });
+    this.u.transform = 'scaleX(' + eo(seg(t, 0.95, 1.45)).toFixed(4) + ')';
+    this.g.transform = 'scale(' + lerp(1, 1.015, seg(t, 0.8, 3.4)).toFixed(4) + ')';
   },
 });

@@ -1,47 +1,41 @@
 {
-  "v": 1,
-  "stage": "final",
-  "width": 1080,
-  "height": 1920,
-  "fps": 60,
-  "background": "#DCDEE2",
-  "look": "Sobre el degradé claro de la marca, una explicación de pizarrón: frases completas y grandes, y dos pilas de bloques rotuladas que se arman a la vista. A la izquierda, los anticipos que paga la empresa; a la derecha, el impuesto de este año, más bajo. Lo que sobra queda rayado y rotulado como pagado de más, y dos flechas muestran dónde se recupera: contra el IVA y contra los anticipos del año que viene. Cierra con lo que revisaría el estudio, con íconos del design system que se dibujan, y la firma. Un solo acento: el azul noche.",
-  "scenes": [
-    {
-      "id": "titulo",
-      "name": "El titular",
-      "dur": 4,
-      "desc": "Si tu empresa vende menos que el año pasado, puede estar pagando Ganancias de más: la frase completa, grande, sobre el claro."
-    },
-    {
-      "id": "anticipos",
-      "name": "Los anticipos",
-      "dur": 5.2,
-      "desc": "Los anticipos se calculan con el impuesto del año pasado: a la izquierda se apila un bloque por cada anticipo, rotulado «Anticipos pagados»."
-    },
-    {
-      "id": "este-anio",
-      "name": "El impuesto de este año",
-      "dur": 6.2,
-      "desc": "Este año la empresa vende menos y el impuesto es más chico: a la derecha se apila una pila más baja, «Impuesto de este año»; una línea punteada marca hasta dónde corresponde y los bloques de arriba de la izquierda quedan rayados: «Pagado de más»."
-    },
-    {
-      "id": "saldo",
-      "name": "El saldo a favor",
-      "dur": 5.4,
-      "desc": "Esa diferencia queda a favor: se recupera después, contra el IVA o contra los anticipos del año que viene, pero hoy sale de la caja. Se va la pila de la derecha y dos flechas salen de lo pagado de más hacia esos dos usos."
-    },
-    {
-      "id": "revisar",
-      "name": "Lo que revisaríamos",
-      "dur": 5.6,
-      "desc": "Dos íconos del design system se dibujan, cada uno con su control: cuánto da el impuesto real de este año y si corresponde reducir los anticipos que faltan."
-    },
-    {
-      "id": "firma",
-      "name": "Firma",
-      "dur": 3.6,
-      "desc": "El logo de MDO Consultores sobre el claro y el servicio: Impuestos nacionales."
-    }
-  ]
+ "v": 1,
+ "stage": "final",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60,
+ "background": "#06162D",
+ "look": "Un solo papel blanco sobre el azul noche, como una ficha: «Ganancias · Año pasado», con tres renglones (ventas, impuesto y anticipos). Los anticipos son una copia del impuesto del año pasado. Cuando el papel pasa a «Este año», las ventas y el impuesto se achican y dejan su fantasma punteado; los anticipos siguen alineados con el fantasma. Poco texto, todo alineado, un solo acento.",
+ "scenes": [
+  {
+   "id": "titulo",
+   "name": "El titular",
+   "dur": 3.6,
+   "desc": "Anticipos de Ganancias calculados sobre un año que ya no existe, como en la placa; al final asoma el papel."
+  },
+  {
+   "id": "anio-pasado",
+   "name": "El año pasado",
+   "dur": 5,
+   "desc": "Sube el papel «Ganancias · Año pasado»: crecen las ventas y el impuesto, y una copia del impuesto baja al renglón de los anticipos, con una guía que une los dos extremos."
+  },
+  {
+   "id": "este-anio",
+   "name": "Este año",
+   "dur": 6.6,
+   "desc": "El papel pasa a «Este año». Las ventas bajan, el impuesto baja y deja su fantasma; los anticipos, no: la parte que sobra se marca «De más»."
+  },
+  {
+   "id": "revisar",
+   "name": "Lo que haría el estudio",
+   "dur": 5.8,
+   "desc": "Revisaríamos si corresponde reducir los anticipos que faltan: lo de más se retira, los anticipos quedan alineados con el impuesto de este año y se dibuja el tilde."
+  },
+  {
+   "id": "firma",
+   "name": "Firma",
+   "dur": 3.4,
+   "desc": "El logo de MDO Consultores y el servicio: Impuestos nacionales."
+  }
+ ]
 }
