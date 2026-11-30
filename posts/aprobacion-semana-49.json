@@ -42,7 +42,7 @@
           "timezone": "America/Argentina/Buenos_Aires"
         },
         "media": [
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-02-2.png"
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/8a56fb564171b73b7f3f309503dd89615bb0944b/posts/2026-12-02-2.png"
         ],
         "mediaAltText": [
           "Sociedades: el 31 de diciembre de 2026 vence la moratoria de la IGJ para presentar estados contables atrasados con un único pago, sin importar cuántos ejercicios se deban (Resolución General IGJ 6/2026)."
@@ -152,9 +152,9 @@
           "timezone": "America/Argentina/Buenos_Aires"
         },
         "media": [
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-03-3-cover.png",
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-03-3-s1.png",
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-03-3-s2.png"
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/8a56fb564171b73b7f3f309503dd89615bb0944b/posts/2026-12-03-3-cover.png",
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/8a56fb564171b73b7f3f309503dd89615bb0944b/posts/2026-12-03-3-s1.png",
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/8a56fb564171b73b7f3f309503dd89615bb0944b/posts/2026-12-03-3-s2.png"
         ],
         "mediaAltText": [
           "Calendario impositivo de diciembre de 2026 para empresas: IVA, Ganancias de sociedades, Convenio Multilateral e Ingresos Brutos de CABA y Provincia de Buenos Aires.",
@@ -202,20 +202,20 @@
           "LABEL_2": "Si vende menos",
           "LABEL_2_ITEM_1": "El impuesto va a ser menor.",
           "LABEL_2_ITEM_2": "Lo pagado de más queda a favor.",
-          "LABEL_2_ITEM_3": "Es plata que la empresa no puede usar.",
+          "LABEL_2_ITEM_3": "La empresa adelanta plata de su caja.",
           "CIERRE": "Revisaríamos si corresponde reducir los anticipos que faltan."
         }
       ],
       "nota": "IVA, MiPyME y planificación (eje 3): los anticipos de Ganancias salen del impuesto del año anterior; si la empresa vende menos, lo pagado de más queda como saldo a favor. Tema del banco («Anticipos de más»). po-32, la comparativa, la menos reciente de las que encajan (po-24, po-25, po-34 y po-35 bloqueadas). Reel en Motion sobre el claro (casilleros, papeles e íconos: los 12 recursos del menú salieron en las últimas 4 semanas y éstos son los menos recientes, del 06/11, que no se publicó) con po-32 de respaldo.",
       "video": {
-        "archivo": "posts/2026-12-04-4.mp4",
-        "asset": "889060bfd06fb8a5defbb5cea59227d0",
+        "archivo": "posts/2026-12-04-4-v4.mp4",
+        "asset": "c7c38bb438e0261426dc10201f53b4b4",
         "motion": {
           "carpeta": "posts/2026-12-04-4-motion"
         }
       },
       "info": {
-        "text": "Si este año tu empresa vende menos que el anterior, puede estar pagando anticipos de Ganancias de más.\n\nLos anticipos se calculan con el impuesto del año pasado. Cuando las ventas o el margen bajan, el impuesto de este año va a ser menor, pero los anticipos siguen saliendo como si nada hubiera cambiado. La diferencia queda como saldo a favor en ARCA: plata que la empresa adelantó y no puede usar para operar.\n\nLo que revisaríamos: cuánto daría el impuesto de este año con los números reales, cuánto se lleva pagado a cuenta y si corresponde pedir la reducción de los anticipos que faltan.\n\n—\n\nRevisamos lo que tu empresa paga a cuenta de Ganancias. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\n#MDOConsultores #GestiónPyME #Ganancias #Impuestos #Empresas",
+        "text": "Si este año tu empresa vende menos que el anterior, puede estar pagando anticipos de Ganancias de más.\n\nLos anticipos se calculan con el impuesto del año pasado. Cuando las ventas o el margen bajan, el impuesto de este año va a ser menor, pero los anticipos siguen saliendo como si nada hubiera cambiado. La diferencia queda como saldo a favor en ARCA: se puede usar después contra otros impuestos, como el IVA, o contra los anticipos del año siguiente, pero mientras tanto es plata que la empresa adelantó de su caja.\n\nLo que revisaríamos: cuánto daría el impuesto de este año con los números reales, cuánto se lleva pagado a cuenta y si corresponde pedir la reducción de los anticipos que faltan.\n\n—\n\nRevisamos lo que tu empresa paga a cuenta de Ganancias. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\n#MDOConsultores #GestiónPyME #Ganancias #Impuestos #Empresas",
         "draft": true,
         "autoPublish": false,
         "providers": [
@@ -231,7 +231,7 @@
           "timezone": "America/Argentina/Buenos_Aires"
         },
         "media": [
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-04-4.mp4"
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/8a56fb564171b73b7f3f309503dd89615bb0944b/posts/2026-12-04-4-v4.mp4"
         ],
         "mediaAltText": [
           "Impuestos: los anticipos de Ganancias se calculan con el impuesto del año anterior; si este año la empresa vende menos, lo pagado de más queda como saldo a favor."
@@ -247,7 +247,7 @@
           "type": "REEL",
           "showReelOnFeed": true,
           "collaborators": [],
-          "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-04-4-portada.png"
+          "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/8a56fb564171b73b7f3f309503dd89615bb0944b/posts/2026-12-04-4-v4-portada.png"
         },
         "linkedinData": {
           "type": "post",

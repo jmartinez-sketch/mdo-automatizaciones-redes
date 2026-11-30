@@ -156,6 +156,12 @@
       "tema": "contenido",
       "regla": "Un saldo a favor no es plata perdida: el de Ganancias se puede usar contra el IVA o contra los anticipos del año siguiente. El problema es que la empresa adelanta plata de su caja. No escribir «plata que la empresa no puede usar» para un saldo que se compensa; sí vale para una devolución trabada.",
       "origen": "Juan, 30/11/2026: «los anticipos pagados de más sí se pueden usar. Se pueden usar contra IVA, se pueden usar contra los anticipos del año siguiente»."
+    },
+    {
+      "desde": "2026-11-30",
+      "tema": "video",
+      "regla": "Ni lección paso a paso ni acertijo: el video cuenta la idea con un objeto que cambia (en el de los anticipos, un papel que pasa de «Año pasado» a «Este año») y con frases cortas que se suman («Las ventas bajan. El impuesto baja. Los anticipos, no.»). Rótulos de una o dos palabras, no oraciones. Prolijo: un mismo margen para todo, dos o tres tamaños de letra, nada de rayados ni bloques pesados, y sin costuras entre piezas: mirar los cuadros a tamaño real antes de grabar. El film aprobado está en posts/2026-12-04-4-motion.",
+      "origen": "Juan, 30/11/2026, sobre la tercera versión del Reel de los anticipos: «desprolijo… tampoco te pedí que seas tan explícito… te pido que pienses». Aprobó la cuarta."
     }
   ],
   "decisiones": [
@@ -445,6 +451,20 @@
       "pieza": "Viernes 04/12 · segunda versión del Reel, la placa po-32 y el texto («plata que la empresa no puede usar»)",
       "decision": "regenerado",
       "motivo": "Juan: «los anticipos pagados de más sí se pueden usar. Se pueden usar contra IVA, se pueden usar contra los anticipos del año siguiente». Se corrigieron el video, la placa y el texto: queda a favor, se recupera después, pero hoy sale de la caja."
+    },
+    {
+      "fecha": "2026-11-30",
+      "semana": 49,
+      "pieza": "Viernes 04/12 · tercera versión del Reel (pilas de bloques rotuladas sobre el claro, frases completas y flechas)",
+      "decision": "regenerado",
+      "motivo": "Juan, por chat: «El video está desprolijo, tampoco te pedí que seas tan explícito, te pido que pienses cuando generás estos videos… fíjate hacer otra cosa». Se rehízo desde cero: un solo papel que cambia, tres frases cortas y todo alineado al mismo margen."
+    },
+    {
+      "fecha": "2026-11-30",
+      "semana": 49,
+      "pieza": "Viernes 04/12 · cuarta versión del Reel (el papel «Ganancias» que pasa de «Año pasado» a «Este año», con los fantasmas punteados de lo que medía)",
+      "decision": "aprobado",
+      "motivo": "Juan, por chat: «ok si te confirmo». Se cambió en el panel (video, placa y texto corregidos) para que lo apruebe ahí."
     }
   ]
 }
