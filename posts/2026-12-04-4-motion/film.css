@@ -1,0 +1,22 @@
+/* Clases de este film (Reel del viernes 04/12/2026, «Anticipos de Ganancias»). */
+.an-iso { position:absolute; left:-330px; top:250px; width:1600px; opacity:.07; transform-origin:540px 700px }
+/* Sobre el fondo claro, el segundo tono se oscurece para que se lea en el celular. */
+.ground.claro .line2 { color:color-mix(in srgb, var(--ground) 72%, var(--main)) }
+.an-tag { margin:0; font-family:"Chivo-700", var(--mono, ui-monospace, monospace); font-weight:700; font-size:44px; letter-spacing:.14em; text-transform:uppercase; color:var(--ground); white-space:nowrap }
+/* La declaración jurada del año pasado: renglones que se completan con barras, sin cifras. */
+.an-dj { left:110px; top:830px; width:840px; padding:52px 56px 30px }
+.an-dj .paper-hd { font-size:44px; letter-spacing:.16em; margin:0 0 14px; color:color-mix(in srgb, var(--ground) 62%, var(--second)) }
+.an-dj .row { padding:34px 0; align-items:center }
+.an-raya { display:block; height:26px; background:color-mix(in srgb, var(--ground) 24%, var(--second)); transform-origin:0 50%; transform:scaleX(0) }
+.an-raya.fuerte { height:44px; background:var(--ground) }
+/* Los anticipos: casilleros que se llenan; los de más, rayados. */
+.an-bx { border:3px solid color-mix(in srgb, var(--ground) 42%, transparent) }
+.an-in { position:absolute; inset:8px; display:block; background:var(--ground); transform-origin:50% 100%; transform:scaleY(0) }
+.an-in.mas { background:repeating-linear-gradient(135deg, var(--ground) 0 7px, transparent 7px 16px); transform:none; opacity:0 }
+/* El saldo a favor: un papel que recibe los anticipos de más. */
+.an-saldo { left:190px; top:1090px; width:700px; height:320px; padding:46px 52px }
+.an-saldo .paper-hd { font-size:44px; letter-spacing:.16em; color:color-mix(in srgb, var(--ground) 62%, var(--second)) }
+/* Lo que revisaríamos: un ícono que se dibuja y su renglón. */
+.an-fila { display:flex; align-items:center; gap:44px }
+.an-fila .icono { flex:none; color:var(--ground) }
+.an-fila p { margin:0; font-family:"OpenSans-700", var(--sans, system-ui, sans-serif); font-weight:700; font-size:62px; line-height:1.12; color:var(--ground) }
