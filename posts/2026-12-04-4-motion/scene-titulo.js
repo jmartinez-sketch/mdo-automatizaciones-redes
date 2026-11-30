@@ -15,7 +15,7 @@ kit.scene('titulo', {
   render(t) {
     // El titular ya se lee en el primer cuadro: entra desde antes de que empiece la escena.
     this.els.forEach((el, i) => TextFx.fadeFromRight(el, t, -1.4 + i * 0.12, { stagger: 0.05, dur: 0.5, dx: 30 }));
-    if (t > 3.6) this.els.forEach((el, i) => TextFx.fadeOutLeft(el, t, 3.6 + i * 0.05));
+    if (t > 3.45) this.els.forEach((el, i) => TextFx.fadeOutLeft(el, t, 3.45 + i * 0.05));
     this.iso.transform = 'scale(' + lerp(1, 1.03, eio(seg(t, 0, 4.2))).toFixed(4) + ')';
   },
 });

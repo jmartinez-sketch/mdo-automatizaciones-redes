@@ -28,7 +28,7 @@ kit.scene('este-anio', {
   render(t) {
     const A = window.MDO.AN;
     this.els.forEach((el, i) => TextFx.fadeFromRight(el, t, 0.05 + i * 0.15, { stagger: 0.05, dur: 0.5, dx: 28 }));
-    if (t > 5.9) this.els.forEach((el, i) => TextFx.fadeOutLeft(el, t, 5.9 + i * 0.05));
+    if (t > 5.7) this.els.forEach((el, i) => TextFx.fadeOutLeft(el, t, 5.7 + i * 0.05));
     // La pila del impuesto de este año: más baja, de bloques huecos.
     this.bd.forEach((s, i) => {
       const p = eio(seg(t, 0.8 + i * 0.28, 1.15 + i * 0.28));

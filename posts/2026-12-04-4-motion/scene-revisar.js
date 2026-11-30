@@ -18,14 +18,14 @@ kit.scene('revisar', {
     this.t = [...kit.stage.querySelectorAll('.revisar-t')];
   },
   render(t) {
-    const fuera = eio(seg(t, 5.25, 5.8));
+    const fuera = eio(seg(t, 5.05, 5.6));
     this.v.opacity = (eo(seg(t, 0.1, 0.6)) * (1 - fuera)).toFixed(3);
     this.dib.forEach((f, k) => {
       const a = 0.5 + k * 1.7;
       f(eio(seg(t, a, a + 0.8)));
       this.ic[k].opacity = (1 - fuera).toFixed(3);
       TextFx.fadeFromRight(this.t[k], t, a + 0.25, { stagger: 0.06, dur: 0.5, dx: 26 });
-      if (t > 5.25) TextFx.fadeOutLeft(this.t[k], t, 5.25 + k * 0.06);
+      if (t > 5.05) TextFx.fadeOutLeft(this.t[k], t, 5.05 + k * 0.06);
     });
   },
 });

@@ -144,6 +144,18 @@
       "tema": "diseño",
       "regla": "La noticia puede cambiar de fondo sin salir de la marca: papel (nv-15), mitad papel y mitad azul (nv-16), degradé claro con el isotipo (nv-17), foto completa (nv-18) y gris azulado (nv-19). Se usan para cortar el azul de la grilla. Un bloque o una caja de color dentro de la placa (la fecha en un recuadro azul sobre papel) no: Juan lo rechazó.",
       "origen": "Juan, 26 y 27/11/2026: pidió placas nuevas «en las que tal vez se diferencie un poco el tema del fondo» y de la segunda tanda aprobó cuatro de cinco."
+    },
+    {
+      "desde": "2026-11-30",
+      "tema": "video",
+      "regla": "El video se tiene que entender sin leer el posteo: frases completas con sujeto («la empresa…»), cada objeto rotulado (qué es cada pila, cada bloque, cada papel) y una idea por escena. Nada de metáforas o gráficos sin rótulo ni frases sueltas («Salen del impuesto del año pasado», «Si vende menos»).",
+      "origen": "Juan, 30/11/2026, sobre el Reel de los anticipos: «no se entiende absolutamente nada»."
+    },
+    {
+      "desde": "2026-11-30",
+      "tema": "contenido",
+      "regla": "Un saldo a favor no es plata perdida: el de Ganancias se puede usar contra el IVA o contra los anticipos del año siguiente. El problema es que la empresa adelanta plata de su caja. No escribir «plata que la empresa no puede usar» para un saldo que se compensa; sí vale para una devolución trabada.",
+      "origen": "Juan, 30/11/2026: «los anticipos pagados de más sí se pueden usar. Se pueden usar contra IVA, se pueden usar contra los anticipos del año siguiente»."
     }
   ],
   "decisiones": [
@@ -419,6 +431,20 @@
       "pieza": "Jueves 26/11 · carrusel «Devolución trabada: la Justicia le puso plazo a ARCA» (cb-*)",
       "decision": "aprobado",
       "motivo": "No quedó aprobado en el panel antes de las 9 del jueves, y después el panel ya no deja aprobar un post con la hora vencida. Juan pidió por chat «publicalo hoy a la tarde»: salió el viernes 27/11 a las 18, después del Reel."
+    },
+    {
+      "fecha": "2026-11-30",
+      "semana": 49,
+      "pieza": "Viernes 04/12 · Reel en Motion «Anticipos de Ganancias calculados sobre un año que ya no existe» (primera versión: casilleros, papeles e íconos sin rótulos)",
+      "decision": "regenerado",
+      "motivo": "Juan, por chat: «no se entiende absolutamente nada». Se rehízo con frases completas y cada objeto rotulado (anticipos pagados, impuesto de este año, pagado de más)."
+    },
+    {
+      "fecha": "2026-11-30",
+      "semana": 49,
+      "pieza": "Viernes 04/12 · segunda versión del Reel, la placa po-32 y el texto («plata que la empresa no puede usar»)",
+      "decision": "regenerado",
+      "motivo": "Juan: «los anticipos pagados de más sí se pueden usar. Se pueden usar contra IVA, se pueden usar contra los anticipos del año siguiente». Se corrigieron el video, la placa y el texto: queda a favor, se recupera después, pero hoy sale de la caja."
     }
   ]
 }
