@@ -574,6 +574,36 @@
       "formato": "imagen",
       "video": null,
       "nota": "Servicios societarios · un solo gerente y ningún suplente: si no puede firmar, la sociedad no opera con el banco ni firma contratos (problema + servicio) · sv-02, la menos reciente de las de un solo problema (sv-01/po-16/sv-04/mn-04, sv-06 y po-25 bloqueadas; sv-08 usada el 17/10) · solo Instagram"
+    },
+    {
+      "fecha": "2026-12-02",
+      "semana_iso": 49,
+      "slot": "noticia",
+      "template": "nv-17",
+      "linkedin": null,
+      "formato": "imagen",
+      "video": null,
+      "nota": "Noticia: la IGJ cierra el 31/12/2026 la moratoria para presentar estados contables adeudados (RG IGJ 6/2026, BO 18/06/2026, que prorrogó el régimen de la RG IGJ 4/2025): un único formulario sin importar cuántos ejercicios, cierres hasta el 30/06/2026, sumarios suspendidos hasta el 31/12 salvo orden judicial, presentación digital. Placa nv-17 (cifra en claro, nunca usada): la noticia trae su fecha, y el claro corta el azul antes del calendario del jueves. Descartadas: el ID FAL desde el 1/12 y F.U.T.U.R.O. (laborales: ya hubo una pieza laboral en las últimas 4 semanas), IVA de la mandioca (nicho), cooperativas MiPyME (media sanción), leyes impositivas 2027 de Córdoba y Santa Fe (proyectos), multas por COT en PBA (sólo el resumen de un artículo para suscriptores). · un solo post IG+LinkedIn"
+    },
+    {
+      "fecha": "2026-12-03",
+      "semana_iso": 49,
+      "slot": "jueves",
+      "template": "ca-cover+ca-q1+ca-q2",
+      "linkedin": null,
+      "formato": "carrusel",
+      "video": null,
+      "nota": "Carrusel de calendario · vencimientos de diciembre 2026 para empresas (primera semana del mes, regla 4 de variedad; ca-* es la del mes y no rota): SIRCAR 2.ª quincena 11 el 9 y 10, Ingresos Brutos CABA (anticipo 11) del 11 al 17, Ganancias sociedades cierre julio del 14 al 16 (pago del 15 al 17, el día hábil siguiente), anticipos de sociedades del 14 al 16, Convenio Multilateral anticipo 11 del 15 al 18, IVA período 11 del 18 al 24, Ingresos Brutos PBA (anticipo 11) del 21 al 29, SIRCAR 1.ª quincena 12 el 22 y 23 · fechas: ARCA (PDF de vencimientos de personas jurídicas), Comisión Arbitral (RG CA 20/2025 y 21/2025), AGIP (Res. 557/AGIP/25), ARBA (calendario 2026); el IVA, del calendario oficial cargado en la app del estudio, que coincide con todas las demás (la página de ARCA no abre desde la sesión) · F.931 afuera: sólo figura en calendarios no oficiales, y además es de sueldos · ninguna fecha cae el 7 (día no laborable) ni el 8 (feriado) · el video pasó al viernes · un solo post IG+LinkedIn"
+    },
+    {
+      "fecha": "2026-12-04",
+      "semana_iso": 49,
+      "slot": "gestion",
+      "template": "po-32",
+      "linkedin": null,
+      "formato": "video",
+      "video": "motion · casilleros+papeles+iconos",
+      "nota": "IVA, MiPyME y planificación (eje 3): los anticipos de Ganancias salen del impuesto del año anterior; si la empresa vende menos, lo pagado de más queda como saldo a favor. Tema del banco («Anticipos de más»). po-32, la comparativa, la menos reciente de las que encajan (po-24, po-25, po-34 y po-35 bloqueadas). Reel en Motion sobre el claro (casilleros, papeles e íconos: los 12 recursos del menú salieron en las últimas 4 semanas y éstos son los menos recientes, del 06/11, que no se publicó) con po-32 de respaldo. · un solo post IG+LinkedIn (Reel)"
     }
   ],
   "temas_previos": [

@@ -1,0 +1,259 @@
+{
+  "semana": 49,
+  "rango": "2 al 4 de diciembre de 2026",
+  "blogId": "6267636",
+  "posts": [
+    {
+      "dia": "Miércoles 02/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "nv-17",
+      "imagenes": [
+        "posts/2026-12-02-2.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Sociedades · IGJ",
+          "NUMERO": "31",
+          "UNIDAD": "de diciembre",
+          "TITULAR_1": "vence la moratoria de la IGJ",
+          "TITULAR_2": "para presentar balances atrasados",
+          "CIERRE": "Un solo pago por todos los ejercicios que se deban."
+        }
+      ],
+      "nota": "Noticia: la IGJ cierra el 31/12/2026 la moratoria para presentar estados contables adeudados (RG IGJ 6/2026, BO 18/06/2026, que prorrogó el régimen de la RG IGJ 4/2025): un único formulario sin importar cuántos ejercicios, cierres hasta el 30/06/2026, sumarios suspendidos hasta el 31/12 salvo orden judicial, presentación digital. Placa nv-17 (cifra en claro, nunca usada): la noticia trae su fecha, y el claro corta el azul antes del calendario del jueves. Descartadas: el ID FAL desde el 1/12 y F.U.T.U.R.O. (laborales: ya hubo una pieza laboral en las últimas 4 semanas), IVA de la mandioca (nicho), cooperativas MiPyME (media sanción), leyes impositivas 2027 de Córdoba y Santa Fe (proyectos), multas por COT en PBA (sólo el resumen de un artículo para suscriptores).",
+      "info": {
+        "text": "La IGJ cierra el 31 de diciembre la moratoria para presentar balances atrasados.\n\nCon la Resolución General 6/2026, la Inspección General de Justicia extendió hasta el 31 de diciembre de 2026 el régimen especial para que las sociedades inscriptas en la IGJ presenten los estados contables que deben. Se paga un único formulario, sin importar cuántos ejercicios se adeuden, y entran los cierres hasta el 30 de junio de 2026. La presentación es digital.\n\nQué implica en la práctica: mientras dura la moratoria, están suspendidos los sumarios por balances no presentados, salvo orden judicial. Si no hay otra prórroga, en enero se termina el pago único y la sociedad que siga debiendo balances vuelve a quedar expuesta a un sumario. Revisaríamos qué ejercicios le faltan a tu sociedad y qué hace falta para presentarlos antes del 31.\n\n—\n\nPonemos al día tu sociedad. Escribinos: mdo-consultores.com.ar/servicios/societario-igj\n\nFuente: Errepar · Resolución General IGJ 6/2026\n\n#MDOConsultores #IGJ #Sociedades #EstadosContables #Empresas",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-02T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-02-2.png"
+        ],
+        "mediaAltText": [
+          "Sociedades: el 31 de diciembre de 2026 vence la moratoria de la IGJ para presentar estados contables atrasados con un único pago, sin importar cuántos ejercicios se deban (Resolución General IGJ 6/2026)."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
+    },
+    {
+      "dia": "Jueves 03/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "ca-cover ca-q1 ca-q2",
+      "plantillas": [
+        "ca-cover",
+        "ca-q1",
+        "ca-q2"
+      ],
+      "imagenes": [
+        "posts/2026-12-03-3-cover.png",
+        "posts/2026-12-03-3-s1.png",
+        "posts/2026-12-03-3-s2.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Calendario impositivo",
+          "TITULAR_1": "Diciembre",
+          "TITULAR_2": "2026",
+          "BAJADA": "IVA, Ganancias de sociedades, Convenio Multilateral e Ingresos Brutos de CABA y Provincia de Buenos Aires.",
+          "DESTACADO": "Deslizá"
+        },
+        {
+          "VOLANTA": "Calendario · diciembre 2026",
+          "TITULAR_1": "Vencimientos",
+          "TITULAR_2": "primera quincena",
+          "DIA_1": "9",
+          "ITEM_1_TITULO": "Convenio Multilateral · SIRCAR",
+          "ITEM_1_DETALLE": "Agentes · 2.ª quincena 11/2026 · 9 y 10",
+          "DIA_2": "11",
+          "ITEM_2_TITULO": "Ingresos Brutos · CABA",
+          "ITEM_2_DETALLE": "Anticipo 11/2026 · 11 al 17",
+          "DIA_3": "14",
+          "ITEM_3_TITULO": "Ganancias · Sociedades",
+          "ITEM_3_DETALLE": "DDJJ cierre 07/2026 · 14 al 16",
+          "DIA_4": "14",
+          "ITEM_4_TITULO": "Anticipos de Ganancias",
+          "ITEM_4_DETALLE": "Sociedades · 14 al 16",
+          "DIA_5": "15",
+          "ITEM_5_TITULO": "Ganancias · Sociedades",
+          "ITEM_5_DETALLE": "Pago cierre 07/2026 · 15 al 17",
+          "DESTACADO": "Según la terminación del CUIT."
+        },
+        {
+          "VOLANTA": "Calendario · diciembre 2026",
+          "TITULAR_1": "Vencimientos",
+          "TITULAR_2": "segunda quincena",
+          "DIA_1": "15",
+          "ITEM_1_TITULO": "Convenio Multilateral",
+          "ITEM_1_DETALLE": "Anticipo 11/2026 · 15 al 18",
+          "DIA_2": "18",
+          "ITEM_2_TITULO": "IVA · CUIT 0 a 3",
+          "ITEM_2_DETALLE": "Período 11/2026 · 18 y 21",
+          "DIA_3": "21",
+          "ITEM_3_TITULO": "Ingresos Brutos · PBA",
+          "ITEM_3_DETALLE": "Anticipo 11/2026 · 21 al 29",
+          "DIA_4": "22",
+          "ITEM_4_TITULO": "IVA · CUIT 4 a 9",
+          "ITEM_4_DETALLE": "Período 11/2026 · 22 al 24",
+          "DIA_5": "22",
+          "ITEM_5_TITULO": "Convenio Multilateral · SIRCAR",
+          "ITEM_5_DETALLE": "Agentes · 1.ª quincena 12/2026 · 22 y 23",
+          "DESTACADO": "Los presentamos por tu empresa."
+        }
+      ],
+      "nota": "Carrusel de calendario · vencimientos de diciembre 2026 para empresas (primera semana del mes, regla 4 de variedad; ca-* es la del mes y no rota): SIRCAR 2.ª quincena 11 el 9 y 10, Ingresos Brutos CABA (anticipo 11) del 11 al 17, Ganancias sociedades cierre julio del 14 al 16 (pago del 15 al 17, el día hábil siguiente), anticipos de sociedades del 14 al 16, Convenio Multilateral anticipo 11 del 15 al 18, IVA período 11 del 18 al 24, Ingresos Brutos PBA (anticipo 11) del 21 al 29, SIRCAR 1.ª quincena 12 el 22 y 23 · fechas: ARCA (PDF de vencimientos de personas jurídicas), Comisión Arbitral (RG CA 20/2025 y 21/2025), AGIP (Res. 557/AGIP/25), ARBA (calendario 2026); el IVA, del calendario oficial cargado en la app del estudio, que coincide con todas las demás (la página de ARCA no abre desde la sesión) · F.931 afuera: sólo figura en calendarios no oficiales, y además es de sueldos · ninguna fecha cae el 7 (día no laborable) ni el 8 (feriado) · el video pasó al viernes · un solo post IG+LinkedIn",
+      "info": {
+        "text": "Vencimientos de diciembre para empresas.\n\nLas fechas dependen de la terminación del CUIT. Ganancias de sociedades con cierre en julio vence del 14 al 16 de diciembre, y el pago, del 15 al 17. Los anticipos de sociedades vencen del 14 al 16. El anticipo de noviembre de Convenio Multilateral vence del 15 al 18, el IVA de noviembre del 18 al 24 e Ingresos Brutos de Provincia de Buenos Aires del 21 al 29. En CABA, el anticipo de Ingresos Brutos vence del 11 al 17.\n\nLos agentes de recaudación de Convenio Multilateral presentan en el SIRCAR la segunda quincena de noviembre el 9 y el 10, y la primera de diciembre el 22 y el 23.\n\n—\n\nLiquidamos y presentamos los impuestos de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\nFuente: calendarios de ARCA, la Comisión Arbitral, ARBA y AGIP\n\n#MDOConsultores #Vencimientos #ARCA #IngresosBrutos #Impuestos",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-03T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-03-3-cover.png",
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-03-3-s1.png",
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-03-3-s2.png"
+        ],
+        "mediaAltText": [
+          "Calendario impositivo de diciembre de 2026 para empresas: IVA, Ganancias de sociedades, Convenio Multilateral e Ingresos Brutos de CABA y Provincia de Buenos Aires.",
+          "Vencimientos de la primera quincena de diciembre de 2026: SIRCAR 9 y 10, Ingresos Brutos CABA del 11 al 17, Ganancias de sociedades con cierre en julio del 14 al 16 y pago del 15 al 17, anticipos de sociedades del 14 al 16.",
+          "Vencimientos de la segunda quincena de diciembre de 2026: Convenio Multilateral del 15 al 18, IVA del 18 al 24 según el CUIT, Ingresos Brutos de Provincia de Buenos Aires del 21 al 29 y SIRCAR 22 y 23."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
+    },
+    {
+      "dia": "Viernes 04/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "po-32",
+      "imagenes": [
+        "posts/2026-12-04-4.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Impuestos · Ganancias",
+          "TITULAR_1": "Anticipos de Ganancias",
+          "TITULAR_2": "calculados sobre un año que ya no existe",
+          "LABEL_1": "Cómo se calculan",
+          "LABEL_1_ITEM_1": "Con el impuesto del año anterior.",
+          "LABEL_1_ITEM_2": "Se pagan a cuenta durante el año.",
+          "LABEL_1_ITEM_3": "No miran cómo viene este año.",
+          "LABEL_2": "Si vende menos",
+          "LABEL_2_ITEM_1": "El impuesto va a ser menor.",
+          "LABEL_2_ITEM_2": "Lo pagado de más queda a favor.",
+          "LABEL_2_ITEM_3": "Es plata que la empresa no puede usar.",
+          "CIERRE": "Revisaríamos si corresponde reducir los anticipos que faltan."
+        }
+      ],
+      "nota": "IVA, MiPyME y planificación (eje 3): los anticipos de Ganancias salen del impuesto del año anterior; si la empresa vende menos, lo pagado de más queda como saldo a favor. Tema del banco («Anticipos de más»). po-32, la comparativa, la menos reciente de las que encajan (po-24, po-25, po-34 y po-35 bloqueadas). Reel en Motion sobre el claro (casilleros, papeles e íconos: los 12 recursos del menú salieron en las últimas 4 semanas y éstos son los menos recientes, del 06/11, que no se publicó) con po-32 de respaldo.",
+      "video": {
+        "archivo": "posts/2026-12-04-4.mp4",
+        "asset": "889060bfd06fb8a5defbb5cea59227d0",
+        "motion": {
+          "carpeta": "posts/2026-12-04-4-motion"
+        }
+      },
+      "info": {
+        "text": "Si este año tu empresa vende menos que el anterior, puede estar pagando anticipos de Ganancias de más.\n\nLos anticipos se calculan con el impuesto del año pasado. Cuando las ventas o el margen bajan, el impuesto de este año va a ser menor, pero los anticipos siguen saliendo como si nada hubiera cambiado. La diferencia queda como saldo a favor en ARCA: plata que la empresa adelantó y no puede usar para operar.\n\nLo que revisaríamos: cuánto daría el impuesto de este año con los números reales, cuánto se lleva pagado a cuenta y si corresponde pedir la reducción de los anticipos que faltan.\n\n—\n\nRevisamos lo que tu empresa paga a cuenta de Ganancias. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\n#MDOConsultores #GestiónPyME #Ganancias #Impuestos #Empresas",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-04T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-04-4.mp4"
+        ],
+        "mediaAltText": [
+          "Impuestos: los anticipos de Ganancias se calculan con el impuesto del año anterior; si este año la empresa vende menos, lo pagado de más queda como saldo a favor."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "REEL",
+          "showReelOnFeed": true,
+          "collaborators": [],
+          "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/6cc3d294a14b13d147ee0d6e6c576e29b2fc8b38/posts/2026-12-04-4-portada.png"
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
+    }
+  ]
+}
