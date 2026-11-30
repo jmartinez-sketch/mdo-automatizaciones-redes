@@ -2,56 +2,30 @@ const { seg, eo, ei, eio, lerp, TextFx } = kit;
 kit.scene('saldo', {
   init(kit) {
     const M = window.MDO, A = M.AN;
-    // Arranca como terminó «casilleros»: seis casilleros llenos, cuatro rayados, el corchete
-    // y los dos rótulos. Los rayados bajan al papel del saldo a favor.
-    kit.stage.append(kit.h('<div class="ground claro">' + M.anIso(kit) +
-      '<div class="words" style="left:110px;top:420px;width:840px;gap:6px">' +
-      '<h2 class="line saldo-a" style="font-size:76px">Plata que la empresa</h2>' +
-      '<h2 class="line line2 saldo-b" style="font-size:76px">no puede usar.</h2></div>' +
-      '<div class="paper an-saldo saldo-p"><p class="paper-hd saldo-hd">Saldo a favor</p></div>' +
-      M.anFila('saldo') +
-      '<svg class="art" viewBox="0 0 1080 1920"><path class="ink-dark saldo-c" style="stroke-width:5px" d="' + M.anCorchete() + '"/></svg>' +
-      '<div class="words saldo-real" style="left:' + (A.x0 - 4) + 'px;top:' + (A.y - 104) + 'px;width:560px"><p class="an-tag">Impuesto real</p></div>' +
-      '<div class="words saldo-tmas" style="left:' + M.anX(A.reales) + 'px;top:' + (A.y + A.w + 30) + 'px;width:340px"><p class="an-tag">De más</p></div>' +
-      '</div>'));
+    // Arranca como terminó «este-anio»: las dos pilas, la línea, lo rayado y el rótulo.
+    const fuerte = ['Esa diferencia', 'queda a favor:'];
+    const suave = ['plata que la empresa', 'no puede usar.'];
+    let h = '<div class="ground claro">' + M.anIso(kit) + '<div class="words" style="left:110px;top:300px;width:860px;gap:0px">';
+    fuerte.forEach((s) => { h += '<h2 class="line saldo-l" style="font-size:76px">' + s + '</h2>'; });
+    suave.forEach((s) => { h += '<h2 class="line line2 saldo-l" style="font-size:76px">' + s + '</h2>'; });
+    h += '</div><div class="saldo-todo" style="position:absolute;inset:0">' +
+      M.anPila('saldo-i', A.xi, A.ni, false) + M.anRotulo('saldo-roti', A.xi, 'Anticipos pagados') +
+      M.anPila('saldo-d', A.xd, A.nd, true) + M.anRotulo('saldo-rotd', A.xd, 'Impuesto de este año') +
+      '<div class="an-nivel" style="left:' + (A.xi - 20) + 'px;top:' + M.anNivel() + 'px;width:' + (A.xd + A.w - A.xi + 40) + 'px"></div>' +
+      '<svg class="art" viewBox="0 0 1080 1920"><path class="ink-dark saldo-f" style="stroke-width:6px" d="' + M.anFlecha() + '"/></svg>' +
+      '<div class="words" style="left:' + (A.xd + 10) + 'px;top:' + (M.anTop(A.ni - 2) - 26) + 'px;width:300px;gap:0px">' +
+      '<p class="an-rot" style="font-size:52px">Pagado</p><p class="an-rot" style="font-size:52px">de más</p></div></div></div>';
+    kit.stage.append(kit.h(h));
     this.iso = kit.stage.querySelector('.an-iso').style;
-    this.iso.transform = 'scale(1.035)';
-    this.txt = [kit.stage.querySelector('.saldo-a'), kit.stage.querySelector('.saldo-b')];
-    this.p = kit.stage.querySelector('.saldo-p').style;
-    this.hd = kit.stage.querySelector('.saldo-hd').style;
-    this.bx = [...kit.stage.querySelectorAll('.saldo-bx')].map((e) => e.style);
-    const ins = [...kit.stage.querySelectorAll('.saldo-in')], mas = [...kit.stage.querySelectorAll('.saldo-mas')];
-    ins.forEach((e, i) => { e.style.transform = 'scaleY(1)'; e.style.opacity = i < A.reales ? 1 : 0; });
-    mas.forEach((e, i) => { e.style.opacity = i < A.reales ? 0 : 1; });
-    this.c = kit.stage.querySelector('.saldo-c').style;
-    window.MDO.trazo(kit.stage.querySelector('.saldo-c'))(1);
-    this.real = kit.stage.querySelector('.saldo-real').style;
-    this.tmas = kit.stage.querySelector('.saldo-tmas').style;
-    // Adónde va cada casillero rayado: en fila, dentro del papel, debajo del rótulo.
-    this.dest = [];
-    for (let k = 0; k < A.n - A.reales; k++) this.dest.push({ dx: 190 + 52 + k * (A.w + A.gap) - M.anX(A.reales + k), dy: 1090 + 150 - A.y });
+    this.iso.transform = 'scale(1.03)';
+    this.els = [...kit.stage.querySelectorAll('.saldo-l')];
+    [...kit.stage.querySelectorAll('.saldo-i-raya')].forEach((e, i) => { e.style.opacity = i < A.nd ? 0 : 1; });
+    M.trazo(kit.stage.querySelector('.saldo-f'))(1);
+    this.todo = kit.stage.querySelector('.saldo-todo').style;
   },
   render(t) {
-    const A = window.MDO.AN;
-    const se = 1 - eio(seg(t, 0.05, 0.55));
-    this.bx.forEach((s, i) => {
-      if (i < A.reales) { s.opacity = se.toFixed(3); return; }
-      const k = i - A.reales, d = this.dest[k], p = eio(seg(t, 0.55 + k * 0.08, 1.45 + k * 0.08));
-      s.transform = 'translate(' + (d.dx * p).toFixed(1) + 'px,' + (d.dy * p).toFixed(1) + 'px)';
-    });
-    this.c.opacity = se.toFixed(3);
-    this.real.opacity = se.toFixed(3);
-    this.tmas.opacity = se.toFixed(3);
-    const pp = eio(seg(t, 0.3, 1.0));
-    this.p.opacity = eo(seg(t, 0.3, 0.8)).toFixed(3);
-    this.p.transform = 'translateY(' + lerp(120, 0, pp).toFixed(1) + 'px)';
-    this.txt.forEach((el, i) => TextFx.fadeFromRight(el, t, 1.2 + i * 0.3, { stagger: 0.07, dur: 0.5, dx: 28 }));
-    const fuera = eio(seg(t, 3.8, 4.35));
-    if (t > 3.75) this.txt.forEach((el, i) => TextFx.fadeOutLeft(el, t, 3.75 + i * 0.08));
-    const op = (1 - fuera).toFixed(3);
-    this.p.opacity = (eo(seg(t, 0.3, 0.8)) * (1 - fuera)).toFixed(3);
-    this.bx.forEach((s, i) => { if (i >= A.reales) s.opacity = op; });
-    // El rótulo aparece cuando los casilleros ya bajaron: nada pasa por encima del texto.
-    this.hd.opacity = eo(seg(t, 1.55, 2.0)).toFixed(3);
+    this.els.forEach((el, i) => TextFx.fadeFromRight(el, t, 0.05 + i * 0.15, { stagger: 0.05, dur: 0.5, dx: 28 }));
+    if (t > 4.0) this.els.forEach((el, i) => TextFx.fadeOutLeft(el, t, 4.0 + i * 0.05));
+    this.todo.opacity = (1 - eio(seg(t, 4.0, 4.55))).toFixed(3);
   },
 });
