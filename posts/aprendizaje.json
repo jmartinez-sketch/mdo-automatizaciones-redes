@@ -162,6 +162,12 @@
       "tema": "video",
       "regla": "Ni lección paso a paso ni acertijo: el video cuenta la idea con un objeto que cambia (en el de los anticipos, un papel que pasa de «Año pasado» a «Este año») y con frases cortas que se suman («Las ventas bajan. El impuesto baja. Los anticipos, no.»). Rótulos de una o dos palabras, no oraciones. Prolijo: un mismo margen para todo, dos o tres tamaños de letra, nada de rayados ni bloques pesados, y sin costuras entre piezas: mirar los cuadros a tamaño real antes de grabar. El film aprobado está en posts/2026-12-04-4-motion.",
       "origen": "Juan, 30/11/2026, sobre la tercera versión del Reel de los anticipos: «desprolijo… tampoco te pedí que seas tan explícito… te pido que pienses». Aprobó la cuarta."
+    },
+    {
+      "desde": "2026-12-04",
+      "tema": "contenido",
+      "regla": "Juan quiere más publicaciones sociales (un logro de un socio o del equipo). Van con una foto real de la persona que pase Juan (si el logro es deportivo, la del deporte, no la de la web) y en diseño propio armado en Claude Design con la familia Institucional del manual: la foto en blanco y negro con velo navy, mensaje corto, isotipo chico y criterio de diseñador (jerarquía clara, aire, todo alineado). Una placa de sólo texto no alcanza. La persona se presenta con su credencial («Contador público · Socio de MDO Consultores»), nunca con «socio del estudio desde hace años». Los hechos se verifican antes de escribir (resultado, fecha, premio) y el texto cierra con orgullo sobrio, sin hablar de clientes. El diseño aprobado es posts/2026-12-04-social.png.",
+      "origen": "Juan, 04/12/2026, sobre la felicitación a Gonzalo Gutiérrez Taboada: «muy berreta… incluir alguna foto de él… algo con un poco más de amor» y «socio, el estudio hace años, está mal puesto, tenés que ser más profesional». Eligió la placa con la foto del pateo y la programó para el mismo día a las 16."
     }
   ],
   "decisiones": [
@@ -465,6 +471,27 @@
       "pieza": "Viernes 04/12 · cuarta versión del Reel (el papel «Ganancias» que pasa de «Año pasado» a «Este año», con los fantasmas punteados de lo que medía)",
       "decision": "aprobado",
       "motivo": "Juan, por chat: «ok si te confirmo», y después «aprobalo vos desde acá». Se cambió en el panel (video, placa y texto corregidos) y se programó en Metricool para el viernes 04/12 a las 9 (Reel en Instagram y LinkedIn, id 448301135); en el panel quedó aprobado."
+    },
+    {
+      "fecha": "2026-12-04",
+      "semana": 49,
+      "pieza": "Publicación social · felicitación a Gonzalo Gutiérrez Taboada, primera versión (sólo texto sobre navy, placa po-05)",
+      "decision": "rechazado",
+      "motivo": "Juan, por chat: «Nada, muy berreta. Fíjate de hacer algo un poco más, tal vez incluir alguna foto de él… algo con un poco más de amor… busca bien las noticias… y después fíjate de armar algo en design». Se rehízo con foto y diseño propio en Claude Design."
+    },
+    {
+      "fecha": "2026-12-04",
+      "semana": 49,
+      "pieza": "Publicación social · segunda versión (la foto de la web y «socio del estudio desde hace años»)",
+      "decision": "regenerado",
+      "motivo": "Juan, por chat: «Está zafa, socio, el estudio hace años, está mal puesto, tenés que ser más profesional… apliques un poco más criterio de diseñador gráfico… más de rugby la foto». Mandó tres fotos de rugby y pidió tres placas para comparar."
+    },
+    {
+      "fecha": "2026-12-04",
+      "semana": 49,
+      "pieza": "Publicación social · tres placas (A el pateo, B revista, C la terna del Olimpia)",
+      "decision": "aprobado, con corrección",
+      "motivo": "Juan eligió la A («esta la q mas me gusta») y cambió el cierre del texto: «En el estudio lo conocemos por su trabajo con nuestros clientes. Verlo levantar la copa nos llena de orgullo» por «Orgullosos de tenerlo en el equipo, dentro y fuera de la cancha». Pidió «publicalo hoy 16hs #gonzalogutierreztaboada»: se programó en Metricool para el viernes 04/12 a las 16 (Instagram y LinkedIn, id 454426979) y quedó aprobado en el panel."
     }
   ]
 }
