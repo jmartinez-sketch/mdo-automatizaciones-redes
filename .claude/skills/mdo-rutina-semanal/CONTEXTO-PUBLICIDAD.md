@@ -149,7 +149,7 @@ Si el tema no tiene página propia: `mdo-consultores.com.ar/servicios` o `/conta
 
 | Eje | Tema | Estado |
 |---|---|---|
-| Auditoría | La plata que se pierde sin control: pagos duplicados, descuentos que nadie autorizó, stock que no cierra | disponible (el 06/11 salió otro tema, el recuento de stock, que Juan descartó y no se publicó) |
+| Auditoría | La plata que se pierde sin control: pagos duplicados, descuentos que nadie autorizó, stock que no cierra | usado el 11/12/2026 (el 06/11 había salido otro tema, el recuento de stock, que Juan descartó y no se publicó) |
 | Auditoría | El crédito que espera al balance: la renovación de la línea depende del balance auditado y de cuándo llega | desde el 26/12/2026 (se parece a «¿certificado o auditado?», 25/09) |
 | Ingresos Brutos | Coeficientes viejos de Convenio Multilateral: la empresa paga en provincias donde ya casi no vende | desde el 03/01/2027 (se parece al 02/10 y al 03/10) |
 | Ingresos Brutos | Le retienen en provincias donde no tiene actividad: plata inmovilizada | desde el 03/01/2027 (se parece al 02/10) |
