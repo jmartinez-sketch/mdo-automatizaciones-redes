@@ -180,6 +180,12 @@
       "tema": "contenido",
       "regla": "Los servicios rotan por toda la lista de la web (sección 5 de CONTEXTO-PUBLICIDAD.md), no sólo por los cinco ejes: el sábado y la alternativa de servicio del video toman el que hace más tiempo que no sale (campo servicio del historial), y nunca el mismo que el viernes de esa semana.",
       "origen": "Juan, 08/12/2026: «veo que los videos solo los hacemos sobre auditoría. No entiendo por qué no diversificás sobre toda la gama de servicios que tenemos». Esa semana el viernes y el sábado fueron los dos de auditoría."
+    },
+    {
+      "desde": "2026-12-08",
+      "tema": "video",
+      "regla": "Los textos de los videos van directos, en cuatro frases que salen de a una en pantalla: el problema hablándole a la empresa, qué se puede hacer, lo que está en juego y lo que hace el estudio. Si la noticia trae números, «la cuenta»: un monto de ejemplo, el resultado con la cifra de la fuente, de dónde sale y lo que haría el estudio. No se usan «Lo que encontramos» ni «mito y realidad». El guion de cada alternativa son esas frases, sin segundos ni descripción del video.",
+      "origen": "Juan, 08/12/2026, entre cuatro enfoques con ejemplos: «la 1, y la 4 cuando haya números». Antes: «no me describas qué hace el video. El contenido nada más»."
     }
   ],
   "decisiones": [
@@ -525,6 +531,13 @@
       "pieza": "Video de la semana: cómo se arma y de qué trata",
       "decision": "pedido",
       "motivo": "Juan pidió definir un enfoque para los videos antes de armar otro («no quiero que armes el video aún, quiero que definamos un enfoque del contenido de los videos»), que vaya variando entre noticias, servicios y soluciones, elegir entre tres textos en el panel antes de que se haga el video, que salga siempre el jueves y que los servicios recorran toda la lista. Se cambió el panel de Dirección MDO, la rutina y la skill. Para el viernes 11/12 quedaron tres textos para elegir: balances simplificados para MiPyMEs bonaerenses (noticia), recupero del IVA de exportaciones (comercio exterior) y alícuota reducida de Ingresos Brutos que nadie pidió (solución)."
+    },
+    {
+      "fecha": "2026-12-08",
+      "semana": 50,
+      "pieza": "Enfoque de los textos de los videos",
+      "decision": "pedido",
+      "motivo": "Juan eligió el enfoque directo para todos los videos y «la cuenta» cuando haya números, y descartó «Lo que encontramos» y «mito y realidad». Los tres textos del viernes 11/12 se reescribieron así en el panel, antes de que eligiera."
     }
   ]
 }

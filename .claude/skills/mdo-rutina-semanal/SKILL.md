@@ -234,9 +234,24 @@ Ya no hay historias de Instagram ni horizontales `li-*`. La segunda noticia del 
 - **Noticia**: una novedad de la semana que no sea la del miércoles (o la del miércoles con otro ángulo, si no hay otra que valga), con la cuenta hecha si trae números. Ej.: «ARBA le reclama $20 millones a tu empresa: para discutirlo, primero hay que pagar $150.000». El ejemplo va en condicional y la cuenta sale de la cifra de la fuente.
 - **Servicio**: uno de **todos** los servicios de la web (sección 5 de `CONTEXTO-PUBLICIDAD.md`), no sólo los cinco ejes: comercio exterior, impuestos internacionales, tasas municipales, asesoramiento estratégico y financiero, certificaciones, representación de empresas extranjeras… El que hace más tiempo que no sale (campo `servicio` del historial), distinto del eje del viernes y del sábado de esa semana. Un problema concreto de la empresa y el servicio que lo resuelve, sin números ni fechas.
 - **Solución**: un problema de plata o de riesgo que el estudio resuelve, contado como caso típico (del banco de temas del viernes o uno nuevo con ese enfoque), sin números ni fechas.
-- Otros tipos valen si suman variedad (mito y realidad, lista para guardar, antes y después). Lo que importa: tres tipos distintos, ninguno con un tema de los últimos 3 meses, y la variedad también de semana a semana (si Juan eligió servicio, la semana siguiente la noticia o la solución van primero).
+- Otros tipos valen si suman variedad, siempre escritos como dice «Cómo se escribe cada texto» (abajo). Lo que importa: tres tipos distintos, ninguno con un tema de los últimos 3 meses, y la variedad también de semana a semana (si Juan eligió servicio, la semana siguiente la noticia o la solución van primero).
 
-Cada alternativa es `{ tipo, titulo, guion, texto }`. El `guion` ya es el video, en 4 o 5 líneas con su segundo («0 s · «…»»):
+**Cómo se escribe cada texto** (Juan eligió el enfoque el 08/12/2026 entre cuatro, con ejemplos: «la 1, y la 4 cuando haya números»). Cuatro frases cortas, que salen de a una en pantalla, y nada más:
+
+- **Directo**, el de siempre:
+  1. el problema, en la primera frase y hablándole a la empresa: «Tu empresa exporta y el IVA de sus compras se le acumula.»
+  2. qué se puede hacer: «Ese IVA se puede recuperar con un pedido ante ARCA.»
+  3. lo que está en juego: «Mientras no se pide, es plata de la empresa parada.»
+  4. lo que hace el estudio: «Armamos el pedido y lo seguimos hasta el final.»
+- **La cuenta**, cuando la noticia trae números:
+  1. un monto de ejemplo: «ARBA le reclama $20 millones a tu empresa.»
+  2. el resultado, con la cifra de la fuente: «Para discutirlo en el Tribunal Fiscal, primero hay que pagar $150.000.»
+  3. de dónde sale: «Es la tasa nueva del 0,75 %, de la Ley 15.713.»
+  4. lo que haría el estudio: «Antes de apelar, hacemos la cuenta.»
+- ❌ En los videos no se usan «Lo que encontramos» (lo que el estudio ve al revisar una empresa) ni «mito y realidad»: Juan no los eligió.
+- Vale para las tres alternativas, sea noticia, servicio o solución, y para el film: en pantalla se leen esas frases, sin títulos ni rótulos agregados.
+
+Cada alternativa es `{ tipo, titulo, guion, texto }`. El `guion` son esas cuatro frases tal como van en pantalla: sin segundos, sin «Logo» y sin describir lo que hace el video (Juan, 08/12/2026: «no me describas qué hace el video. El contenido nada más»). El video que se arma con ellas:
 
 - de 12 a 15 segundos;
 - el gancho en el primer segundo y con movimiento (el problema o la cifra, nunca un título que entra despacio);
