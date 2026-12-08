@@ -1,0 +1,18 @@
+/* Diagrama de este film sobre el degradé claro: navy para lo que está, papel para el pedido. Esquinas rectas. */
+.ex-iso { position:absolute; top:-120px; right:-380px; width:1836px; opacity:.05 }
+.ex-iso svg { display:block; width:100%; height:auto }
+.ex-vol { font-family:"Chivo-700", var(--mono, ui-monospace, monospace); font-weight:700; text-transform:uppercase;
+  font-size:40px; line-height:48px; letter-spacing:.12em; white-space:nowrap; color:color-mix(in srgb, var(--ground) 72%, transparent) }
+.ex-compras { position:absolute; left:120px; top:860px; width:340px; height:120px; box-sizing:border-box; border:3px solid var(--ground);
+  display:flex; align-items:center; padding:0 36px; font-family:"OpenSans-700", var(--sans, system-ui, sans-serif); font-weight:700; font-size:48px; color:var(--ground) }
+.ex-b { position:absolute; left:600px; width:300px; height:84px; box-sizing:border-box; border:3px solid var(--ground);
+  display:flex; align-items:center; justify-content:center; font-family:"Chivo-700", var(--mono, ui-monospace, monospace); font-weight:700;
+  font-size:40px; letter-spacing:.14em; transform-origin:50% 50% }
+.ex-ped { left:120px; top:1110px; width:360px; padding:34px 40px 40px }
+.ex-ped-t { margin:0; font-family:"OpenSans-700", var(--sans, system-ui, sans-serif); font-weight:700; font-size:40px; line-height:46px; color:var(--ground) }
+.ex-fila { display:flex; align-items:center; gap:16px; margin-top:16px }
+.ex-tk { width:40px; height:40px; flex:none; color:var(--ground) }
+.ex-tk .icono { display:block }
+.ex-fila .bar { flex:1; margin:0 }
+.ex-reloj { position:absolute; left:665px; top:1125px; width:170px; height:170px; color:var(--ground); transform-origin:50% 50% }
+.ex-reloj .icono { display:block }

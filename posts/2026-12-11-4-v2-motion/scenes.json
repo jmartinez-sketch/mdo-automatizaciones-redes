@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "stage": "final",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60,
+ "background": "#C8CCD4",
+ "look": "Sobre el degradé claro de servicios, un diagrama de una empresa que exporta: las compras dejan caer bloques de IVA que se apilan, la pila queda parada bajo un reloj y después viaja al pedido ante ARCA, que se completa. Tipografía cinética arriba, cuatro frases que se reemplazan. Un solo acento: el navy sobre el claro.",
+ "scenes": [
+  {
+   "id": "acumula",
+   "name": "Se acumula",
+   "dur": 3.1,
+   "desc": "Tu empresa exporta y el IVA de sus compras se le acumula: de las compras caen bloques de IVA que se apilan."
+  },
+  {
+   "id": "recuperar",
+   "name": "Se puede recuperar",
+   "dur": 2.9,
+   "desc": "Ese IVA se puede recuperar con un pedido ante ARCA: entra el papel del pedido y una flecha lo une con la pila."
+  },
+  {
+   "id": "parada",
+   "name": "Plata parada",
+   "dur": 2.7,
+   "desc": "Mientras no se pide, es plata parada: la cámara se acerca a la pila, que se apaga bajo un reloj."
+  },
+  {
+   "id": "estudio",
+   "name": "Lo que hacemos",
+   "dur": 3.3,
+   "desc": "Armamos el pedido y lo seguimos hasta el final: los bloques viajan al pedido y sus renglones se tildan."
+  },
+  {
+   "id": "firma",
+   "name": "Firma",
+   "dur": 3.0,
+   "desc": "El logo de MDO Consultores y el servicio: Comercio exterior."
+  }
+ ]
+}
