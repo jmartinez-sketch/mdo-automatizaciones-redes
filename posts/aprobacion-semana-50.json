@@ -1,264 +1,304 @@
 {
- "semana": 50,
- "rango": "9 al 12 de diciembre de 2026",
- "blogId": "6267636",
- "posts": [
-  {
-   "dia": "Miércoles 09/12",
-   "hora": "9:00",
-   "redes": [
-    "Instagram",
-    "LinkedIn"
-   ],
-   "plantilla": "nv-13",
-   "imagenes": [
-    "posts/2026-12-09-2.png"
-   ],
-   "slots": [
+  "semana": 50,
+  "rango": "9 al 12 de diciembre de 2026",
+  "blogId": "6267636",
+  "posts": [
     {
-     "VOLANTA": "Impuestos · ARCA",
-     "TITULAR_1": "Ganancias de sociedades:",
-     "TITULAR_2": "la escala que rige desde 2027",
-     "NUMERO_1": "25",
-     "UNIDAD_1": "%",
-     "ITEM_1_TITULO": "Hasta $177.751.748,19",
-     "ITEM_1_DETALLE": "De ganancia neta, sin importe fijo.",
-     "NUMERO_2": "30",
-     "UNIDAD_2": "%",
-     "ITEM_2_TITULO": "Hasta $1.777.517.481,93",
-     "ITEM_2_DETALLE": "Más un fijo de $44.437.937,05.",
-     "NUMERO_3": "35",
-     "UNIDAD_3": "%",
-     "ITEM_3_TITULO": "Más de $1.777.517.481,93",
-     "ITEM_3_DETALLE": "Más un fijo de $524.367.657,17.",
-     "CIERRE": "Los tramos suben 33,13 %; las alícuotas, no."
-    }
-   ],
-   "nota": "Noticia: ARCA publicó la escala de Ganancias de sociedades para los ejercicios iniciados desde el 1/1/2027 (tramos +33,13 % por inflación; alícuotas 25, 30 y 35 %). Fuente Errepar 4/12; los montos, de la escala que publicaron El Sol, Los Andes, Examedia y Estudio Piccinini, que coinciden entre sí. Placa nv-13 (escala, nunca usada). Descartadas: Bienes Personales (personas físicas), FAL, SiRADIG y paritarias (laborales: ya hubo una pieza laboral en las últimas 4 semanas), balances simplificados para MiPyMEs bonaerenses hasta 2028 (cruza con el eje de auditoría de la semana), prima de emisión en PBA (nicho) y el «Agente de Cálculo» (no le cambia nada a la empresa).",
-   "info": {
-    "text": "Ganancias de sociedades: ARCA publicó la escala para los ejercicios que empiezan en 2027.\n\nLos importes de cada tramo se actualizan 33,13 % por la inflación, y las alícuotas siguen en 25, 30 y 35 %. El primer tramo, al 25 %, llega hasta $177.751.748,19 de ganancia neta imponible. Entre ese monto y $1.777.517.481,93 se paga un fijo de $44.437.937,05 más el 30 % del excedente, y por encima, un fijo de $524.367.657,17 más el 35 %.\n\nQué implica en la práctica: la escala se aplica a los ejercicios iniciados desde el 1 de enero de 2027; para una empresa que cierra en diciembre, es todo el ejercicio 2027. Si la ganancia crece más que la inflación, una parte puede pasar al tramo del 30 o del 35 %, y eso cambia el impuesto que conviene proyectar.\n\n—\n\nProyectamos el impuesto de tu empresa con la escala nueva. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\nFuente: Errepar · escala de Ganancias para personas jurídicas publicada por ARCA\n\n#MDOConsultores #ARCA #Ganancias #Sociedades #Impuestos",
-    "draft": true,
-    "autoPublish": false,
-    "providers": [
-     {
-      "network": "instagram"
-     },
-     {
-      "network": "linkedin"
-     }
-    ],
-    "publicationDate": {
-     "dateTime": "2026-12-09T09:00:00",
-     "timezone": "America/Argentina/Buenos_Aires"
+      "dia": "Miércoles 09/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "nv-13",
+      "imagenes": [
+        "posts/2026-12-09-2.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Impuestos · ARCA",
+          "TITULAR_1": "Ganancias de sociedades:",
+          "TITULAR_2": "la escala que rige desde 2027",
+          "NUMERO_1": "25",
+          "UNIDAD_1": "%",
+          "ITEM_1_TITULO": "Hasta $177.751.748,19",
+          "ITEM_1_DETALLE": "De ganancia neta, sin importe fijo.",
+          "NUMERO_2": "30",
+          "UNIDAD_2": "%",
+          "ITEM_2_TITULO": "Hasta $1.777.517.481,93",
+          "ITEM_2_DETALLE": "Más un fijo de $44.437.937,05.",
+          "NUMERO_3": "35",
+          "UNIDAD_3": "%",
+          "ITEM_3_TITULO": "Más de $1.777.517.481,93",
+          "ITEM_3_DETALLE": "Más un fijo de $524.367.657,17.",
+          "CIERRE": "Los tramos suben 33,13 %; las alícuotas, no."
+        }
+      ],
+      "nota": "Noticia: ARCA publicó la escala de Ganancias de sociedades para los ejercicios iniciados desde el 1/1/2027 (tramos +33,13 % por inflación; alícuotas 25, 30 y 35 %). Fuente Errepar 4/12; los montos, de la escala que publicaron El Sol, Los Andes, Examedia y Estudio Piccinini, que coinciden entre sí. Placa nv-13 (escala, nunca usada). Descartadas: Bienes Personales (personas físicas), FAL, SiRADIG y paritarias (laborales: ya hubo una pieza laboral en las últimas 4 semanas), balances simplificados para MiPyMEs bonaerenses hasta 2028 (cruza con el eje de auditoría de la semana), prima de emisión en PBA (nicho) y el «Agente de Cálculo» (no le cambia nada a la empresa).",
+      "info": {
+        "text": "Ganancias de sociedades: ARCA publicó la escala para los ejercicios que empiezan en 2027.\n\nLos importes de cada tramo se actualizan 33,13 % por la inflación, y las alícuotas siguen en 25, 30 y 35 %. El primer tramo, al 25 %, llega hasta $177.751.748,19 de ganancia neta imponible. Entre ese monto y $1.777.517.481,93 se paga un fijo de $44.437.937,05 más el 30 % del excedente, y por encima, un fijo de $524.367.657,17 más el 35 %.\n\nQué implica en la práctica: la escala se aplica a los ejercicios iniciados desde el 1 de enero de 2027; para una empresa que cierra en diciembre, es todo el ejercicio 2027. Si la ganancia crece más que la inflación, una parte puede pasar al tramo del 30 o del 35 %, y eso cambia el impuesto que conviene proyectar.\n\n—\n\nProyectamos el impuesto de tu empresa con la escala nueva. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\nFuente: Errepar · escala de Ganancias para personas jurídicas publicada por ARCA\n\n#MDOConsultores #ARCA #Ganancias #Sociedades #Impuestos",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-09T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-09-2.png"
+        ],
+        "mediaAltText": [
+          "Ganancias de sociedades: escala para los ejercicios iniciados desde 2027. 25 % hasta $177.751.748,19 de ganancia neta; 30 % hasta $1.777.517.481,93, más un fijo de $44.437.937,05; 35 % por encima, más un fijo de $524.367.657,17."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
     },
-    "media": [
-     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-09-2.png"
-    ],
-    "mediaAltText": [
-     "Ganancias de sociedades: escala para los ejercicios iniciados desde 2027. 25 % hasta $177.751.748,19 de ganancia neta; 30 % hasta $1.777.517.481,93, más un fijo de $44.437.937,05; 35 % por encima, más un fijo de $524.367.657,17."
-    ],
-    "shortener": false,
-    "smartLinkData": {
-     "ids": []
-    },
-    "firstCommentText": "",
-    "hasNotReadNotes": false,
-    "descendants": [],
-    "instagramData": {
-     "type": "POST",
-     "showReelOnFeed": true,
-     "collaborators": []
-    },
-    "linkedinData": {
-     "type": "post",
-     "previewIncluded": true
-    }
-   }
-  },
-  {
-   "dia": "Jueves 10/12",
-   "hora": "9:00",
-   "redes": [
-    "Instagram",
-    "LinkedIn"
-   ],
-   "plantilla": "nv-19",
-   "imagenes": [
-    "posts/2026-12-10-3.png"
-   ],
-   "slots": [
     {
-     "VOLANTA": "Buenos Aires · Ley 15.713",
-     "TITULAR_1": "Apelar ante el Tribunal Fiscal",
-     "TITULAR_2": "ahora tiene una tasa del 0,75 %",
-     "ITEM_1": "Se calcula sobre el impuesto y las multas que se discuten.",
-     "ITEM_2": "Se paga entera al presentar la apelación.",
-     "ITEM_3": "Sin el pago, el recurso se trata como reconsideración ante ARBA.",
-     "CIERRE": "Revisaríamos el costo de apelar antes de presentar el recurso."
-    }
-   ],
-   "nota": "Segunda noticia (ciclo 2): Ley 15.713 de la Provincia de Buenos Aires (BO 02/12/2026), tasa del 0,75 % para apelar ante el Tribunal Fiscal; se paga al presentar el recurso y, sin el pago, la apelación pasa a reconsideración ante ARBA. Fuente Errepar 2/12 y Contadores en Red 3/12; el porcentaje y el plazo de diez días, confirmados en Ámbito, Cadena Nueve, El Marplatense y Criterio. Placa nv-19 (tres puntos en gris azulado, nunca usada).",
-   "info": {
-    "text": "Buenos Aires: apelar ante el Tribunal Fiscal ahora tiene una tasa del 0,75 %.\n\nCon la Ley 15.713, publicada en el Boletín Oficial el 2 de diciembre, la provincia creó la Tasa de Actuación ante el Tribunal Fiscal de Apelación. Es del 0,75 % sobre el impuesto o la multa que se discuten, y también sobre lo que se reclama en un pedido de devolución o de compensación. En las cuestiones formales, o que no tienen un monto, es del 0,2 % del umbral para recurrir.\n\nQué implica en la práctica: la tasa se paga entera al presentar el recurso. Si falta el pago, el Tribunal intima a pagarla en diez días; si no se paga, la apelación se trata como un recurso de reconsideración ante ARBA. Antes de apelar una determinación de Ingresos Brutos, el costo de la tasa entra en la cuenta.\n\n—\n\nAcompañamos a tu empresa en las inspecciones y los recursos ante ARBA. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\nFuente: Errepar · Ley 15.713 de la Provincia de Buenos Aires\n\n#MDOConsultores #ARBA #IngresosBrutos #TribunalFiscal #Impuestos",
-    "draft": true,
-    "autoPublish": false,
-    "providers": [
-     {
-      "network": "instagram"
-     },
-     {
-      "network": "linkedin"
-     }
-    ],
-    "publicationDate": {
-     "dateTime": "2026-12-10T09:00:00",
-     "timezone": "America/Argentina/Buenos_Aires"
+      "dia": "Jueves 10/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "nv-19",
+      "imagenes": [
+        "posts/2026-12-10-3.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Buenos Aires · Ley 15.713",
+          "TITULAR_1": "Apelar ante el Tribunal Fiscal",
+          "TITULAR_2": "ahora tiene una tasa del 0,75 %",
+          "ITEM_1": "Se calcula sobre el impuesto y las multas que se discuten.",
+          "ITEM_2": "Se paga entera al presentar la apelación.",
+          "ITEM_3": "Sin el pago, el recurso se trata como reconsideración ante ARBA.",
+          "CIERRE": "Revisaríamos el costo de apelar antes de presentar el recurso."
+        }
+      ],
+      "nota": "Segunda noticia (ciclo 2): Ley 15.713 de la Provincia de Buenos Aires (BO 02/12/2026), tasa del 0,75 % para apelar ante el Tribunal Fiscal; se paga al presentar el recurso y, sin el pago, la apelación pasa a reconsideración ante ARBA. Fuente Errepar 2/12 y Contadores en Red 3/12; el porcentaje y el plazo de diez días, confirmados en Ámbito, Cadena Nueve, El Marplatense y Criterio. Placa nv-19 (tres puntos en gris azulado, nunca usada).",
+      "info": {
+        "text": "Buenos Aires: apelar ante el Tribunal Fiscal ahora tiene una tasa del 0,75 %.\n\nCon la Ley 15.713, publicada en el Boletín Oficial el 2 de diciembre, la provincia creó la Tasa de Actuación ante el Tribunal Fiscal de Apelación. Es del 0,75 % sobre el impuesto o la multa que se discuten, y también sobre lo que se reclama en un pedido de devolución o de compensación. En las cuestiones formales, o que no tienen un monto, es del 0,2 % del umbral para recurrir.\n\nQué implica en la práctica: la tasa se paga entera al presentar el recurso. Si falta el pago, el Tribunal intima a pagarla en diez días; si no se paga, la apelación se trata como un recurso de reconsideración ante ARBA. Antes de apelar una determinación de Ingresos Brutos, el costo de la tasa entra en la cuenta.\n\n—\n\nAcompañamos a tu empresa en las inspecciones y los recursos ante ARBA. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\nFuente: Errepar · Ley 15.713 de la Provincia de Buenos Aires\n\n#MDOConsultores #ARBA #IngresosBrutos #TribunalFiscal #Impuestos",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-10T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-10-3.png"
+        ],
+        "mediaAltText": [
+          "Buenos Aires, Ley 15.713: apelar ante el Tribunal Fiscal tiene una tasa del 0,75 % sobre el impuesto y las multas que se discuten; se paga al presentar la apelación y, sin el pago, el recurso se trata como reconsideración ante ARBA."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
     },
-    "media": [
-     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-10-3.png"
-    ],
-    "mediaAltText": [
-     "Buenos Aires, Ley 15.713: apelar ante el Tribunal Fiscal tiene una tasa del 0,75 % sobre el impuesto y las multas que se discuten; se paga al presentar la apelación y, sin el pago, el recurso se trata como reconsideración ante ARBA."
-    ],
-    "shortener": false,
-    "smartLinkData": {
-     "ids": []
-    },
-    "firstCommentText": "",
-    "hasNotReadNotes": false,
-    "descendants": [],
-    "instagramData": {
-     "type": "POST",
-     "showReelOnFeed": true,
-     "collaborators": []
-    },
-    "linkedinData": {
-     "type": "post",
-     "previewIncluded": true
-    }
-   }
-  },
-  {
-   "dia": "Viernes 11/12",
-   "hora": "9:00",
-   "redes": [
-    "Instagram",
-    "LinkedIn"
-   ],
-   "plantilla": "po-22",
-   "imagenes": [
-    "posts/2026-12-11-4.png"
-   ],
-   "slots": [
     {
-     "VOLANTA": "Auditoría de empresas",
-     "TITULAR_1": "La misma factura,",
-     "TITULAR_2": "pagada dos veces.",
-     "ANTES": "La misma persona carga, aprueba y paga cada factura. Un pago repetido pasa sin que nadie lo vea.",
-     "DESPUES": "Cada pago se cruza con su factura, cada descuento tiene quien lo autorizó y el stock coincide con los libros.",
-     "CIERRE": "Revisaríamos cada pago contra su factura."
-    }
-   ],
-   "nota": "Auditoría de estados contables (eje 4), tema del banco «la plata que se pierde sin control»: la misma factura pagada dos veces, un descuento sin firma, stock que no cierra. po-22 de respaldo (antes y después; po-24, po-25, po-32 y po-34 bloqueadas). Reel en Motion sobre el claro: casilleros, transformación y tipografía.",
-   "video": {
-    "archivo": "posts/2026-12-11-4.mp4",
-    "asset": "784929761a6c084359cb7dfaf0a91a41",
-    "motion": {
-     "carpeta": "posts/2026-12-11-4-motion"
-    }
-   },
-   "info": {
-    "text": "Una factura pagada dos veces, un descuento que nadie autorizó, stock que no cierra: plata que la empresa pierde sin verla.\n\nPasa cuando la misma persona carga la factura, la aprueba y la paga, o cuando nadie compara lo que dicen los libros con lo que hay en el depósito. Cada caso, por separado, parece chico; juntos se llevan parte del margen todos los meses.\n\nLo que revisaríamos: los pagos a proveedores contra sus facturas, para encontrar los repetidos; cada descuento y cada nota de crédito contra quién los autorizó; y el stock de los libros contra el del depósito.\n\n—\n\nAuditamos los estados contables de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/auditoria-de-empresas\n\n#MDOConsultores #GestiónPyME #Auditoría #EstadosContables #Empresas",
-    "draft": true,
-    "autoPublish": false,
-    "providers": [
-     {
-      "network": "instagram"
-     },
-     {
-      "network": "linkedin"
-     }
-    ],
-    "publicationDate": {
-     "dateTime": "2026-12-11T09:00:00",
-     "timezone": "America/Argentina/Buenos_Aires"
+      "dia": "Viernes 11/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "po-04b",
+      "imagenes": [
+        "posts/2026-12-11-4-v2.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Comercio exterior",
+          "TITULAR_1": "Si tu empresa exporta, el IVA de sus compras se puede recuperar",
+          "ITEM_1": "El IVA de las compras se acumula y no se descuenta",
+          "ITEM_2": "Mientras no se pide, es plata de la empresa parada",
+          "ITEM_3": "El pedido ante ARCA lleva su respaldo y su seguimiento",
+          "ITEM_4": "Armamos el pedido y lo seguimos hasta el final"
+        }
+      ],
+      "nota": "Video de la semana con el texto que elegiste (servicio · comercio exterior): el IVA de las compras de una empresa que exporta se acumula y se puede recuperar con un pedido ante ARCA. Reel en Motion de 15 s sobre el claro (tipografía, diagrama y transformación). Placa de tapa po-04b (lista, nunca usada).",
+      "video": {
+        "archivo": "posts/2026-12-11-4-v2.mp4",
+        "asset": "353e291afe0a01e9dab597db38f9c978",
+        "motion": {
+          "carpeta": "posts/2026-12-11-4-v2-motion"
+        }
+      },
+      "info": {
+        "text": "Si tu empresa exporta, el IVA de lo que compra para exportar se puede recuperar.\n\nLas ventas al exterior no generan IVA, pero las compras para producirlas sí lo pagan. Ese crédito se acumula mes a mes y no tiene contra qué descontarse. La norma permite pedir su recupero ante ARCA, con el respaldo de las exportaciones y de las compras vinculadas.\n\nMientras el pedido no se presenta, ese IVA es plata de la empresa parada.\n\nLo que haríamos: revisar qué compras se vinculan con las exportaciones, armar el pedido con su respaldo y seguirlo ante ARCA hasta el final.\n\n—\n\nAcompañamos a las empresas que importan y exportan. Escribinos: mdo-consultores.com.ar/servicios/comercio-exterior\n\n#MDOConsultores #ARCA #ComercioExterior #IVA #Exportaciones",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-11T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/0dad3bb01eb660b3e1906d54e3dec81d48dad5a8/posts/2026-12-11-4-v2.mp4"
+        ],
+        "mediaAltText": [
+          "Comercio exterior: si la empresa exporta, el IVA de sus compras se acumula y se puede recuperar con un pedido ante ARCA. Mientras no se pide, es plata parada; el estudio arma el pedido y lo sigue hasta el final."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "REEL",
+          "showReelOnFeed": true,
+          "collaborators": [],
+          "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/0dad3bb01eb660b3e1906d54e3dec81d48dad5a8/posts/2026-12-11-4-v2-portada.png"
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      },
+      "eleccion": {
+        "cuando": "2026-12-08T15:05:54.222Z",
+        "indice": 1,
+        "pedido": ""
+      },
+      "alternativas": [
+        {
+          "tipo": "Noticia",
+          "titulo": "Buenos Aires: hasta 2028, el balance de las micro y pequeñas empresas puede ir sin auditoría",
+          "texto": "Buenos Aires extendió hasta 2028 el balance simplificado para las micro y pequeñas empresas con Certificado MiPyME.",
+          "guion": [
+            "Si tu sociedad es bonaerense, micro o pequeña, sus balances hasta 2028 pueden ir sin auditoría.",
+            "Alcanza con la certificación de un contador, legalizada en el Consejo Profesional.",
+            "La condición es el Certificado MiPyME vigente: sin él, la auditoría vuelve a ser obligatoria.",
+            "Revisamos tu certificado y armamos el balance para presentarlo así."
+          ]
+        },
+        {
+          "tipo": "Servicio · Comercio exterior",
+          "titulo": "Si tu empresa exporta, el IVA de sus compras se puede recuperar",
+          "texto": "Si tu empresa exporta, el IVA de lo que compra para exportar se puede recuperar.",
+          "guion": [
+            "Tu empresa exporta y el IVA de sus compras se le acumula.",
+            "Ese IVA se puede recuperar con un pedido ante ARCA.",
+            "Mientras no se pide, es plata de la empresa parada.",
+            "Armamos el pedido y lo seguimos hasta el final."
+          ]
+        },
+        {
+          "tipo": "Solución · Ingresos Brutos",
+          "titulo": "La actividad tiene una alícuota menor y la empresa sigue pagando la general",
+          "texto": "Tu empresa puede estar pagando la alícuota general de Ingresos Brutos en una actividad que tiene una menor.",
+          "guion": [
+            "Tu empresa paga la alícuota general de Ingresos Brutos en una actividad que tiene una menor.",
+            "Según la provincia, la alícuota reducida o la exención se pueden pedir.",
+            "Mientras no se piden, la empresa paga de más todos los meses.",
+            "Revisamos tu actividad en cada provincia y lo pedimos."
+          ]
+        }
+      ]
     },
-    "media": [
-     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-11-4.mp4"
-    ],
-    "mediaAltText": [
-     "Auditoría: la misma factura pagada dos veces, un descuento que nadie autorizó y stock que no cierra son plata que la empresa pierde sin verla; revisaríamos pagos contra facturas, descuentos contra firmas y stock contra libros."
-    ],
-    "shortener": false,
-    "smartLinkData": {
-     "ids": []
-    },
-    "firstCommentText": "",
-    "hasNotReadNotes": false,
-    "descendants": [],
-    "instagramData": {
-     "type": "REEL",
-     "showReelOnFeed": true,
-     "collaborators": [],
-     "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-11-4-portada.png"
-    },
-    "linkedinData": {
-     "type": "post",
-     "previewIncluded": true
-    }
-   }
-  },
-  {
-   "dia": "Sábado 12/12",
-   "hora": "11:00",
-   "redes": [
-    "Instagram"
-   ],
-   "plantilla": "po-23",
-   "imagenes": [
-    "posts/2026-12-12-5.png"
-   ],
-   "slots": [
     {
-     "VOLANTA": "Auditoría de empresas",
-     "TITULAR_1": "Un socio administra,",
-     "TITULAR_2": "los demás aprueban un balance que no vieron armar.",
-     "BAJADA": "La auditoría de los estados contables les da a todos los socios la opinión de un profesional independiente sobre esos números."
+      "dia": "Sábado 12/12",
+      "hora": "11:00",
+      "redes": [
+        "Instagram"
+      ],
+      "plantilla": "po-23",
+      "imagenes": [
+        "posts/2026-12-12-5.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Auditoría de empresas",
+          "TITULAR_1": "Un socio administra,",
+          "TITULAR_2": "los demás aprueban un balance que no vieron armar.",
+          "BAJADA": "La auditoría de los estados contables les da a todos los socios la opinión de un profesional independiente sobre esos números."
+        }
+      ],
+      "nota": "Servicio del eje de la semana: Auditoría de empresas. Problema: un socio administra y los demás aprueban un balance que no vieron armar. po-23 (claro; sv-01 y sv-02 bloqueadas). Sólo Instagram.",
+      "info": {
+        "text": "Un socio administra y los demás aprueban un balance que no vieron armar.\n\nEn muchas sociedades, uno de los socios lleva la gestión y el resto conoce los números recién en la asamblea, cuando tiene que aprobarlos. Si después aparece un error o una diferencia, el balance ya está aprobado y la discusión pasa a ser entre socios.\n\nLa auditoría de los estados contables les da a todos los socios la opinión de un profesional independiente sobre esos números, antes de votarlos.\n\n—\n\nAuditamos los estados contables de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/auditoria-de-empresas\n\n#MDOConsultores #Auditoría #Sociedades #EstadosContables",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-12T11:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-12-5.png"
+        ],
+        "mediaAltText": [
+          "Auditoría de empresas: cuando un socio administra, los demás aprueban un balance que no vieron armar; la auditoría de los estados contables les da la opinión de un profesional independiente."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        }
+      }
     }
-   ],
-   "nota": "Servicio del eje de la semana: Auditoría de empresas. Problema: un socio administra y los demás aprueban un balance que no vieron armar. po-23 (claro; sv-01 y sv-02 bloqueadas). Sólo Instagram.",
-   "info": {
-    "text": "Un socio administra y los demás aprueban un balance que no vieron armar.\n\nEn muchas sociedades, uno de los socios lleva la gestión y el resto conoce los números recién en la asamblea, cuando tiene que aprobarlos. Si después aparece un error o una diferencia, el balance ya está aprobado y la discusión pasa a ser entre socios.\n\nLa auditoría de los estados contables les da a todos los socios la opinión de un profesional independiente sobre esos números, antes de votarlos.\n\n—\n\nAuditamos los estados contables de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/auditoria-de-empresas\n\n#MDOConsultores #Auditoría #Sociedades #EstadosContables",
-    "draft": true,
-    "autoPublish": false,
-    "providers": [
-     {
-      "network": "instagram"
-     }
-    ],
-    "publicationDate": {
-     "dateTime": "2026-12-12T11:00:00",
-     "timezone": "America/Argentina/Buenos_Aires"
-    },
-    "media": [
-     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/a61456873c25f37118a51f10e78d7a4ffea791e5/posts/2026-12-12-5.png"
-    ],
-    "mediaAltText": [
-     "Auditoría de empresas: cuando un socio administra, los demás aprueban un balance que no vieron armar; la auditoría de los estados contables les da la opinión de un profesional independiente."
-    ],
-    "shortener": false,
-    "smartLinkData": {
-     "ids": []
-    },
-    "firstCommentText": "",
-    "hasNotReadNotes": false,
-    "descendants": [],
-    "instagramData": {
-     "type": "POST",
-     "showReelOnFeed": true,
-     "collaborators": []
-    }
-   }
-  }
- ]
+  ]
 }

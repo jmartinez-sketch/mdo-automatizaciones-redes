@@ -538,6 +538,13 @@
       "pieza": "Enfoque de los textos de los videos",
       "decision": "pedido",
       "motivo": "Juan eligió el enfoque directo para todos los videos y «la cuenta» cuando haya números, y descartó «Lo que encontramos» y «mito y realidad». Los tres textos del viernes 11/12 se reescribieron así en el panel, antes de que eligiera."
+    },
+    {
+      "fecha": "2026-12-08",
+      "semana": 50,
+      "pieza": "Video del viernes 11/12: elección del texto",
+      "decision": "eligio",
+      "motivo": "De las tres alternativas (noticia, servicio, solución), Juan eligió el servicio: comercio exterior, recupero del IVA de exportaciones (índice 1, sin pedido extra). Primera elección con el sistema de tres textos: tipo «servicio». La semana próxima van primero la noticia o la solución."
     }
   ]
 }

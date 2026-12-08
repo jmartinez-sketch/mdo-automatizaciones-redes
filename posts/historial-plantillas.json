@@ -639,11 +639,13 @@
       "fecha": "2026-12-11",
       "semana_iso": 50,
       "slot": "gestion",
-      "template": "pendiente",
+      "template": "po-04b",
       "linkedin": null,
       "formato": "video",
-      "video": "pendiente · Juan elige entre tres textos",
-      "nota": "Video de la semana, pendiente: Juan no aprobó el Reel de auditoría «La misma factura, pagada dos veces» (po-22, casilleros sobre el claro) y pidió elegir antes entre tres textos. Alternativas: noticia (balances simplificados para MiPyMEs bonaerenses hasta 2028, Disp. DPPJ 83/2026), servicio (comercio exterior: recupero del IVA de exportaciones) y solución (alícuota reducida o exención de Ingresos Brutos que nadie pidió). Esta entrada se completa cuando se arma el video."
+      "video": "motion · tipografia+diagrama+transformacion",
+      "nota": "Video de la semana con el texto que eligió Juan entre tres (servicio · comercio exterior, recupero del IVA de exportaciones). Reel en Motion de 15 s sobre el claro: cuatro frases directas arriba y un diagrama abajo (Compras deja caer bloques de IVA que se apilan, la pila queda parada bajo un reloj y viaja al pedido ante ARCA, que se tilda). Recursos: tipografía, diagrama y transformación (los menos recientes junto con casilleros). Placa de tapa po-04b (lista, nunca usada, del pool de servicios). Reemplaza al Reel de auditoría «La misma factura, pagada dos veces» que Juan no aprobó · un solo post IG+LinkedIn (Reel)",
+      "servicio": "Comercio exterior",
+      "tema": "Comercio exterior: el IVA de las compras de una empresa que exporta se acumula y se puede recuperar con un pedido ante ARCA"
     },
     {
       "fecha": "2026-12-12",
