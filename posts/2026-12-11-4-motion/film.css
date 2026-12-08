@@ -1,0 +1,20 @@
+/* La grilla de casilleros de este film, sobre el degradé claro: navy para lo que está, papel para la
+   factura, punteado para lo que falta. Todo con esquinas rectas y un solo acento. */
+.au-iso { position:absolute; top:-120px; right:-380px; width:1836px; opacity:.05 }
+.au-iso svg { display:block; width:100%; height:auto }
+.au-vol, .au-tag { font-family:"Chivo-700", var(--mono, ui-monospace, monospace); font-weight:700; text-transform:uppercase;
+  font-size:40px; line-height:48px; letter-spacing:.12em; white-space:nowrap; color:color-mix(in srgb, var(--ground) 72%, transparent) }
+.au-box { position:absolute; box-sizing:border-box }
+.au-sol, .au-dash, .au-fill, .au-inv, .au-rot { position:absolute; inset:0; box-sizing:border-box }
+.au-sol { border:3px solid color-mix(in srgb, var(--ground) 40%, transparent) }
+.au-dash { border:4px dashed color-mix(in srgb, var(--ground) 62%, transparent); opacity:0 }
+.au-fill { background:var(--ground); transform-origin:50% 100%; transform:scaleY(0) }
+.au-inv { background:var(--second); border:4px solid var(--ground); opacity:0 }
+.au-inv .icono { position:absolute; left:56px; top:27px; color:var(--ground) }
+.au-tick { position:absolute; left:46px; top:46px; width:92px; height:92px; color:var(--second); opacity:0 }
+.au-tick .icono { display:block }
+.au-rot { opacity:0 }
+.au-lbl { font-family:"OpenSans-700", var(--sans, system-ui, sans-serif); font-weight:700; font-size:40px; line-height:46px;
+  letter-spacing:-0.01em; color:var(--ground); white-space:nowrap }
+.au-fila { font-family:"OpenSans-700", var(--sans, system-ui, sans-serif); font-weight:700; font-size:52px; line-height:60px;
+  letter-spacing:-0.01em; color:var(--ground); white-space:nowrap }

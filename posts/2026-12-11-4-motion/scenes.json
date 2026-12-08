@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "stage": "final",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60,
+ "background": "#C8CCD4",
+ "look": "Sobre el degradé claro de servicios, una grilla de doce casilleros que se completa como los pagos del mes y se transforma: la misma factura cae en dos casilleros, después un descuento queda sin firma y al final la grilla se parte en libros y depósito y falta un casillero. Los tres casilleros con problema se ordenan en una columna con lo que revisaríamos. Un solo acento: el navy sobre el claro.",
+ "scenes": [
+  { "id": "titulo", "name": "El titular", "dur": 3.4, "desc": "La misma factura, pagada dos veces, como en la placa; el titular sube a encabezado y aparecen los casilleros vacíos." },
+  { "id": "pagos", "name": "Los pagos del mes", "dur": 5.6, "desc": "Los casilleros se completan como los pagos del mes; uno es una factura, y una copia de ese casillero cae en otro lugar de la grilla." },
+  { "id": "descuentos", "name": "Los descuentos", "dur": 5, "desc": "La grilla pasa a ser los descuentos: todos llevan su tilde, menos uno, que se vacía y queda sin firma." },
+  { "id": "stock", "name": "El stock", "dur": 5, "desc": "La grilla se parte en dos, los libros y el depósito, y en el depósito falta un casillero." },
+  { "id": "revisar", "name": "Lo que revisaríamos", "dur": 6.4, "desc": "La empresa pierde plata sin verla: los tres casilleros con problema se ordenan en una columna y cada uno se completa con lo que revisaríamos." },
+  { "id": "firma", "name": "Firma", "dur": 3.4, "desc": "El logo de MDO Consultores y el servicio: Auditoría de empresas." }
+ ]
+}
