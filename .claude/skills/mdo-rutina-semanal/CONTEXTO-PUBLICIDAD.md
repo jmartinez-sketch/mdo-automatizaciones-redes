@@ -108,9 +108,9 @@ Por orden de peso comercial:
     - la **primera oración es el titular** (clara, con el tema, sin emoji, hasta ~90 caracteres);
     - el cuerpo cuenta qué cambió, a quién le toca y qué conviene hacer;
     - cierra con la página del servicio.
-- **Jueves.** Siempre noticia (Juan, 24/11/2026: «quiero que te enfoques más en noticias»): la segunda noticia de la semana, en carrusel, en la historia en video o en el feed. Si no hay una segunda que valga, una actualización de una noticia anterior o la del miércoles en profundidad. Ya no hay encuesta, CTA ni cita.
+- **Jueves.** Desde el 08/12/2026, el video de la semana, como Reel: Juan elige entre tres textos de tipos distintos (una noticia, un servicio, una solución…). Del 24/11 al 08/12/2026 fue siempre noticia. Ya no hay encuesta, CTA ni cita.
 - **Viernes (gestión PyME).** El eje lo fija la rotación. Mejor una situación concreta de la empresa que una moraleja. Sin números ni plazos.
-- **Sábado (servicio).** ❌ No describir el servicio con su lista de tareas: fueron los peores posts de septiembre. ✅ **Un problema concreto + el servicio que lo resuelve**, en una línea, como un anuncio. Ejemplo: "Tu empresa puede estar pagando Ingresos Brutos donde no corresponde → Análisis integral de Ingresos Brutos". Mientras dure la pauta, preferir los dos servicios de campaña.
+- **Sábado (servicio).** Rota por **todos** los servicios de la sección 5, no sólo por los cinco ejes (Juan, 08/12/2026): el que hace más tiempo que no sale. ❌ No describir el servicio con su lista de tareas: fueron los peores posts de septiembre. ✅ **Un problema concreto + el servicio que lo resuelve**, en una línea, como un anuncio. Ejemplo: "Tu empresa puede estar pagando Ingresos Brutos donde no corresponde → Análisis integral de Ingresos Brutos". Mientras dure la pauta, preferir los dos servicios de campaña.
 
 ## 5. Servicios del estudio y su página
 

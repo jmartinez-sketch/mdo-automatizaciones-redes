@@ -168,6 +168,18 @@
       "tema": "contenido",
       "regla": "Juan quiere más publicaciones sociales (un logro de un socio o del equipo). Van con una foto real de la persona que pase Juan (si el logro es deportivo, la del deporte, no la de la web) y en diseño propio armado en Claude Design con la familia Institucional del manual: la foto en blanco y negro con velo navy, mensaje corto, isotipo chico y criterio de diseñador (jerarquía clara, aire, todo alineado). Una placa de sólo texto no alcanza. La persona se presenta con su credencial («Contador público · Socio de MDO Consultores»), nunca con «socio del estudio desde hace años». Los hechos se verifican antes de escribir (resultado, fecha, premio) y el texto cierra con orgullo sobrio, sin hablar de clientes. El diseño aprobado es posts/2026-12-04-social.png.",
       "origen": "Juan, 04/12/2026, sobre la felicitación a Gonzalo Gutiérrez Taboada: «muy berreta… incluir alguna foto de él… algo con un poco más de amor» y «socio, el estudio hace años, está mal puesto, tenés que ser más profesional». Eligió la placa con la foto del pateo y la programó para el mismo día a las 16."
+    },
+    {
+      "desde": "2026-12-08",
+      "tema": "video",
+      "regla": "El video de la semana sale siempre el jueves, como Reel en Instagram y LinkedIn, y no se hace hasta que Juan elige: el armado del lunes deja en el panel tres alternativas de texto de tipos distintos (una noticia, un servicio, una solución u otro) y con la que elige se arma el video. Que varíe de semana a semana, sin un formato fijo. Corto (12 a 15 s), con el gancho en el primer segundo y con movimiento, una sola idea y un caso concreto; lo que no funcionó fueron placas animadas que explican un concepto en 28 segundos.",
+      "origen": "Juan, 08/12/2026: «tenemos que mejorar los videos que subimos, más que nada el contenido y el engagement… viene siendo malo», «no quiero tampoco que sea algo fijo sino que vaya variando» y «en vez de dejarme directamente el video, me ponés para elegir entre 3 alternativas de texto y con la que te confirme armás el video». Eligió que el video salga siempre el jueves. Los seis Reels del 02/10 al 04/12 perdían entre el 58 y el 81 % de la gente en los primeros 3 segundos."
+    },
+    {
+      "desde": "2026-12-08",
+      "tema": "contenido",
+      "regla": "Los servicios rotan por toda la lista de la web (sección 5 de CONTEXTO-PUBLICIDAD.md), no sólo por los cinco ejes: el sábado y la alternativa de servicio del video toman el que hace más tiempo que no sale (campo servicio del historial), y nunca el mismo que el viernes de esa semana.",
+      "origen": "Juan, 08/12/2026: «veo que los videos solo los hacemos sobre auditoría. No entiendo por qué no diversificás sobre toda la gama de servicios que tenemos». Esa semana el viernes y el sábado fueron los dos de auditoría."
     }
   ],
   "decisiones": [
@@ -506,6 +518,13 @@
       "pieza": "Viernes 11/12 · Reel en Motion de auditoría «La misma factura, pagada dos veces» (grilla de casilleros sobre el claro, 29 s)",
       "decision": "rechazado",
       "motivo": "Juan aprobó el miércoles, el jueves y el sábado, pero no el Reel: «no me gustó». Y por chat: «tenemos que mejorar los videos que subimos, más que nada el contenido y el engagement de los mismos… viene siendo malo». Pidió el video en texto primero y tres alternativas en texto antes de armar nada. Los números de los últimos seis Reels (02/10 al 04/12): entre el 58 y el 81 % de la gente lo pasa en los primeros 3 segundos, la mirada promedio es de 4 a 7 segundos y el alcance, de 27 a 38 personas; la foto de Gonzalo llegó a 709."
+    },
+    {
+      "fecha": "2026-12-08",
+      "semana": 50,
+      "pieza": "Video de la semana: cómo se arma y de qué trata",
+      "decision": "pedido",
+      "motivo": "Juan pidió definir un enfoque para los videos antes de armar otro («no quiero que armes el video aún, quiero que definamos un enfoque del contenido de los videos»), que vaya variando entre noticias, servicios y soluciones, elegir entre tres textos en el panel antes de que se haga el video, que salga siempre el jueves y que los servicios recorran toda la lista. Se cambió el panel de Dirección MDO, la rutina y la skill. Para el viernes 11/12 quedaron tres textos para elegir: balances simplificados para MiPyMEs bonaerenses (noticia), recupero del IVA de exportaciones (comercio exterior) y alícuota reducida de Ingresos Brutos que nadie pidió (solución)."
     }
   ]
 }

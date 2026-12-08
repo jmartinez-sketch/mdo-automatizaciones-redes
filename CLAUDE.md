@@ -48,7 +48,7 @@ Esto instala `node_modules` + Chromium (lleva ~30-60s la primera vez).
 **Trigger automático**: una sola rutina, **«MDO - Automatizaciones Redes»** (Claude Code on the Web), que corre **de lunes a viernes a las 7:50, 13:50 y 19:50 hs Argentina** (desde el 21/10/2026, pedido de Juan: ese día regeneró el post del viernes un miércoles y no había pasada que lo subiera a Metricool; del 14/10 al 21/10 corría sólo los lunes, cada hora; del 05/10 al 13/10, cada hora de lunes a sábado, y antes 3 veces por día), y decide sola qué toca:
 
 - **La primera pasada del lunes**: arma la semana completa (si falla, la reintentan las pasadas siguientes, hasta el martes).
-- **Las demás pasadas**: reponen las placas que Juan regeneró en el panel y mandan a Metricool las que ya aprobó (paso 7c de la skill). Si no hay nada, terminan en una línea.
+- **Las demás pasadas**: reponen las placas que Juan regeneró en el panel, mandan a Metricool las que ya aprobó y arman el video del jueves con el texto que Juan eligió (paso 7c de la skill). Si no hay nada, terminan en una línea.
 - **Lo que Juan regenere después de las 19:50 del viernes** (el post del sábado, en semanas pares) no tiene pasada que lo reponga: hay que pedirlo a mano en la sesión («reponé lo que regeneré»).
 
 Hasta el 25/09/2026 eran dos rutinas (la semanal y «MDO - Reponer placas regeneradas»); Juan pidió juntarlas.
@@ -138,11 +138,14 @@ out/                    PNGs de prueba locales (en .gitignore)
 - ✅ Botón "Regenerar" en el panel Publicaciones de Dirección MDO (22/09/2026). **La imagen no puede viajar sola** desde el panel (Metricool sólo acepta URLs públicas y una página publicada no puede publicar una): la placa nueva la publica la rutina de reposición leyendo `pendienteImagen`. Ver el paso 7c de la skill.
 - ✅ Aprobar primero, Metricool después (24/09/2026): la rutina no crea posts en Metricool; los crea el panel al aprobar. El 24/09 dos posts regenerados salieron con la imagen vieja porque ya estaban en Metricool: esto lo evita.
 - ✅ La única excepción (confirmada por Juan el 11/11/2026): un post que Juan **ya aprobó** y regeneró lo programa la pasada de reposición, sin preguntar (paso 7c). `.claude/settings.json` ya permite `createScheduledPost` y `updateScheduledPost`. Igual, el 10 y el 11/11 la pasada se frenó a pedir permiso: el post del sábado 14/11 quedó sin programar hasta que Juan lo aprobó a mano desde el panel. Si vuelve a pedir permiso, esas dos herramientas tienen que estar en «Permitir siempre» en el conector de Metricool de claude.ai (https://claude.ai/customize/connectors); Juan las dejó así el 11/11/2026.
+- ✅ El video del jueves se elige entre tres textos (decisión de Juan, 08/12/2026): el panel muestra tres alternativas de tipos distintos en el post del jueves, Juan elige una (o pide otras tres) y recién ahí se arma el video. Sale siempre el jueves, como Reel.
 - ✅ Video semanal en Motion (decisión de Juan, 26/10/2026): un film por escenas que la rutina escribe y graba sin abrir la página de Motion, con el reproductor del propio tipo (`scripts/motion-video.js`). Marca del design system, recursos que cambian cada semana, íconos y nunca emojis. La escena de receta queda de plan B.
 
 ## Video semanal (desde el 23/09/2026; en Motion desde el 02/11/2026)
 
-Todas las semanas sale **un video**, alternando: semana ISO **impar** → la historia del jueves; semana **par** → el post del viernes en el feed (Reel 9:16 + LinkedIn).
+**Desde el 08/12/2026 el video sale siempre el jueves**, como Reel en el feed de Instagram y en LinkedIn, y **Juan elige el texto antes de que se haga**: el armado del lunes deja en el panel tres alternativas de tipos distintos (una noticia, un servicio de toda la lista de la web, una solución…); con la que elige, la pasada siguiente arma el video (12 a 15 s, el gancho en el primer segundo) y vuelve al panel para aprobar. El viernes va siempre placa. Juan, 08/12/2026: «tenemos que mejorar los videos… el contenido y el engagement… viene siendo malo» y «no quiero que sea algo fijo sino que vaya variando». Detalle en la sección «El video del jueves: tres textos para elegir» de la skill.
+
+Hasta el 08/12/2026 salía un video por semana alternando: semana ISO **impar** → la historia del jueves; semana **par** → el post del viernes en el feed (Reel 9:16 + LinkedIn).
 
 **Desde el 02/11/2026 el video se hace en Motion** (decisión de Juan, 26/10/2026). Ese día comparó el mismo Reel hecho con la receta y hecho en Motion, y eligió Motion: «creo que me gusta más esta versión».
 
@@ -168,7 +171,8 @@ La estrategia de las redes vive en `.claude/skills/mdo-rutina-semanal/CONTEXTO-P
 - El estudio trabaja **sólo para empresas**.
 - El orgánico es la vidriera para quien llega desde un anuncio, y la noticia del miércoles se publica como nota en la web.
 - Ejes por peso comercial: Ingresos Brutos, IVA/MiPyME, sociedades, auditoría, contabilidad. **Empleadores (sueldos) en pausa desde el 24/11/2026** (Juan: «disminuí las publicaciones sobre cosas vinculadas a sueldos… enfocate en los otros servicios»): salió de la rotación del viernes, y una noticia laboral va sólo si es claramente la más importante de la semana.
-- **Más noticias** (24/11/2026, Juan: «quiero que te enfoques más en noticias»): el jueves es siempre noticia; en el ciclo 2 va una segunda noticia en el feed, ya no la placa institucional.
+- **Más noticias** (24/11/2026, Juan: «quiero que te enfoques más en noticias»): del 24/11 al 08/12/2026 el jueves fue siempre noticia. Desde el 08/12/2026 el jueves es el video, y una de sus tres alternativas es siempre una noticia.
+- **Todos los servicios** (08/12/2026, Juan: «no entiendo por qué no diversificás sobre toda la gama de servicios que tenemos»): el servicio del sábado y el de la alternativa del video rotan por toda la lista de la web, no sólo por los cinco ejes; el que hace más tiempo que no sale.
 - Cada post cierra con la página de su servicio. Nunca se invita a llamar.
 - Es contenido; el diseño sigue siendo el del design system.
 - **Placas nuevas** (26/11/2026, Juan: «me gustan las plantillas… agregalas»): el kit sumó cinco placas de Novedades para que las noticias no se vean todas iguales: `nv-11` con foto, `nv-12` cronograma, `nv-13` escala de cifras, `nv-14` provincias y `nv-15` en papel. El 27/11/2026 pidió otras cinco con fondos distintos y aprobó cuatro (rechazó la de la fecha en un bloque azul): `nv-16` antes y ahora (mitad papel, mitad azul), `nv-17` cifra sobre el claro, `nv-18` foto completa y `nv-19` tres puntos en gris azulado. Cómo se usan, en el mapa del kit de la skill.

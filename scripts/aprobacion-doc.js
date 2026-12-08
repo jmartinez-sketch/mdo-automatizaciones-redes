@@ -162,6 +162,9 @@ async function placaDe(templateId) {
       ...(p.video && p.video.asset ? { video: { asset: String(p.video.asset), archivo: p.video.archivo || '',
         ...(p.video.spec ? { spec: p.video.spec } : {}),
         ...(p.video.motion ? { motion: { carpeta: String(p.video.motion.carpeta || '') } } : {}) } } : {}),
+      // El video del jueves (desde el 08/12/2026): llega sin video, con tres textos para que
+      // Juan elija en el panel ({ tipo, titulo, guion, texto }). La elección queda en `eleccion`.
+      ...(Array.isArray(p.alternativas) && p.alternativas.length ? { alternativas: p.alternativas, eleccion: p.eleccion || null } : {}),
     });
   }
   const doc = {

@@ -98,8 +98,8 @@ Al elegir plantilla dentro de cada pool, **preferir la variante cuyo fondo coinc
 |---|---|---|---|---|---|---|
 | ~~1~~ | **Lunes** | **NO se publica** — solo corre la rutina | — | — | — | — |
 | 2 | Miércoles 9hs | Noticia de la semana | `po-13d` (ancla) | comparte la vertical | Gmail newsletter | nunca |
-| 3 | Jueves 9hs    | Siempre noticia: carrusel, historia en video o segunda noticia en el feed — **ciclo de 4** (*) | según ciclo | `li-01` / `li-02` / `li-03` (solo si es historia) | Noticias de la semana | **semanas impares** (la historia) |
-| 4 | Viernes 9hs   | Gestión PyME (foco en un servicio) | mapa del kit (**) | comparte la vertical | Generado por LLM | **semanas pares** (Reel + LinkedIn) |
+| 3 | Jueves 9hs    | **El video de la semana, todas las semanas** (desde el 08/12/2026): un Reel con el texto que Juan elige entre tres alternativas. Ver «El video del jueves» | placa de tapa según el tipo | el mismo Reel | Noticias, servicios o soluciones | **siempre** |
+| 4 | Viernes 9hs   | Gestión PyME (foco en un servicio); la primera semana del mes, el carrusel de calendario | mapa del kit (**) | comparte la vertical | Generado por LLM | nunca (desde el 08/12/2026) |
 | 5 | Sábado 11hs (***) | Spotlight de servicio (quincenal) | mapa del kit | — (solo IG) | Generado por LLM | nunca |
 
 (*) **Jueves — ciclo de 4 semanas, siempre noticia** (desde el 24/11/2026), ver sección 3b: carrusel, historia en video (las semanas impares) y la segunda noticia en el feed (ciclo 2; del 18/10 al 24/11/2026 era una placa institucional). Desde el 07/10/2026 no hay encuesta ni cita.
@@ -142,7 +142,7 @@ Pedido de Juan: *"los diseños de las placas están siendo muy similares"*. Al 0
 1. **Cada semana, por lo menos una placa con foto o con número grande** (tabla de abajo).
 2. **Nunca dos placas de texto sobre navy seguidas en la grilla del feed.** Se mira el orden de publicación, contando el último post de feed de la semana anterior. Las historias no cuentan: no aparecen en la grilla.
 3. **Miércoles: si la noticia trae una fecha o un número propio, va con una placa de número grande** en lugar de `po-13d`. Puede ser un vencimiento o un plazo («15 días para…»), o una cantidad («3 jurisdicciones»). `po-13d` sigue siendo la placa por defecto cuando la noticia no tiene un número que la represente. El número tiene que estar en la fuente: no se inventa ni se redondea.
-4. **La primera semana del mes (el jueves cae entre el 1 y el 7), el jueves va con el carrusel de calendario** (`ca-cover` + `ca-q1` + `ca-q2`), con los vencimientos del mes que le tocan a una empresa: IVA, Ganancias sociedades, F.931, Ingresos Brutos y Convenio Multilateral. **Cada fecha tiene que salir del calendario oficial** (ARCA, o el calendario mensual de Errepar). Si no se puede verificar cada fecha, ese mes no hay carrusel y el jueves sigue su ciclo normal. Si esa semana es impar, el video pasa al viernes (Reel), porque el carrusel no se anima.
+4. **La primera semana del mes (el jueves cae entre el 1 y el 7), el carrusel de calendario** (`ca-cover` + `ca-q1` + `ca-q2`) **va el viernes** de esa semana, en lugar de la placa de gestión (hasta el 08/12/2026 iba el jueves; desde entonces el jueves es el video), con los vencimientos del mes que le tocan a una empresa: IVA, Ganancias sociedades, F.931, Ingresos Brutos y Convenio Multilateral. **Cada fecha tiene que salir del calendario oficial** (ARCA, o el calendario mensual de Errepar). Si no se puede verificar cada fecha, ese mes no hay carrusel y el jueves sigue su ciclo normal.
 5. **Todas las placas del kit están en juego** (mapa de abajo, desde el 18/10/2026): entre las que encajan con el contenido del día, gana **la menos usada** (`node scripts/grupos-kit.js --usos`).
 
 #### 🗺️ Mapa del kit: todas las placas en juego (pedido de Juan, 18/10/2026)
@@ -211,6 +211,52 @@ Instagram dejó de priorizar el cuadrado: **la grilla del perfil ahora muestra t
 - **Zona segura**: logo, titular y CTA lejos de los bordes superior e inferior (la grilla 3:4 le recorta ~12% arriba/abajo a un post 4:5). Los templates ya traen padding generoso; si se edita uno, no bajar de ese margen.
 - En las **historias**, además, dejar libre el ~15% superior e inferior (ahí Instagram superpone su UI). Renderizar con `?safe=1` para ver los overlays de zona segura.
 - (Opción cero-recorte: 3:4 → 1080×1440, pero requiere rediseñar la altura de los templates. El 4:5 es el estándar y ya está validado en producción.)
+
+### 🎬 El video del jueves: tres textos para elegir (desde el 08/12/2026) — manda sobre las reglas de video de abajo
+
+Juan, 08/12/2026: «tenemos que mejorar los videos que subimos, más que nada el contenido y el engagement de los mismos… viene siendo malo». «No quiero tampoco que sea algo fijo sino que vaya variando: puede ser un video de una noticia, un video de un servicio que prestamos nosotros, un video de una solución». «Los jueves, en vez de dejarme directamente el video, me ponés para elegir entre 3 alternativas de texto y con la que te confirme armás el video». Eligió que el video salga **siempre el jueves**. Y sobre los servicios: «no entiendo por qué no diversificás sobre toda la gama de servicios que tenemos».
+
+Lo que lo motivó (Metricool, los seis Reels del 02/10 al 04/12/2026): entre el 58 y el 81 % de la gente los pasaba en los primeros 3 segundos, miraban de 4 a 7 segundos de videos de 28 y llegaban a 27–38 personas. La foto de Gonzalo (04/12) llegó a 709.
+
+**Cómo queda la semana:**
+
+| Día | Qué sale |
+|---|---|
+| Miércoles 9 hs | La noticia (placa), como siempre |
+| **Jueves 9 hs** | **El video de la semana, todas las semanas**: un Reel en el feed de Instagram y en LinkedIn, el mismo video |
+| Viernes 9 hs | Gestión: **siempre placa**, nunca video. La primera semana del mes va el carrusel de calendario (`ca-*`) en lugar de la placa de gestión |
+| Sábado 11 hs (semanas pares) | Un servicio, sólo Instagram, rotando por **todos** los servicios de la web (paso 3c) |
+
+Ya no hay historias de Instagram ni horizontales `li-*`. La segunda noticia del jueves, el carrusel `cb-*` y la historia salen de la grilla; cualquiera puede volver como alternativa del video.
+
+**1. El armado del lunes no hace el video: escribe tres alternativas de texto**, cada una de un tipo distinto, y las deja en el post del jueves del panel (paso 7b):
+
+- **Noticia**: una novedad de la semana que no sea la del miércoles (o la del miércoles con otro ángulo, si no hay otra que valga), con la cuenta hecha si trae números. Ej.: «ARBA le reclama $20 millones a tu empresa: para discutirlo, primero hay que pagar $150.000». El ejemplo va en condicional y la cuenta sale de la cifra de la fuente.
+- **Servicio**: uno de **todos** los servicios de la web (sección 5 de `CONTEXTO-PUBLICIDAD.md`), no sólo los cinco ejes: comercio exterior, impuestos internacionales, tasas municipales, asesoramiento estratégico y financiero, certificaciones, representación de empresas extranjeras… El que hace más tiempo que no sale (campo `servicio` del historial), distinto del eje del viernes y del sábado de esa semana. Un problema concreto de la empresa y el servicio que lo resuelve, sin números ni fechas.
+- **Solución**: un problema de plata o de riesgo que el estudio resuelve, contado como caso típico (del banco de temas del viernes o uno nuevo con ese enfoque), sin números ni fechas.
+- Otros tipos valen si suman variedad (mito y realidad, lista para guardar, antes y después). Lo que importa: tres tipos distintos, ninguno con un tema de los últimos 3 meses, y la variedad también de semana a semana (si Juan eligió servicio, la semana siguiente la noticia o la solución van primero).
+
+Cada alternativa es `{ tipo, titulo, guion, texto }`. El `guion` ya es el video, en 4 o 5 líneas con su segundo («0 s · «…»»):
+
+- de 12 a 15 segundos;
+- el gancho en el primer segundo y con movimiento (el problema o la cifra, nunca un título que entra despacio);
+- una sola idea;
+- el cierre con lo que haría el estudio y el logo.
+
+`texto` es la primera línea del posteo. Se pasan por `revisar-textos.js` (con `--semana` controla también las alternativas).
+
+**2. Juan elige en el panel** (o pide otras tres, con un pedido opcional). La elección queda en el post: `eleccion: { indice, cuando, pedido }`, con `indice: -1` si pidió otras tres.
+
+**3. La pasada siguiente arma el video** (paso 7c): si un post trae `eleccion` y no tiene `video.asset`:
+
+- Con `indice` 0, 1 o 2: escribir el film en Motion con esa alternativa y el `pedido` (`motion/LEEME.md`), revisarlo como en el paso 4c y grabarlo. Renderizar la placa de tapa: la del pool que corresponde al tipo (noticia → miércoles; servicio → sábado; solución → viernes), la menos usada. Subir todo a `main` y el MP4 como asset del artifact. Dejar el post como cualquier video: `video.asset`, `video.motion.carpeta`, `info.media` con el MP4, `instagramData.type: REEL` con `videoThumbnailUrl` = la portada, `imagenes`, `placas`, `slots`, `info.text` completo (con la estructura del paso 7 según el tipo) y `plantilla`. Las `alternativas` y la `eleccion` quedan como registro.
+- Con `indice: -1`: escribir tres alternativas nuevas teniendo en cuenta el pedido y borrar la `eleccion`.
+- Contarle a Juan en dos líneas y mandarle el video con `SendUserFile` (proactive). Anotar en el historial (`video`, `servicio`) y en el aprendizaje qué tipo eligió: con las elecciones de varias semanas se sabe qué le gusta.
+- Si el miércoles a las 13:50 todavía no eligió, recordárselo en una línea: sin elección no hay video, y el jueves no sale nada (video o nada).
+
+**4. Medir** una vez por mes, en Metricool (Reels: `IGRE30` saltos en los primeros 3 s, `IGRE24` tiempo medio de visualización, `IGRE11` alcance), y anotarlo en el aprendizaje. La meta: que menos de la mitad lo pase en los primeros 3 segundos y que lo miren más de 8 segundos.
+
+Lo de abajo sobre el video (Motion, marca, recursos que cambian, sin sonido, sin encuestas, sin gente, la revisión del paso 4c) sigue valiendo en todo lo que no choque con esto. Lo que cambió: el día (siempre jueves), el formato (siempre Reel), el largo (12 a 15 s en vez de 20 a 30) y que el texto lo elige Juan antes de que se haga.
 
 ### 🎬 Regla dura — un video por semana, alternando historia y feed (desde el 23/09/2026; formato nuevo desde el 07/10/2026)
 
@@ -647,6 +693,8 @@ El viernes NO está atado a `po-04`. Los 18 ids de abajo son del catálogo viejo
 
 ### 3b. Generar contenido del jueves
 
+> ⚠️ **Desde el 08/12/2026 el jueves es siempre el video de la semana**, con tres alternativas de texto que elige Juan (sección «El video del jueves: tres textos para elegir», arriba). El ciclo de 4 de abajo, la segunda noticia, el carrusel `cb-*` y la historia quedan como referencia: cualquiera puede volver como alternativa del video.
+
 **Ciclo de 4 semanas** (antes era un simple par/impar que dejaba el jueves siempre igual):
 
 ```bash
@@ -735,7 +783,7 @@ Objetivo: un post de **Servicios** que funcione como un anuncio: **un problema c
 
 - **Día/hora**: sábado de esa semana, 11hs Argentina (`-03:00`)
 - **Red**: **SOLO Instagram** (NO LinkedIn — es un post liviano de marca)
-- **Servicio**: uno del **mismo eje que el viernes de esa semana** → `SERVICIO_IDX=$(( ($(date +%V) + 4) % 5 ))` (tabla del paso 3.1), con el nombre exacto que tiene en la web.
+- **Servicio**: desde el 08/12/2026, **cualquiera de todos los servicios de la web** (sección 5 de `CONTEXTO-PUBLICIDAD.md`), con el nombre exacto que tiene en la web: el que hace más tiempo que no sale (campo `servicio` del historial), distinto del eje del viernes y de la alternativa de servicio del jueves de esa semana. Juan, 08/12/2026: «no entiendo por qué no diversificás sobre toda la gama de servicios que tenemos». Hasta esa fecha era uno del mismo eje que el viernes.
 
 **Placa — todas las de servicios del mapa del kit (regla «Variedad visual»), descartando las bloqueadas** (slot `spotlight`): `sv-01` (= `po-16` = `mn-04` = `sv-04`), `sv-02`, `sv-05` (= `po-04`), `sv-06`, `sv-07`, `sv-08`, `po-04b`, `po-23` y `po-25`. Entre las que encajan con el servicio y el problema, la menos usada (`node scripts/grupos-kit.js --usos`). Hasta el 18/10/2026 el pool era de 6 placas del catálogo viejo.
 
@@ -1112,6 +1160,7 @@ El panel **no se republica**: lee el documento `paneles/publicaciones` de la bas
 - `video` (sólo el post que salió en video): `{ "archivo": "posts/YYYY-MM-DD-N.mp4", "asset": "<id>", "motion": { "carpeta": "posts/YYYY-MM-DD-N-motion" } }` para el video de Motion (desde el 02/11/2026), o con `"spec": <la receta, el objeto>` en vez de `motion` si salió con el plan B del paso 4c. Con `motion`, el botón Regenerar del panel rehace la placa y el texto, y el video lo rehace la pasada de reposición (7c); con `spec`, el panel muestra y regenera la receta. El `asset` sale de subir el MP4 al artifact **antes** de generar el documento, con la herramienta `Artifact`: `action: publish` · `url: https://claude.ai/code/artifact/5c6970b0-11fd-4148-a1b6-abf5eabf6790` · `file_path: posts/YYYY-MM-DD-N.mp4` · `asset: true`. La respuesta trae el id (32 caracteres). Con eso el panel muestra el video para aprobar, con el PNG de tapa. Si la subida falla, reintentarla; si no sale, el post queda en el panel con el MP4 en `info.media` (Metricool lo baja de GitHub igual) y se avisa en el reporte. Nunca cambiar la `media` al PNG: es video o nada.
 - `plantillas`: sólo para carruseles, la lista de ids en el orden de las imágenes (`["cb-cover","cb-tip1","cb-tip2","cb-tip3"]`). Para un post de una sola placa alcanza con `plantilla`.
 - `info`: el objeto completo que armó el paso 6 (el que antes se mandaba a `createScheduledPost`), con `publicationDate`, `media` apuntando a la URL pública ya pusheada, `providers` y los `...Data` de cada red.
+- **El post del jueves** (desde el 08/12/2026) va **sin video**: `uuid` (`YYYY-MM-DD-3`), `alternativas` (los tres `{tipo, titulo, guion, texto}`), `eleccion: null`, `imagenes: []`, `slots: []`, `plantilla: ''` e `info` con la fecha del jueves, `media: []`, `text: ''` e `instagramData.type: 'REEL'`. El panel muestra los tres textos para elegir; el video se arma después (sección «El video del jueves»).
 - **Sin** `id`, `uuid` ni `plannerUrl`: el post todavía no está en Metricool. `scripts/aprobacion-doc.js` le pone como clave local el nombre de la placa, y el panel guarda el id y el uuid de Metricool cuando Juan lo aprueba.
 
 **2. Generar el documento del panel** (achica las placas a JPEG chicos y arma el JSON que lee el panel):
@@ -1145,6 +1194,8 @@ Esto lo hace la rutina **«MDO - Automatizaciones Redes»** en cada pasada (de l
 
 Cuando Juan acepta una versión regenerada, el panel deja en el post el campo **`pendienteImagen`** (`{cuando, pedido, plantillas, slots}`, y en un post con video de receta también `video`, la receta nueva, que ya pasó a `video.spec`) y, si Juan lo aprueba, **`aprobado: true`**. En un post con video de Motion (`video.motion`, desde el 02/11/2026) el panel regenera la placa y el texto, y el video lo rehace esta pasada (punto 3). La placa nueva no puede viajar sola: Metricool sólo acepta URLs públicas y una página publicada no puede publicar una. Si el post ya estaba en Metricool (posts de antes del 24/09/2026, o uno que Juan aprobó y después regeneró), el panel le cambia el texto allá y lo deja **en pausa** (borrador) hasta que llegue la placa.
 
+**Antes que nada, el video elegido** (desde el 08/12/2026): si un post trae `eleccion` y no tiene `video.asset`, armar el video con esa alternativa (o escribir tres nuevas si `indice` es -1), como dice el punto 3 de «El video del jueves». Si no hay ni eso ni `pendienteImagen`, terminar en una línea.
+
 Procedimiento:
 
 1. Leer el documento: `ArtifactData` · `get` · `collection: paneles` · `doc_id: publicaciones` · `url: https://claude.ai/code/artifact/5c6970b0-11fd-4148-a1b6-abf5eabf6790` · `out_dir` en el scratchpad. Anotar la `version`.
@@ -1176,6 +1227,7 @@ Una vez creados todos los drafts, **agregar una entrada al array `historial` de 
   "linkedin": "li-01",          // plantilla de LinkedIn, o null
   "formato": "imagen",          // imagen | video | carrusel
   "video": null,                // sólo el post en video: "motion · " y sus recursos, ej. "motion · camara+trazos+casilleros"
+  "servicio": null,             // desde el 08/12/2026: la página del servicio que trata (ej. "comercio-exterior"), para rotar por todos
   "nota": "Percepción IVA · régimen unificado"
 }
 ```

@@ -83,6 +83,10 @@ if (require.main === module) {
       if (p.slots) textos.push(...deSlots(p.slots, `${dia} · placa`));
       if (p.info && p.info.text) textos.push(...deCopy(p.info.text, `${dia} · texto`));
       if (p.video && p.video.spec) textos.push(...deSpec(p.video.spec, `${dia} · video`));
+      for (const [i, alt] of (Array.isArray(p.alternativas) ? p.alternativas : []).entries()) {
+        const lineas = [alt.titulo, alt.texto, ...(alt.guion || []).map((g) => String(g).replace(/^\d+(,\d+)? s · /, ''))].filter(Boolean);
+        textos.push(...deCopy(lineas.join('\n'), `${dia} · alternativa ${i + 1}`));
+      }
     }
   }
   const r = revisar(textos);
