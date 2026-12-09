@@ -143,8 +143,22 @@ Si no se cumplen, la escena sale como un cartel con su nombre, o el video no que
    - firma.
 
    Corregir y volver a mirar **hasta que todo tenga 8 o más**.
-6. **Grabar**: `--out posts/AAAA-MM-DD-N.mp4 --portada <segundo en que se lee el titular entero>`. Deja el MP4 (1080×1920, 30 fps, H.264 en BT.709, con pista muda) y la portada (`-portada.png`, la tapa del Reel). Tarda unos minutos.
+6. **Grabar**: `--out posts/AAAA-MM-DD-N.mp4 --portada <segundo en que se lee la frase entera y quieta>`. Deja el MP4 (1080×1920, 30 fps, H.264 en BT.709, con pista muda) y la portada (`-portada.png`, la tapa del Reel). Tarda unos minutos.
 
    Si avisa un salto, mirar en qué momento cae:
    - **en medio de un movimiento grande** (un papel claro que cruza rápido): es el movimiento mismo. Si molesta, suavizar el arranque con `eio` (`eo` arranca a toda velocidad);
    - **en un momento quieto, o de más de ~10×**: es un salto de verdad. Corregirlo antes de subir.
+7. **Revisión final** (obligatoria desde el 09/12/2026, paso 4d de la skill): antes de subir el video al panel,
+
+   ```bash
+   node scripts/revisar-video.js --film posts/AAAA-MM-DD-N-motion --mp4 posts/AAAA-MM-DD-N.mp4 \
+     --guion '["frase 1", "frase 2", "frase 3", "frase 4"]' --dir out/revision
+   ```
+
+   Mira el film cuadro por cuadro y el MP4: golpes, saltos, parpadeos, trabas, textos encimados o cortados, zona segura, marca, las frases tal cual, el gancho, el largo y la portada. Corregir cada ERROR y regrabar; cada AVISO se mira en las hojas que deja (`hoja.png`, `transiciones.png`, `momentos.png`) y se decide. Después, la segunda mirada con puntaje (paso 4d, punto 5).
+
+   Lo que más se escapa al armar, y el control atrapa:
+   - **la portada**: un segundo donde la frase recién entra o ya se va. Elegirla cuando la frase está entera y quieta;
+   - **dos frases encimadas** al cambiar: la que entra no tiene que llegar antes de que la otra se haya ido;
+   - **algo que aparece o se va sin fundido** (opacidad de 0 a 1 en un cuadro): darle al menos 0,2 s con `eo`/`ei`;
+   - **un cuadro trabado** entre dos tramos de movimiento encadenados: que el segundo arranque donde termina el primero.

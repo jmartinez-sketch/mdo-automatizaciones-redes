@@ -186,6 +186,12 @@
       "tema": "video",
       "regla": "Los textos de los videos van directos, en cuatro frases que salen de a una en pantalla: el problema hablándole a la empresa, qué se puede hacer, lo que está en juego y lo que hace el estudio. Si la noticia trae números, «la cuenta»: un monto de ejemplo, el resultado con la cifra de la fuente, de dónde sale y lo que haría el estudio. No se usan «Lo que encontramos» ni «mito y realidad». El guion de cada alternativa son esas frases, sin segundos ni descripción del video.",
       "origen": "Juan, 08/12/2026, entre cuatro enfoques con ejemplos: «la 1, y la 4 cuando haya números». Antes: «no me describas qué hace el video. El contenido nada más»."
+    },
+    {
+      "desde": "2026-12-09",
+      "tema": "video",
+      "regla": "Todo video grabado pasa por la revisión final del paso 4d antes de subirlo al panel: scripts/revisar-video.js (animaciones, orden, las frases elegidas tal cual, archivo y portada), cada ERROR corregido, cada AVISO decidido mirando las hojas, y una segunda mirada de un revisor que no armó el video, con 8 o más en todo (hasta 3 vueltas). La portada va en un segundo con la frase entera y quieta.",
+      "origen": "Juan, 09/12/2026, al aprobar el Reel del 11/12: «agregale un paso a la generación de video de revisión de animaciones, que sean más prolijas, revisión de errores». Al probarlo sobre ese Reel, la portada agarraba «exporta», «el» e «IVA» a medio aparecer (2,90 s); con la frase entera, 2,47 s."
     }
   ],
   "decisiones": [
@@ -545,6 +551,13 @@
       "pieza": "Video del viernes 11/12: elección del texto",
       "decision": "eligio",
       "motivo": "De las tres alternativas (noticia, servicio, solución), Juan eligió el servicio: comercio exterior, recupero del IVA de exportaciones (índice 1, sin pedido extra). Primera elección con el sistema de tres textos: tipo «servicio». La semana próxima van primero la noticia o la solución."
+    },
+    {
+      "fecha": "2026-12-09",
+      "semana": 50,
+      "pieza": "Video del viernes 11/12 (Reel de comercio exterior)",
+      "decision": "aprobado",
+      "motivo": "Juan aprobó el Reel en el panel y pidió sumar una revisión de animaciones y errores a la generación del video: quedó como paso 4d. La revisión del video aprobado no encontró errores de animación ni de texto; sí la portada a medio aparecer y dos cajas a 6 y 10 px del margen. El video no se tocó."
     }
   ]
 }

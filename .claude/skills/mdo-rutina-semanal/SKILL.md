@@ -264,18 +264,18 @@ Cada alternativa es `{ tipo, titulo, guion, texto }`. El `guion` son esas cuatro
 
 **3. La pasada siguiente arma el video** (paso 7c): si un post trae `eleccion` y no tiene `video.asset`:
 
-- Con `indice` 0, 1 o 2: escribir el film en Motion con esa alternativa y el `pedido` (`motion/LEEME.md`), revisarlo como en el paso 4c y grabarlo. Renderizar la placa de tapa: la del pool que corresponde al tipo (noticia → miércoles; servicio → sábado; solución → viernes), la menos usada. Subir todo a `main` y el MP4 como asset del artifact. Dejar el post como cualquier video: `video.asset`, `video.motion.carpeta`, `info.media` con el MP4, `instagramData.type: REEL` con `videoThumbnailUrl` = la portada, `imagenes`, `placas`, `slots`, `info.text` completo (con la estructura del paso 7 según el tipo) y `plantilla`. Las `alternativas` y la `eleccion` quedan como registro.
+- Con `indice` 0, 1 o 2: escribir el film en Motion con esa alternativa y el `pedido` (`motion/LEEME.md`), revisarlo como en el paso 4c, grabarlo y **pasarlo por la revisión final del paso 4d** antes de subirlo. Renderizar la placa de tapa: la del pool que corresponde al tipo (noticia → miércoles; servicio → sábado; solución → viernes), la menos usada. Subir todo a `main` y el MP4 como asset del artifact. Dejar el post como cualquier video: `video.asset`, `video.motion.carpeta`, `info.media` con el MP4, `instagramData.type: REEL` con `videoThumbnailUrl` = la portada, `imagenes`, `placas`, `slots`, `info.text` completo (con la estructura del paso 7 según el tipo) y `plantilla`. Las `alternativas` y la `eleccion` quedan como registro.
 - Con `indice: -1`: escribir tres alternativas nuevas teniendo en cuenta el pedido y borrar la `eleccion`.
-- Contarle a Juan en dos líneas y mandarle el video con `SendUserFile` (proactive). Anotar en el historial (`video`, `servicio`) y en el aprendizaje qué tipo eligió: con las elecciones de varias semanas se sabe qué le gusta.
+- Contarle a Juan en dos líneas, más una con el resultado de la revisión (paso 4d, punto 7), y mandarle el video con `SendUserFile` (proactive). Anotar en el historial (`video`, `servicio`) y en el aprendizaje qué tipo eligió: con las elecciones de varias semanas se sabe qué le gusta.
 - Si el miércoles a las 13:50 todavía no eligió, recordárselo en una línea: sin elección no hay video, y el jueves no sale nada (video o nada).
 
 **4. Medir** una vez por mes, en Metricool (Reels: `IGRE30` saltos en los primeros 3 s, `IGRE24` tiempo medio de visualización, `IGRE11` alcance), y anotarlo en el aprendizaje. La meta: que menos de la mitad lo pase en los primeros 3 segundos y que lo miren más de 8 segundos.
 
-Lo de abajo sobre el video (Motion, marca, recursos que cambian, sin sonido, sin encuestas, sin gente, la revisión del paso 4c) sigue valiendo en todo lo que no choque con esto. Lo que cambió: el día (siempre jueves), el formato (siempre Reel), el largo (12 a 15 s en vez de 20 a 30) y que el texto lo elige Juan antes de que se haga.
+Lo de abajo sobre el video (Motion, marca, recursos que cambian, sin sonido, sin encuestas, sin gente, la revisión de los pasos 4c y 4d) sigue valiendo en todo lo que no choque con esto. Lo que cambió: el día (siempre jueves), el formato (siempre Reel), el largo (12 a 15 s; antes, de 20 a 30) y que el texto lo elige Juan antes de que se haga.
 
 ### 🎬 Regla dura — un video por semana, alternando historia y feed (desde el 23/09/2026; formato nuevo desde el 07/10/2026)
 
-Decisión de Juan: **todas las semanas sale un video**, y se alterna dónde:
+Decisión de Juan: **todas las semanas sale un video**. Hasta el 08/12/2026 se alternaba dónde, así (desde entonces es siempre el del jueves: ver la sección de arriba):
 
 | Semana ISO | Qué post va en video | Formato | Redes |
 |---|---|---|---|
@@ -899,7 +899,7 @@ Si una imagen tiene texto cortado o pegado al borde, **NO crear el draft**: acor
 
 ### 4c. Hacer el video de la semana en Motion (OBLIGATORIO, ver la regla del video)
 
-Es la pieza que más se mira de la semana: **hacerla con esfuerzo de dirección de arte**. Nada de grabar y subir sin mirar. El video cuenta lo mismo que el post de ese día: el del jueves en semanas impares, el del viernes en semanas pares.
+Es la pieza que más se mira de la semana: **hacerla con esfuerzo de dirección de arte**. Nada de grabar y subir sin mirar. Desde el 08/12/2026 es siempre el video del jueves, con las cuatro frases que eligió Juan (ver «El video del jueves»): no lo arma el lunes, lo arma la pasada siguiente a la elección (paso 7c). Después de grabar, **siempre la revisión final del paso 4d**.
 
 **1. Leer `motion/LEEME.md` entero** (el kit, las reglas, el menú de recursos y cómo se graba) y el ejemplo `motion/ejemplos/reel-laboral/`.
 
@@ -912,7 +912,7 @@ Es la pieza que más se mira de la semana: **hacerla con esfuerzo de dirección 
   - qué le pasa;
   - cómo se ve el riesgo o el dato;
   - qué haría el estudio.
-- Largo: de 4 a 6 escenas y de 20 a 30 s.
+- Largo: de 12 a 15 s (desde el 08/12/2026; antes, de 20 a 30), una escena por frase más la firma.
 
 **3. Escribir el film** en `posts/YYYY-MM-DD-N-motion/` (mismo `N` que el post): `scenes.json` y una `scene-<id>.js` por escena, más `shared.js`, `film.css` o `assets/` si hacen falta. Pasar los textos por `node scripts/revisar-textos.js --texto "…"`.
 
@@ -934,14 +934,14 @@ node scripts/motion-video.js --film posts/YYYY-MM-DD-N-motion --cuadros 2.5,9.8
 
 | | Qué tiene que pasar | Si no |
 |---|---|---|
-| a | **Gancho**: en el primer cuadro ya se lee el titular (la volanta o la fecha y la primera línea); a los 2 s se entiende de qué se trata | que el titular entre desde un t negativo |
+| a | **Gancho**: la primera frase (el problema o la cifra) empieza a verse antes del medio segundo, con movimiento, y se lee entera antes del segundo y medio | que la frase entre desde un t negativo |
 | b | **Lectura en el celular**: en la hoja, a 270 px de ancho, los textos se leen; ninguno queda por debajo de 40 px en pantalla | agrandar el texto o acercar la cámara |
 | c | **Zona segura**: nada que leer arriba de y = 250, abajo de y = 1500 ni a la derecha de x = 960 | mover o achicar el encuadre |
 | d | **Nada montado ni cortado**: los textos no se pisan con objetos, las palabras están enteras y cada `.words` tiene `width` | corregir posiciones |
 | e | **Marca**: sólo navy, papel y grises, letras de la marca, íconos del set, esquinas rectas, sin emojis | sacar lo que no es del manual |
-| f | **Ritmo**: de 20 a 30 s; algo nuevo cada 2 a 4 s; después de un movimiento grande, de 0,6 a 1 s para ubicarse; nada quieto más de ~4 s; ningún flash | re-tiempar las escenas |
+| f | **Ritmo**: de 12 a 15 s; cada frase a la vista el tiempo de leerla (5 palabras por segundo); algo nuevo cada 2 a 4 s; después de un movimiento grande, de 0,6 a 1 s para ubicarse; nada quieto más de ~4 s; ningún flash | re-tiempar las escenas |
 | g | **Exactitud**: lo mismo que la placa y el copy; ARCA, nunca AFIP; ningún dato inventado; el viernes, sin números | corregir el texto |
-| h | **Firma**: el logo principal y una línea, 3 s o más, quieto al final | — |
+| h | **Firma**: el logo principal y una línea, a la vista 2,5 s o más y quieto al final (1,5 s o más) | — |
 
 **Puntaje (con la hoja).** Mirar como un director de arte exigente, no como el autor. De 1 a 10 en:
 
@@ -961,7 +961,7 @@ Anotar los **3 peores problemas con su segundo** (ej. «9,4 s: la ficha tapa el 
 node scripts/motion-video.js --film posts/YYYY-MM-DD-N-motion --out posts/YYYY-MM-DD-N.mp4 --portada <segundo>
 ```
 
-Deja `posts/YYYY-MM-DD-N.mp4` (1080×1920, 30 fps, H.264 en BT.709, con pista muda) y **`posts/YYYY-MM-DD-N-portada.png`**. La portada es el cuadro del segundo que se pasa en `--portada` (elegir uno con el titular entero) y va de tapa del Reel. Si el script avisa `AVISO: salto a los N s`, mirarlo con `--cuadros` y corregirlo antes de subir. En medio de un movimiento grande puede ser el movimiento mismo: ver «Grabar y revisar» en `motion/LEEME.md`.
+Deja `posts/YYYY-MM-DD-N.mp4` (1080×1920, 30 fps, H.264 en BT.709, con pista muda) y **`posts/YYYY-MM-DD-N-portada.png`**. La portada es el cuadro del segundo que se pasa en `--portada` (elegir uno con la frase entera y quieta: ni a medio entrar ni a medio irse; el paso 4d lo controla) y va de tapa del Reel. Si el script avisa `AVISO: salto a los N s`, mirarlo con `--cuadros` y corregirlo antes de subir. En medio de un movimiento grande puede ser el movimiento mismo: ver «Grabar y revisar» en `motion/LEEME.md`.
 
 - El MP4 lleva el mismo nombre que el PNG del post, con `.mp4`.
 - La carpeta del film se commitea junto: con ella, la pasada de reposición lo rehace si Juan lo regenera (paso 7c).
@@ -976,6 +976,45 @@ Deja `posts/YYYY-MM-DD-N.mp4` (1080×1920, 30 fps, H.264 en BT.709, con pista mu
 4. Avisarlo en el reporte.
 
 Si tampoco sale, **no frenar la rutina con los demás posts**, pero ese post **no se carga con el PNG**: es video o nada (Juan, 02/11/2026). Se avisa en el reporte y se rehace el video en la pasada siguiente.
+
+### 4d. Revisión final del video (OBLIGATORIA, desde el 09/12/2026)
+
+Juan, 09/12/2026, al aprobar el Reel del 11/12: «agregale un paso a la generación de video de revisión de animaciones, que sean más prolijas, revisión de errores». Va **después de grabar y antes de subir el video al panel**, cada vez que se graba uno: el del jueves con el texto que eligió Juan y el que se rehace porque Juan lo regeneró (los dos, en el paso 7c). El texto ya lo eligió Juan: la revisión no lo cambia, controla que salga tal cual y prolijo.
+
+**1. El control automático** (1 a 2 minutos):
+
+```bash
+node scripts/revisar-video.js --film posts/YYYY-MM-DD-N-motion --mp4 posts/YYYY-MM-DD-N.mp4 \
+  --guion '["frase 1", "frase 2", "frase 3", "frase 4"]' --dir out/revision
+```
+
+`--guion` son las cuatro frases de la alternativa elegida, tal cual. Mira el film cuadro por cuadro (30 por segundo), con el mismo reproductor que lo grabó, y el MP4. Separa **ERROR** (hay que corregir) de **AVISO** (hay que mirar y decidir):
+
+- **Animación**: lo que aparece, desaparece o salta de golpe; lo que parpadea, tiembla, se traba un cuadro o frena en seco; textos que se pisan o se cruzan al cambiar de frase; textos que se dejan de ver un momento; costuras y cortes secos entre escenas; cuadros repetidos en el MP4; el final quieto con el logo.
+- **Orden**: textos cortados, fuera de la zona segura, fuera de su caja o con letra de menos de 40 px; letras o colores que no son de la marca; más de tres tamaños de letra; cajas casi alineadas con el margen de los textos.
+- **Texto**: las cuatro frases tal cual y en orden; el gancho; el tiempo para leer cada frase; la voz del estudio (`revisar-textos.js`); tildes, números, siglas, ARCA y no AFIP; 60 palabras como mucho.
+- **Archivo**: de 12 a 15 s, 1080×1920, 30 cuadros por segundo, H.264, pista muda, y que el MP4 sea la grabación de ese film.
+- **Portada**: que agarre una frase entera y quieta. Si no, dice con qué segundo rehacerla.
+
+Deja en `out/revision/` el `informe.json`, los textos en pantalla (`textos.txt`) y tres hojas para mirar: `hoja.png` (un cuadro cada 0,5 s), `transiciones.png` (cada cambio de escena, de a 0,1 s) y `momentos.png` (lo marcado, cuadro por cuadro).
+
+**2. Corregir cada ERROR** en el film, volver a grabar (paso 4c, punto 6) y volver a correr el control, hasta que no quede ninguno. Si falla la portada, regrabar con el `--portada` que sugiere.
+
+**3. Decidir cada AVISO mirando las hojas con Read**: corregirlo, o dejarlo si es a propósito (ej.: una caja que se separa del margen adrede), con una línea de por qué en el archivo del punto 6. Si marca algo que en las hojas no se ve, es un falso aviso: anotarlo en `posts/aprendizaje.json` con el video y el segundo, para ajustar el control.
+
+**4. Leer `textos.txt` entero** contra la alternativa elegida, la placa y el copy: las mismas frases, los mismos números, nada de más.
+
+**5. La segunda mirada**: un revisor que no armó el video. Lanzar un `Agent` (`general-purpose`) con **sólo** las rutas de las tres hojas y de `textos.txt`, las cuatro frases elegidas y este pedido —sin el código ni lo que se pensó al armarlo—:
+
+> Sos director de arte de un estudio contable. Mirá con Read estas hojas de un Reel de 12 a 15 s (cada hoja dice qué segundos muestra) y leé los textos. Puntuá de 1 a 10: gancho (la primera frase se lee en el primer segundo), lectura en el celular, prolijidad de las animaciones (nada de golpe, a los saltos, encimado ni cortado), orden (márgenes, tamaños, alineación), marca (sólo azul noche, papel y grises; Open Sans y Chivo; esquinas rectas; sin emojis), exactitud (las frases son exactamente estas: …; ARCA, nunca AFIP) y ritmo. Devolvé los puntajes y los 3 peores problemas con su segundo. Sé exigente: un 8 es un video que publicarías sin tocar.
+
+Si algún puntaje queda por debajo de 8: corregir, regrabar y repetir desde el punto 1, **hasta 3 vueltas**. Si a la tercera sigue abajo, el video va igual al panel, con una línea en el `nota` del post que diga qué quedó flojo, para que Juan lo vea antes de aprobar.
+
+**6. Guardar la revisión** en `posts/YYYY-MM-DD-N-revision.json` y commitearla con el video: errores y avisos del control, los avisos que quedaron y por qué, los puntajes de la segunda mirada y cuántas vueltas hizo. ⚠️ Nunca dentro de la carpeta del film: el reproductor carga todo `.json` que haya ahí.
+
+**7. Al contarle a Juan**, una línea con el resultado. Ej.: «Revisión: sin errores; segunda mirada 8,5; corregí la portada y un texto que entraba encima de otro».
+
+El control se calibró el 09/12/2026 con los videos del 27/11, del 04/12 y los dos del 11/12, y con errores metidos a propósito en una copia (un salto, algo que aparece de golpe, un cuadro trabado, un cuadro repetido en el MP4 y un corte seco): los encontró todos. En el Reel aprobado del 11/12 marcó la portada (agarra «exporta», «el» e «IVA» a medio aparecer) y dos cajas a 6 y 10 px del margen.
 
 ### 5. Commitear y pushear los PNGs a GitHub
 
@@ -1199,14 +1238,14 @@ Esto lo hace la rutina **«MDO - Automatizaciones Redes»** en cada pasada (de l
 
 Cuando Juan acepta una versión regenerada, el panel deja en el post el campo **`pendienteImagen`** (`{cuando, pedido, plantillas, slots}`, y en un post con video de receta también `video`, la receta nueva, que ya pasó a `video.spec`) y, si Juan lo aprueba, **`aprobado: true`**. En un post con video de Motion (`video.motion`, desde el 02/11/2026) el panel regenera la placa y el texto, y el video lo rehace esta pasada (punto 3). La placa nueva no puede viajar sola: Metricool sólo acepta URLs públicas y una página publicada no puede publicar una. Si el post ya estaba en Metricool (posts de antes del 24/09/2026, o uno que Juan aprobó y después regeneró), el panel le cambia el texto allá y lo deja **en pausa** (borrador) hasta que llegue la placa.
 
-**Antes que nada, el video elegido** (desde el 08/12/2026): si un post trae `eleccion` y no tiene `video.asset`, armar el video con esa alternativa (o escribir tres nuevas si `indice` es -1), como dice el punto 3 de «El video del jueves». Si no hay ni eso ni `pendienteImagen`, terminar en una línea.
+**Antes que nada, el video elegido** (desde el 08/12/2026): si un post trae `eleccion` y no tiene `video.asset`, armar el video con esa alternativa (o escribir tres nuevas si `indice` es -1), como dice el punto 3 de «El video del jueves», con la revisión final del paso 4d antes de subirlo. Si no hay ni eso ni `pendienteImagen`, terminar en una línea.
 
 Procedimiento:
 
 1. Leer el documento: `ArtifactData` · `get` · `collection: paneles` · `doc_id: publicaciones` · `url: https://claude.ai/code/artifact/5c6970b0-11fd-4148-a1b6-abf5eabf6790` · `out_dir` en el scratchpad. Anotar la `version`.
 2. Si ningún post trae `pendienteImagen`: **terminar ahí, en una línea**. Es lo normal.
 3. `node scripts/reponer-placas.js <el json bajado> out/plan-reponer.json` — renderiza el PNG nuevo (y el MP4 si era el video de la semana y es de receta: con `video-animado.js` y la receta nueva; con `video.js` si es uno viejo) con un nombre nuevo, y arma las miniaturas. Los posts que ya salieron quedan en `saltados`: no se tocan. Si avisa que el panel no mandó receta nueva, mirar que el video siga diciendo lo mismo que la placa; si no, escribir la receta nueva a mano (plan B del paso 4c), grabarla y usar esa.
-   - **Video de Motion** (aviso `MOTION:` en la salida; en el plan, `video.motion: true` con la `carpeta` del film y el `pedido` de Juan): el script no lo graba. Rehacer el film en esa carpeta para que cuente lo que dice la placa nueva y lo que pidió Juan: los textos siempre; las escenas, si el pedido lo pide o si el texto nuevo ya no entra. Revisarlo con `--validar` y `--hoja` como en el paso 4c, grabarlo con `node scripts/motion-video.js --film <carpeta> --out <video.archivo del plan> --portada <segundo>` (deja también `video.portada`) y seguir con el punto 4 como con cualquier video.
+   - **Video de Motion** (aviso `MOTION:` en la salida; en el plan, `video.motion: true` con la `carpeta` del film y el `pedido` de Juan): el script no lo graba. Rehacer el film en esa carpeta para que cuente lo que dice la placa nueva y lo que pidió Juan: los textos siempre; las escenas, si el pedido lo pide o si el texto nuevo ya no entra. Revisarlo con `--validar` y `--hoja` como en el paso 4c, grabarlo con `node scripts/motion-video.js --film <carpeta> --out <video.archivo del plan> --portada <segundo>` (deja también `video.portada`), pasarlo por la revisión final del paso 4d y seguir con el punto 4 como con cualquier video.
 4. Commitear y pushear los archivos nuevos (`git add posts/ && git commit && git push`). URL pública: `https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/<sha del commit>/<archivo>` (con el sha, no con el nombre de la rama: así no hay caché vieja). Verificar que responda 200.
 5. Para cada post del plan, en el documento: `info.media` = la URL nueva (para video: el MP4, y si es Reel `instagramData.videoThumbnailUrl` = la URL de `video.portada` del plan), `imagenes` = las `miniaturas`, borrar `pendienteImagen`. Si había video, subir el MP4 nuevo como asset (`Artifact` · `publish` · `asset: true`), poner el id en `video.asset` y borrar el asset viejo.
 6. Metricool, según el plan:

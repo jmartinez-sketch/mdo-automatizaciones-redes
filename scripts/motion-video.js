@@ -303,4 +303,5 @@ if (require.main === module) {
     .catch((e) => { console.error('ERROR:', e.message || e); process.exit(1); });
 }
 
-module.exports = { motionVideo, armarFilm };
+// revisar-video.js usa el mismo reproductor, el mismo Chromium y los mismos cuadros.
+module.exports = { motionVideo, armarFilm, lanzar, abrir, cuadro, problemas, ffmpeg, escribir, PLAYER_DEF, PLAYER_FILES };
