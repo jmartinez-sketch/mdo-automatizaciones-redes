@@ -11,7 +11,7 @@ Estas placas son el catálogo entero rehecho en Claude Design con la gramática 
 - `FECHA_n` + `HITO_n` + `DETALLE_n` — cronograma (`nv-12`; el hito 2 va resaltado). `NUMERO_n` + `UNIDAD_n` + `ITEM_n_TITULO` + `ITEM_n_DETALLE` — escala (`nv-13`). `PROVINCIAS` — códigos de las provincias que se encienden en `nv-14`, separados por espacios (`CHA LP RN`). `ROTULO_1` + `ANTES_1/2` y `ROTULO_2` + `AHORA_1/2` — las dos mitades de `nv-16` (papel arriba, azul abajo; los rótulos suelen ser «Antes» y «Ahora»).
 - **No hay** `CATEGORIA`, `FUENTE` ni `HANDLE`: el kit no lleva chip, fuente ni pie con @handle. `@mdoconsultores`, la web y "MDO Consultores" quedan fijos donde el kit los trae.
 
-Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 130 px. Descartadas (fotos que no se pueden bajar del DS): `in-01`, `in-05`, `in-06`, `mn-06`, `sq-02b`.
+Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 130 px. Descartadas (fotos que no se pueden bajar del DS): `in-01`, `in-05`, `in-06`, `mn-06`, `sq-02b`. Retiradas el 09/12/2026 por ser copias idénticas de otra placa: ver `kit-retiradas.js`.
 
 
 ## A · Novedades impositivas / ARCA
@@ -44,15 +44,6 @@ Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 13
 | `CIERRE` | Folios y custodia relevados uno por uno. |
 
 ### `po-13d` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `FECHA` | 19.08.2026 |
-| `TITULAR_1` | Nuevo régimen de facturación |
-| `TITULAR_2` | para responsables inscriptos |
-| `BAJADA` | Cambia el plazo de emisión y el detalle obligatorio del comprobante. |
-| `CIERRE` | Revisamos tu circuito de facturación antes de que aplique. |
-
-### `po-13e` · 1080×1350 · feed 4:5
 | Slot | Ejemplo en el kit |
 |---|---|
 | `FECHA` | 19.08.2026 |
@@ -185,15 +176,6 @@ Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 13
 | `ITEM_4` | Presentar el F.931 fuera de término. |
 | `CIERRE` | Revisamos tu liquidación antes de pagar. |
 
-### `po-27` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `VOLANTA` | Pregunta |
-| `TITULAR_1` | ¿Sabés cuánto te cuesta |
-| `TITULAR_2` | cada empleado por mes? |
-| `BAJADA` | El sueldo bruto es sólo una parte: cargas sociales, ART, sindicato y provisión de aguinaldo suman. |
-| `CIERRE` | Lo calculamos con vos, sin compromiso. |
-
 ### `po-28` · 1080×1350 · feed 4:5
 | Slot | Ejemplo en el kit |
 |---|---|
@@ -204,15 +186,6 @@ Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 13
 | `ITEM_2` | Firmá digitalmente e integrá el capital mínimo. |
 | `ITEM_3` | Inscribí en el Registro Público y obtené el CUIT. |
 | `CIERRE` | Acompañamos todo el trámite. |
-
-### `po-29` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `VOLANTA` | Pregunta |
-| `TITULAR_1` | ¿Sabés cuánto te cuesta |
-| `TITULAR_2` | cada empleado por mes? |
-| `BAJADA` | El sueldo bruto es sólo una parte: cargas sociales, ART, sindicato y provisión de aguinaldo suman. |
-| `CIERRE` | Lo calculamos con vos, sin compromiso. |
 
 ### `po-30` · 1080×1350 · feed 4:5
 | Slot | Ejemplo en el kit |
@@ -317,14 +290,6 @@ Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 13
 | `ITEM_1` | Los pagos por billetera virtual también cuentan para la escala. ARCA cruza esa información con tu categoría. |
 | `DESTACADO` | Sin sorpresas en la recategorización. |
 
-### `sq-03b` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `VOLANTA` | En cifras · 2026 |
-| `TITULAR_1` | libros societarios y contables |
-| `TITULAR_2` | bajo control del estudio |
-| `CIERRE` | Folios y custodia relevados uno por uno. |
-
 ### `sq-12b` · 1080×1350 · feed 4:5
 | Slot | Ejemplo en el kit |
 |---|---|
@@ -341,33 +306,6 @@ Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 13
 | `TITULAR_2` | y el detalle del comprobante |
 | `BAJADA` | Nuevo régimen de facturación para responsables inscriptos: ARCA fija el nuevo alcance por resolución general. |
 | `CIERRE` | Revisamos tu circuito antes de que aplique. |
-
-### `sq-01b` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `VOLANTA` | Vencimiento · junio 2026 |
-| `NUMERO` | 21 |
-| `UNIDAD` | jun |
-| `TITULAR_1` | IVA |
-| `TITULAR_2` | posición mensual 05/2026 |
-| `CIERRE` | Hasta las 23:59. Te lo presentamos nosotros. |
-
-### `sq-03c` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `VOLANTA` | En cifras · 2026 |
-| `TITULAR_1` | libros societarios y contables |
-| `TITULAR_2` | bajo control del estudio |
-| `CIERRE` | Folios y custodia relevados uno por uno. |
-
-### `sq-12c` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `FECHA` | 19.06.2026 |
-| `TITULAR_1` | ARCA extiende el plazo |
-| `TITULAR_2` | para presentar la DDJJ de Ganancias |
-| `BAJADA` | La prórroga aplica a personas humanas. Nuevo vencimiento: 30 de junio. |
-| `CIERRE` | Si todavía no presentaste, hay tiempo. Consultanos. |
 
 ### `po-13c` · 1080×1350 · feed 4:5
 | Slot | Ejemplo en el kit |
@@ -657,23 +595,6 @@ Reglas duras del kit: sin emojis, sin íconos, **ARCA nunca AFIP**, margen de 13
 | `ITEM_3` | Informes especiales sobre patrimonio y resultados |
 | `ITEM_4` | Atención de requerimientos ARCA / IGJ / CNV |
 
-### `po-05b` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `VOLANTA` | Novedad del estudio |
-| `TITULAR_1` | Nueva oficina en Núñez |
-| `BAJADA` | Desde septiembre atendemos también en Av. del Libertador. Misma gente, más cerca. |
-
-### `st-09b` · 1080×1920 · story 9:16
-| Slot | Ejemplo en el kit |
-|---|---|
-| `VOLANTA` | Estás pensando en armar tu empresa |
-| `TITULAR_1` | Hablemos |
-| `TITULAR_2` | antes |
-| `TITULAR_3` | de firmar. |
-| `BAJADA` | Constitución de sociedades, planificación impositiva, contabilidad y nómina, en un solo equipo. |
-
-
 ## A · Novedades impositivas / ARCA
 
 ### `po-23` · 1080×1350 · feed 4:5
@@ -799,26 +720,6 @@ _Sin texto variable (sólo marca/foto)._
 | `TITULAR_2` | es la primera decisión estratégica del año. |
 
 ### `st-08` · 1080×1920 · story 9:16
-| Slot | Ejemplo en el kit |
-|---|---|
-| `TITULAR_1` | La planificación impositiva |
-| `TITULAR_2` | no es un costo: |
-| `TITULAR_3` | es la primera decisión estratégica del año. (la línea entera: el kit sólo destacaba «estratégica», ver AJUSTES en `scripts/extraer-kit-manual.js`) |
-
-### `st-08b` · 1080×1920 · story 9:16
-| Slot | Ejemplo en el kit |
-|---|---|
-| `TITULAR_1` | La planificación impositiva |
-| `TITULAR_2` | no es un costo: |
-| `TITULAR_3` | es la primera decisión estratégica del año. (la línea entera: el kit sólo destacaba «estratégica», ver AJUSTES en `scripts/extraer-kit-manual.js`) |
-
-### `sq-02c` · 1080×1350 · feed 4:5
-| Slot | Ejemplo en el kit |
-|---|---|
-| `TITULAR_1` | La planificación impositiva no es un costo: |
-| `TITULAR_2` | es la primera decisión estratégica del año. |
-
-### `st-08c` · 1080×1920 · story 9:16
 | Slot | Ejemplo en el kit |
 |---|---|
 | `TITULAR_1` | La planificación impositiva |

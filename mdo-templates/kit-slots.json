@@ -92,28 +92,6 @@
    "slot": "CIERRE"
   }
  ],
- "po-13e": [
-  {
-   "texto": "19.08.2026",
-   "slot": "FECHA"
-  },
-  {
-   "texto": "Nuevo régimen de facturación",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "para responsables inscriptos",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "Cambia el plazo de emisión y el detalle obligatorio del comprobante.",
-   "slot": "BAJADA"
-  },
-  {
-   "texto": "Revisamos tu circuito de facturación antes de que aplique.",
-   "slot": "CIERRE"
-  }
- ],
  "po-24": [
   {
    "texto": "Contabilidad",
@@ -442,28 +420,6 @@
    "slot": "CIERRE"
   }
  ],
- "po-27": [
-  {
-   "texto": "Pregunta",
-   "slot": "VOLANTA"
-  },
-  {
-   "texto": "¿Sabés cuánto te cuesta",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "cada empleado por mes?",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "El sueldo bruto es sólo una parte: cargas sociales, ART, sindicato y provisión de aguinaldo suman.",
-   "slot": "BAJADA"
-  },
-  {
-   "texto": "Lo calculamos con vos, sin compromiso.",
-   "slot": "CIERRE"
-  }
- ],
  "po-28": [
   {
    "texto": "Societario · proceso",
@@ -491,28 +447,6 @@
   },
   {
    "texto": "Acompañamos todo el trámite.",
-   "slot": "CIERRE"
-  }
- ],
- "po-29": [
-  {
-   "texto": "Pregunta",
-   "slot": "VOLANTA"
-  },
-  {
-   "texto": "¿Sabés cuánto te cuesta",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "cada empleado por mes?",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "El sueldo bruto es sólo una parte: cargas sociales, ART, sindicato y provisión de aguinaldo suman.",
-   "slot": "BAJADA"
-  },
-  {
-   "texto": "Lo calculamos con vos, sin compromiso.",
    "slot": "CIERRE"
   }
  ],
@@ -826,29 +760,6 @@
    "slot": "DESTACADO"
   }
  ],
- "sq-03b": [
-  {
-   "texto": "En cifras · 2026",
-   "slot": "VOLANTA"
-  },
-  {
-   "texto": "128",
-   "slot": "NUMERO",
-   "tras": "tabular-nums\">"
-  },
-  {
-   "texto": "libros societarios y contables",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "bajo control del estudio",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "Folios y custodia relevados uno por uno.",
-   "slot": "CIERRE"
-  }
- ],
  "sq-12b": [
   {
    "texto": "Último momento · 19.06.2026",
@@ -886,77 +797,6 @@
   },
   {
    "texto": "Revisamos tu circuito antes de que aplique.",
-   "slot": "CIERRE"
-  }
- ],
- "sq-01b": [
-  {
-   "texto": "Vencimiento · junio 2026",
-   "slot": "VOLANTA"
-  },
-  {
-   "texto": "21",
-   "slot": "NUMERO"
-  },
-  {
-   "texto": "jun",
-   "slot": "UNIDAD"
-  },
-  {
-   "texto": "IVA",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "posición mensual 05/2026",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "Hasta las 23:59. Te lo presentamos nosotros.",
-   "slot": "CIERRE"
-  }
- ],
- "sq-03c": [
-  {
-   "texto": "En cifras · 2026",
-   "slot": "VOLANTA"
-  },
-  {
-   "texto": "128",
-   "slot": "NUMERO",
-   "tras": "tabular-nums\">"
-  },
-  {
-   "texto": "libros societarios y contables",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "bajo control del estudio",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "Folios y custodia relevados uno por uno.",
-   "slot": "CIERRE"
-  }
- ],
- "sq-12c": [
-  {
-   "texto": "19.06.2026",
-   "slot": "FECHA"
-  },
-  {
-   "texto": "ARCA extiende el plazo",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "para presentar la DDJJ de Ganancias",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "La prórroga aplica a personas humanas. Nuevo vencimiento: 30 de junio.",
-   "slot": "BAJADA"
-  },
-  {
-   "texto": "Si todavía no presentaste, hay tiempo. Consultanos.",
    "slot": "CIERRE"
   }
  ],
@@ -1382,42 +1222,6 @@
    "slot": "ITEM_4"
   }
  ],
- "po-05b": [
-  {
-   "texto": "Novedad del estudio",
-   "slot": "VOLANTA"
-  },
-  {
-   "texto": "Nueva oficina en Núñez",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "Desde septiembre atendemos también en Av. del Libertador. Misma gente, más cerca.",
-   "slot": "BAJADA"
-  }
- ],
- "st-09b": [
-  {
-   "texto": "Estás pensando en armar tu empresa",
-   "slot": "VOLANTA"
-  },
-  {
-   "texto": "Hablemos",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "antes",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "de firmar.",
-   "slot": "TITULAR_3"
-  },
-  {
-   "texto": "Constitución de sociedades, planificación impositiva, contabilidad y nómina, en un solo equipo.",
-   "slot": "BAJADA"
-  }
- ],
  "po-23": [
   {
    "texto": "Asesoramiento impositivo",
@@ -1691,44 +1495,6 @@
   {
    "texto": "estratégica del año.",
    "slot": "TITULAR_2"
-  }
- ],
- "st-08b": [
-  {
-   "texto": "La planificación impositiva",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "no es un costo:",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "estratégica",
-   "slot": "TITULAR_3"
-  }
- ],
- "sq-02c": [
-  {
-   "texto": "La planificación impositiva no es un costo:",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "es la primera decisión estratégica del año.",
-   "slot": "TITULAR_2"
-  }
- ],
- "st-08c": [
-  {
-   "texto": "La planificación impositiva",
-   "slot": "TITULAR_1"
-  },
-  {
-   "texto": "no es un costo:",
-   "slot": "TITULAR_2"
-  },
-  {
-   "texto": "estratégica",
-   "slot": "TITULAR_3"
   }
  ],
  "in-01": [

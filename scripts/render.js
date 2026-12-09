@@ -60,7 +60,16 @@ function sizeForTemplate(id) {
   return SIZES.square;
 }
 
+// Copias idénticas que salieron del kit el 09/12/2026: id retirado → la placa que queda.
+const KIT_RETIRADAS = require(path.resolve(__dirname, '..', 'mdo-templates', 'kit-retiradas.js'));
+
 async function render({ template, slots, outPath, listSlots = false, dumpHtml = null }) {
+  // Si alguien pide una copia retirada (un post viejo del panel, el historial), se renderiza la
+  // placa que queda: era idéntica, así que el PNG sale igual.
+  if (KIT_RETIRADAS[template]) {
+    console.warn(`"${template}" salió del kit el 09/12/2026 (era idéntica a "${KIT_RETIRADAS[template]}"): se renderiza "${KIT_RETIRADAS[template]}".`);
+    template = KIT_RETIRADAS[template];
+  }
   const templatesDir = path.resolve(__dirname, '..', 'mdo-templates');
   const renderHtml = path.join(templatesDir, 'render.html');
   if (!fs.existsSync(renderHtml)) throw new Error(`No existe ${renderHtml}`);
