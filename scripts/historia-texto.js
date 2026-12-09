@@ -9,7 +9,7 @@
 //     "parrafos": ["El Formulario 931 suma una contribución nueva.",
 //                  "La alícuota depende del encuadre de cada empresa, y un error ahí **se arrastraría todos los meses**.",
 //                  "Antes de la próxima liquidación, revisaríamos el encuadre."]}'
-// Opcionales: --fondo st-08|st-08b|st-08c (la foto de la placa del kit; por defecto st-08), --segundos N.
+// Opcionales: --fondo <placa del kit> (de dónde sale la foto; por defecto st-08), --segundos N.
 // Deja además <out>.png con el último cuadro (tapa para el panel). **texto** va en semibold.
 const fs = require('fs');
 const path = require('path');

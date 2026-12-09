@@ -88,8 +88,6 @@ const AJUSTES = {
   //   es la primera decisión <span uppercase>[TITULAR_3]</span> del año.
   // y el texto de la rutina quedaba incrustado en el medio, en mayúsculas.
   'st-08':  [[/es la primera decisión <span[^>]*>\[TITULAR_3\]<\/span> del año\./, '[TITULAR_3]']],
-  'st-08b': [[/es la primera decisión <span[^>]*>\[TITULAR_3\]<\/span> del año\./, '[TITULAR_3]']],
-  'st-08c': [[/es la primera decisión <span[^>]*>\[TITULAR_3\]<\/span> del año\./, '[TITULAR_3]']],
 };
 
 const placas = {};

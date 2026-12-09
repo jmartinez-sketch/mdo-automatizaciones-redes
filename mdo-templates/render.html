@@ -40,6 +40,7 @@
 <script src="vendor/react.development.js"></script>
 <script src="vendor/react-dom.development.js"></script>
 <script src="vendor/babel.min.js"></script>
+<script src="kit-retiradas.js"></script>
 
 <script type="text/babel" src="brand.jsx"></script>
 <script type="text/babel" src="tpl-utils.jsx"></script>
@@ -163,6 +164,10 @@
       baseW: w, baseH: hh, outW: w, outH: hh, mode: hh === 1920 ? 'story' : 'feed',
     };
   });
+  // Las copias idénticas que salieron del kit el 09/12/2026 (kit-retiradas.js) no se registran:
+  // sin esto, el id caería en el componente del catálogo viejo, que es otro diseño.
+  // scripts/render.js ya las cambia por la placa que queda antes de llegar acá.
+  Object.keys(window.KIT_RETIRADAS || {}).forEach((id) => { delete TEMPLATES[id]; });
 
   const EXAMPLES = {
     ...EXAMPLES_SQUARE, ...EXAMPLES_PORTRAIT, ...EXAMPLES_STORY, ...EXAMPLES_CAROUSEL, ...EXAMPLES_NEWS, ...EXAMPLES_VARIANTS, ...EXAMPLES_VARIANTS_LIGHT, ...EXAMPLES_FRIDAY, ...EXAMPLES_FRIDAY_B,

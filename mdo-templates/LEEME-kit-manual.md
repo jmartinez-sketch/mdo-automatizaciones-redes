@@ -8,7 +8,7 @@ sus estilos en línea. No se reinterpretó nada, así que la placa del repo es
 idéntica a la del design system. **El design system es la única fuente**: acá no
 se edita nada de diseño, se sincroniza (ver «Cómo se sincroniza», abajo).
 
-Viven en [`templates-kit-manual.jsx`](templates-kit-manual.jsx). Son **88 placas**: las 53 heredadas del catálogo rehechas con la gramática del manual (mismo id, **pisan a la versión vieja**) más las nuevas `nv-`/`sv-`/`in-`. Juan sumó `nv-11` … `nv-15` (noticia con foto, cronograma, escala, provincias y noticia en papel) el 26/11/2026, y `nv-16` … `nv-19` (antes y ahora, cifra en claro, foto completa y tres puntos en gris azulado) el 27/11/2026. Los slots de cada una están en [PLACEHOLDERS-kit.md](PLACEHOLDERS-kit.md) y se definen en `kit-slots.json`.
+Viven en [`templates-kit-manual.jsx`](templates-kit-manual.jsx). Son **76 placas**: las 41 heredadas del catálogo rehechas con la gramática del manual (mismo id, **pisan a la versión vieja**) más las nuevas `nv-`/`sv-`/`in-`. Juan sumó `nv-11` … `nv-15` (noticia con foto, cronograma, escala, provincias y noticia en papel) el 26/11/2026, y `nv-16` … `nv-19` (antes y ahora, cifra en claro, foto completa y tres puntos en gris azulado) el 27/11/2026. El 09/12/2026 salieron las 12 que eran copias idénticas de otra (ver «Copias idénticas que salieron»). Los slots de cada una están en [PLACEHOLDERS-kit.md](PLACEHOLDERS-kit.md) y se definen en `kit-slots.json`.
 
 ## Las tres familias
 
@@ -91,7 +91,7 @@ Después: renderizar una placa de prueba de lo que cambió, mirarla, y commitear
 
 - **Fotos.** El kit pone las fotos con `<image-slot src fit shape>`, un elemento
   propio de Claude Design. `render.html` lo define como una `<img>` que llena su
-  caja; sin eso, `mn-07`, `mn-08`, `st-08`/`st-08b`/`st-08c` e `in-02` salían con
+  caja; sin eso, `mn-07`, `mn-08`, `st-08` e `in-02` salían con
   fondo navy liso (pasó hasta el 17/09/2026). Las fotos están en
   `mdo-templates/assets/fotos/` (`arquitectura-navy.jpg`, `manos-teclado.jpg` y, desde el
   26/11/2026, `torres-cielo.jpg`, que usa `nv-11`, y `calle-corporativa.jpg`). Son copias de los
@@ -123,7 +123,7 @@ de la rutina semanal.
 | ID | Qué era | Por qué se cae | Qué usar en su lugar |
 |---|---|---|---|
 | `po-06`, `po-06b` | Voz experta / equipo | El kit nuevo no lleva voz experta | `in-02` … `in-04`, la familia institucional |
-| `po-13` | Noticia, versión vieja | Ya renderizaba lo mismo que `po-13d`: las dos apuntaban al mismo componente | `po-13d` o `po-13e` |
+| `po-13` | Noticia, versión vieja | Ya renderizaba lo mismo que `po-13d`: las dos apuntaban al mismo componente | `po-13d` |
 | `po-37`, `st-07`, `st-07b` | Vencimientos de la semana | El kit nuevo no lleva vencimientos de la semana | el carrusel de calendario (`ca-cover` + `ca-q1` + `ca-q2`), o `sq-01` para un vencimiento puntual |
 
 | `in-01`, `in-05`, `in-06` | Institucional con foto | Dependen de `calle-corporativa.jpg` y `torres-cielo.jpg`, que en su momento no se pudieron bajar completas. Descartadas el 2026-09-05; hoy recuperables, ver «Fotos que faltan» | `in-02`, `in-03`, `in-04` |
@@ -131,3 +131,29 @@ de la rutina semanal.
 Pedir una de éstas ahora **falla**, con el id que no existe en el mensaje. Antes
 no: `render.html` caía en `sq-01` sin avisar, así que un id retirado o mal
 escrito salía como un PNG de otra placa. `scripts/render.js` ahora frena.
+
+## Copias idénticas que salieron (09/12/2026)
+
+En el design system había 12 placas que eran exactamente otra con distinto id: mismo
+diseño y mismo texto de ejemplo, aunque el nombre prometiera una variante («Vencimiento
+en papel», «Número en itálica», «Cita minimal»). Juan las vio lado a lado y pidió
+sacarlas («eliminá lo idéntico»): salieron del design system y de `kit-slots.json`. Las
+que repiten el diseño con otro texto de ejemplo (`po-24` = `po-26` …) quedan.
+
+| Salió | Era idéntica a |
+|---|---|
+| `sq-01b` | `sq-01` |
+| `sq-03b`, `sq-03c` | `sq-03` |
+| `po-13e` | `po-13d` |
+| `po-27`, `po-29` | `po-21` |
+| `sq-12c` | `sq-12` |
+| `po-05b` | `po-05` |
+| `st-09b` | `st-09` |
+| `sq-02c` | `sq-02` |
+| `st-08b`, `st-08c` | `st-08` |
+
+La lista vive en [`kit-retiradas.js`](kit-retiradas.js). A diferencia de las de arriba,
+pedir una de éstas **no falla**: `scripts/render.js` renderiza la que queda (es la misma
+placa) y avisa. En el historial cuentan como la que queda (`scripts/grupos-kit.js`).
+`render.html` no las registra, para que no caigan en el componente del catálogo viejo
+con el mismo id, que es otro diseño.

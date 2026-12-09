@@ -23,7 +23,7 @@ Proyecto para automatizar los posteos de Instagram (y a futuro LinkedIn) del est
 **Desde el 17/09/2026, todo lo de marca se lee y se cambia en un solo lugar:** el design system **«MDO - Diseño»**, https://claude.ai/code/artifact/44406cc7-a5b6-4e92-8bc3-ba5e9090747b. Plantillas de redes, colores, tipografías, logos y, desde el 08/10/2026, la guía de voz viven ahí. Este repo **no es dueño del diseño**: guarda una copia sincronizada para poder renderizar las placas.
 
 - **Qué archivo del design system alimenta qué archivo del repo:**
-  - `project/templates/kit-redes-manual/KitRedesManual.dc.html` (kit 4.4, las 88 placas) → `mdo-templates/templates-kit-manual.jsx`
+  - `project/templates/kit-redes-manual/KitRedesManual.dc.html` (kit 4.4, las 76 placas) → `mdo-templates/templates-kit-manual.jsx`
   - `project/ui_kits/redes/mdo-brand.css` (colores, tipografías) → `mdo-templates/mdo-brand.css`
   - `project/components/assets/logos/*.svg` (+ el asset `49b43af7d306c5f26383c300225b5816`, secundario en papel) → `mdo-templates/assets/logo-mdo-*.svg`
   - `project/components/src/components/iconos/Icon.jsx` (íconos) → `mdo-templates/iconos-mdo.json`
@@ -68,7 +68,7 @@ La skill vive en `.claude/skills/mdo-rutina-semanal/SKILL.md` y describe el fluj
 ```
 mdo-templates/          Copia sincronizada del diseño (la fuente es el design system, ver arriba)
   render.html           Punto de entrada para renderizar UN template a PNG
-  templates-kit-manual.jsx  Las 88 placas del kit 4.4 — GENERADO por sincronizar-diseno.js, no editar
+  templates-kit-manual.jsx  Las 76 placas del kit 4.4 — GENERADO por sincronizar-diseno.js, no editar
   mdo-brand.css         Colores y tipografías de las placas — copia del design system, no editar
   assets/               Logos MDO (SVG) y fotos — copia del design system, no editar
   kit-slots.json        Qué texto de ejemplo de cada placa es cada slot [NOMBRE]
@@ -139,6 +139,7 @@ out/                    PNGs de prueba locales (en .gitignore)
 - ✅ Aprobar primero, Metricool después (24/09/2026): la rutina no crea posts en Metricool; los crea el panel al aprobar. El 24/09 dos posts regenerados salieron con la imagen vieja porque ya estaban en Metricool: esto lo evita.
 - ✅ La única excepción (confirmada por Juan el 11/11/2026): un post que Juan **ya aprobó** y regeneró lo programa la pasada de reposición, sin preguntar (paso 7c). `.claude/settings.json` ya permite `createScheduledPost` y `updateScheduledPost`. Igual, el 10 y el 11/11 la pasada se frenó a pedir permiso: el post del sábado 14/11 quedó sin programar hasta que Juan lo aprobó a mano desde el panel. Si vuelve a pedir permiso, esas dos herramientas tienen que estar en «Permitir siempre» en el conector de Metricool de claude.ai (https://claude.ai/customize/connectors); Juan las dejó así el 11/11/2026.
 - ✅ El video del jueves se elige entre tres textos (decisión de Juan, 08/12/2026): el panel muestra tres alternativas de tipos distintos en el post del jueves, Juan elige una (o pide otras tres) y recién ahí se arma el video. Sale siempre el jueves, como Reel. Los textos van directos (el problema, qué se puede hacer, lo que está en juego y lo que hace el estudio) y, si la noticia trae números, con la cuenta hecha (Juan, 08/12/2026: «la 1, y la 4 cuando haya números»).
+- ✅ Kit 4.4 sin copias (decisión de Juan, 09/12/2026: «eliminá lo idéntico»): salieron del design system las 12 placas que eran idénticas a otra con distinto id (`sq-01b`, `sq-03b`, `sq-03c`, `po-13e`, `po-27`, `po-29`, `sq-12c`, `po-05b`, `st-09b`, `sq-02c`, `st-08b`, `st-08c`). Las que repiten el diseño con otro texto de ejemplo quedan. A qué placa equivale cada una está en `mdo-templates/kit-retiradas.js`. Una placa nueva del design system tiene que entrar en `mdo-templates/kit-slots.json` y una que sale, salir de ahí **antes** de publicar el cambio en el design system: el sincronizador aborta si falta un id de esa lista.
 - ✅ Video semanal en Motion (decisión de Juan, 26/10/2026): un film por escenas que la rutina escribe y graba sin abrir la página de Motion, con el reproductor del propio tipo (`scripts/motion-video.js`). Marca del design system, recursos que cambian cada semana, íconos y nunca emojis. La escena de receta queda de plan B.
 
 ## Video semanal (desde el 23/09/2026; en Motion desde el 02/11/2026)

@@ -124,7 +124,7 @@ Esto no es teórico — pasó de verdad (auditoría del 17/08/2026 sobre 3 meses
 
 **Para que esta regla funcione mañana**: la `nota` de cada entrada nueva del historial (paso 8) DEBE describir el tema con precisión ("Moratoria Laboral ARCA empleadores"), no en genérico ("noticia impositiva").
 
-⚠️ En las **stories CTA** (`st-09`/`st-09b`) la regla aplica al TEXTO: los titulares y la bajada deben ser distintos de los de las últimas 13 semanas. La plantilla puede repetirse (el ciclo la trae cada 4 semanas), las palabras no.
+⚠️ En las **stories CTA** (`st-09`) la regla aplica al TEXTO: los titulares y la bajada deben ser distintos de los de las últimas 13 semanas. La plantilla puede repetirse (el ciclo la trae cada 4 semanas), las palabras no.
 
 ### ⚠️ Regla dura — variedad de plantillas
 
@@ -151,8 +151,8 @@ Juan: *«empezame a usar todas… no necesariamente las que nunca salieron, pero
 
 | Día | Placas (con `=`, la misma placa con otro id) | Cuándo encaja |
 |---|---|---|
-| **Miércoles · noticia** | `po-13d` (ancla, = `po-13e` = `mn-02` = `nv-01`…`nv-05`, ver el paso 0) | La noticia sin un número que la represente |
-| | `nv-10` (número + unidad), `nv-06` (vencimiento anual), `sq-01` (= `sq-01b`, vencimiento con fecha grande), `sq-03` (= `sq-03b` = `sq-03c`, cifra), `nv-17` (cifra sobre el claro, desde el 27/11/2026) | La noticia trae un plazo, una fecha o una cantidad de la fuente (regla 3) |
+| **Miércoles · noticia** | `po-13d` (ancla, = `mn-02` = `nv-01`…`nv-05`, ver el paso 0) | La noticia sin un número que la represente |
+| | `nv-10` (número + unidad), `nv-06` (vencimiento anual), `sq-01` (vencimiento con fecha grande), `sq-03` (cifra), `nv-17` (cifra sobre el claro, desde el 27/11/2026) | La noticia trae un plazo, una fecha o una cantidad de la fuente (regla 3) |
 | | `nv-11` (noticia con foto), `nv-18` (foto completa, los mismos slots que `nv-11`) y `nv-15` (noticia en papel, los mismos slots que `po-13d`) | La noticia sin un número, cuando hace falta cortar el azul de la grilla (desde el 26/11/2026) |
 | | `nv-12` (cronograma: tres fechas), `nv-13` (escala: tres cifras) y `nv-14` (provincias) | La noticia trae etapas con fecha, una escala de cifras de la fuente o alcanza a provincias determinadas (desde el 26/11/2026) |
 | | `nv-16` (antes y ahora) y `nv-19` (tres puntos en gris azulado) | La noticia cambia una regla que ya existía, o trae tres consecuencias concretas para la empresa (desde el 27/11/2026) |
@@ -161,13 +161,13 @@ Juan: *«empezame a usar todas… no necesariamente las que nunca salieron, pero
 | | `po-34` (mito y realidad), `po-32` (comparativa), `po-24` (= `po-26` = `po-28` = `po-31` = `po-33`, lista), `po-35` (= `po-30`, errores) | La noticia corrige una creencia, compara dos caminos o trae pasos (paso 2b) |
 | **Jueves** | carrusel `cb-cover` + `cb-tip1`…`cb-tip3` | Ciclo 0 (paso 3b, opción B) |
 | | calendario `ca-cover` + `ca-q1` + `ca-q2` | Primera semana del mes (regla 4) |
-| | historia en video, con placa de respaldo `st-08` / `st-08b` / `st-08c` | Semanas impares (paso 3b, opción C) |
+| | historia en video, con placa de respaldo `st-08` | Semanas impares (paso 3b, opción C) |
 | | **segunda noticia** en el feed, con una placa del pool del miércoles distinta de la de ese miércoles | Ciclo 2 (paso 3b, opción A), desde el 24/11/2026 |
-| | **institucional** en el feed: `mn-01` y `mn-08` (sólo marca), `mn-03` (= `mn-05` = `sq-02` = `sq-02c` = `in-03` = `in-04`), `mn-07` e `in-02` (frase de marca), `sq-03` con un dato aprobado del estudio, `sv-07` (todo lo que hacemos); o como historia: `st-09` (= `st-09b`), `st-08b`, `st-08c` | Ciclo 2, sólo si no hay una segunda noticia (paso 3b, opción A) |
+| | **institucional** en el feed: `mn-01` y `mn-08` (sólo marca), `mn-03` (= `mn-05` = `sq-02` = `in-03` = `in-04`), `mn-07` e `in-02` (frase de marca), `sq-03` con un dato aprobado del estudio, `sv-07` (todo lo que hacemos); o como historia: `st-09` o `st-08` | Ciclo 2, sólo si no hay una segunda noticia (paso 3b, opción A) |
 | | LinkedIn: `li-01` (noticia con fecha), `li-02` (frase), `li-03` (número) | Cuando el jueves es historia: la que encaje con lo que dice, la menos usada (paso 4b) |
-| **Viernes · gestión** | `po-24` (lista), `po-22` (antes y después), `po-34` (mito y realidad), `po-32` (comparativa), `po-35` (errores), `po-23` (declaración), `po-25` (una idea), `po-04` (= `sv-05`, lista), `sq-03` y `nv-10` (sólo cantidades atemporales), `po-21` (= `po-27` = `po-29` = `nv-09`, pregunta) | Según el ángulo (paso 3). `po-21` sólo con un dilema real que la pieza responde (guía de voz) |
+| **Viernes · gestión** | `po-24` (lista), `po-22` (antes y después), `po-34` (mito y realidad), `po-32` (comparativa), `po-35` (errores), `po-23` (declaración), `po-25` (una idea), `po-04` (= `sv-05`, lista), `sq-03` y `nv-10` (sólo cantidades atemporales), `po-21` (= `nv-09`, pregunta) | Según el ángulo (paso 3). `po-21` sólo con un dilema real que la pieza responde (guía de voz) |
 | **Sábado · servicios** | `sv-01` (= `po-16` = `mn-04` = `sv-04`), `sv-02`, `sv-05` (= `po-04`), `sv-06`, `sv-07`, `sv-08`, `po-04b`, `po-23`, `po-25` | Paso 3c. En las de lista (`sv-05`, `sv-06`, `sv-07`, `po-04b`), cada ítem es un problema que el servicio resuelve, no una tarea |
-| **Sólo con contenido real** | `po-36` (testimonio de un cliente), `po-05` (= `po-05b` = `sv-03`, novedad del estudio) | Sábado o jueves institucional, sólo con un testimonio o una novedad que haya pasado Juan. ❌ Nunca inventados |
+| **Sólo con contenido real** | `po-36` (testimonio de un cliente), `po-05` (= `sv-03`, novedad del estudio) | Sábado o jueves institucional, sólo con un testimonio o una novedad que haya pasado Juan. ❌ Nunca inventados |
 | **Afuera** | `st-10` (encuesta) | Juan rechazó las encuestas el 06/10/2026 |
 
 **Las cinco placas nuevas de Novedades** (Juan las aprobó el 26/11/2026: «me gustan las plantillas… agregalas»). Las pidió para que las noticias no se vean todas iguales en la grilla. Entran en el pool del miércoles y en el del jueves del ciclo 2:
@@ -197,7 +197,7 @@ Instagram dejó de priorizar el cuadrado: **la grilla del perfil ahora muestra t
 
 | Destino | Ratio | Píxeles | Templates |
 |---|---|---|---|
-| **Feed Instagram (post)** | **4:5 vertical** | **1080 × 1350** | `po-13d`, `po-13e`, `po-04`, `po-16`, `po-2x`, `po-3x`, carrusel `cb-*` |
+| **Feed Instagram (post)** | **4:5 vertical** | **1080 × 1350** | `po-13d`, `po-04`, `po-16`, `po-2x`, `po-3x`, carrusel `cb-*` |
 | **Historia Instagram (story)** | **9:16 vertical** | **1080 × 1920** | `st-08`, `st-09`, `st-10` |
 | **Feed LinkedIn** | **1.91:1 horizontal** | **1200 × 628** | `li-01`, `li-02`, `li-03` |
 
@@ -327,7 +327,7 @@ La rutina escribe el film (una escena por archivo, en `posts/YYYY-MM-DD-N-motion
   - Nada de preguntas al lector, signos de exclamación ni frases de manual («Elegí tu opción», «Dirigir no es hacer todo»).
   - No más de 60 palabras en pantalla en todo el video. Ver «Cómo escribir» en el paso 3.
 - **Es la pieza de la semana que más se mira: va con esfuerzo de dirección de arte**, no como trámite (pedido de Juan, 25/09/2026). Ver el paso 4c.
-- El miércoles (noticia, ancla `po-13d`/`po-13e`) **no** va en video: es la placa que hace reconocible la grilla.
+- El miércoles (noticia, ancla `po-13d`) **no** va en video: es la placa que hace reconocible la grilla.
 - **El PNG se renderiza igual** (paso 4).
   - Es la tapa del post en el panel y la que el panel deja regenerar (el video se rehace después, en la pasada de reposición, 7c). ⚠️ **Nunca se publica en lugar del video** (Juan, 02/11/2026: «sí o sí debe salir con video, es video o nada»): si Metricool no acepta el MP4, se corrige el video y se vuelve a mandar; el post no sale con la imagen.
   - La tapa del Reel en Instagram es otra: la **portada** 9:16 que deja `motion-video.js`, un cuadro con el titular entero.
@@ -383,7 +383,7 @@ Reglas de bloqueo:
 | `gestion` | últimas 4 semanas | si el pool se agota, usar la **menos reciente** |
 | `spotlight` | últimas 4 corridas quincenales | si el pool se agota, usar la **menos reciente** |
 
-⚠️ **Se bloquea la PLACA, no el id** (desde el 25/09/2026). El kit 4.4 trae 88 ids pero sólo 53 placas distintas: varios ids son exactamente el mismo diseño con otro nombre (ej. `po-24` = `po-26` = `po-28` = `po-31` = `po-33`, `po-30` = `po-35`, `st-09` = `st-09b`, `po-16` = `sv-01` = `sv-04` = `mn-04`). Usar `po-31` una semana y `po-24` la siguiente es repetir. La lista de bloqueadas sale de:
+⚠️ **Se bloquea la PLACA, no el id** (desde el 25/09/2026). El kit 4.4 trae 76 ids pero sólo 51 placas distintas: varios ids son el mismo diseño con otro texto de ejemplo (ej. `po-24` = `po-26` = `po-28` = `po-31` = `po-33`, `po-30` = `po-35`, `po-16` = `sv-01` = `sv-04` = `mn-04`). Las 12 que eran copias idénticas de otra (`po-13e`, `st-09b`, `st-08b`…) salieron del design system el 09/12/2026: en el historial cuentan como la placa que queda (`mdo-templates/kit-retiradas.js`). Usar `po-31` una semana y `po-24` la siguiente es repetir. La lista de bloqueadas sale de:
 
 ```bash
 node scripts/grupos-kit.js --bloqueadas      # lo usado en las 4 semanas anteriores + sus equivalentes
@@ -483,7 +483,7 @@ Reglas:
 - **Siempre 1** noticia principal → post del **miércoles**.
 - **En semanas de carrusel** (ciclo jueves = `0`, ver 3b) elegir además una **segunda noticia temáticamente distinta** para desarrollar en el carrusel del jueves. Si el newsletter no trae una segunda noticia que valga, usar la principal y profundizarla en el carrusel.
 
-Para cada noticia extraer (slots de `po-13d`/`po-13e` en el kit 4.4 — confirmar con `--list-slots`):
+Para cada noticia extraer (slots de `po-13d` en el kit 4.4 — confirmar con `--list-slots`):
 - `FECHA` — fecha de la noticia, formato del kit `09.09.2026` (día.mes.año con puntos)
 - `TITULAR_1` — primera parte del titular, en negrita: el hecho. Máx ~35 chars, ej: "Nuevo Salario Mínimo, Vital y Móvil"
 - `TITULAR_2` — segunda parte, en normal: el complemento. Máx ~35 chars, ej: "vigente hasta abril de 2027". Las dos partes juntas forman UNA frase; máx 70 chars en total, redactado por nosotros (no copiar el del medio)
@@ -496,15 +496,7 @@ La **fuente** ya no va en la placa (el kit no tiene slot para eso): va en el tex
 
 **`po-13d` es la ancla.** Es la plantilla que hace que el feed sea reconocible: el seguidor ve la placa en la grilla y sabe de una que es una novedad normativa del estudio. Por eso **no rota como los otros slots** y no se bloquea nunca por historial.
 
-Regla de alternancia de color (para que no se fosilice):
-
-- Por defecto: **`po-13d`** (papel/blanco).
-- Si las **últimas 2 noticias** del historial fueron `po-13d` → usar **`po-13e`** (misma composición exacta, en navy). Anotarlo en el historial como `po-13e`.
-
-> ⚠️ **Hoy (kit 4.4) `po-13d` y `po-13e` son la misma placa, las dos navy**: la alternancia no cambia nada en la grilla (verificable con `node scripts/grupos-kit.js --grupo po-13d`). Se sigue anotando igual por si el design system vuelve a separarlas. Para tener la versión papel hay que pedirla **en el design system**, no editar el repo.
-
-> Este umbral era 3 y se bajó a 2 el 11/08/2026: con una sola noticia por semana, esperar 3 dejaba tres semanas seguidas de placas idénticas en la grilla, que es justo lo que la rotación tiene que evitar. Con 2 alterna cada dos semanas y el feed respira.
-- `po-13e` tiene **los mismos 7 slots** que `po-13d` (`CATEGORIA`, `TITULAR`, `BAJADA`, `CIERRE`, `FUENTE`, `FECHA`, `HANDLE`) — no hay que cambiar nada del contenido, solo el id del template.
+**Sin alternancia de color desde el 09/12/2026.** La regla vieja alternaba `po-13d` con `po-13e` cada dos noticias, pero en el kit 4.4 `po-13e` era una copia idéntica de `po-13d` (las dos navy) y salió del design system con las otras 11 copias (decisión de Juan). En el historial, un `po-13e` cuenta como `po-13d`. Para cortar el azul de la grilla están `nv-15` (noticia en papel, los mismos slots que `po-13d`) y el resto del pool del miércoles. Si hace falta una versión papel de la ancla, se pide **en el design system**, no en el repo.
 
 **Cuándo salirse de la ancla** (opcional, solo si el contenido lo pide con claridad): si la noticia de la semana encaja mucho mejor en otra forma, usar una de éstas en lugar de `po-13d`. Ojo: son la excepción, no la norma — como máximo **una vez cada 4 semanas**.
 
@@ -515,7 +507,7 @@ Regla de alternancia de color (para que no se fosilice):
 | Trae pasos concretos a seguir | `po-31` explicador 3 pasos | COPETE, TITULO, PASO_N_TIT, PASO_N_TXT, CTA, HANDLE |
 | Advierte sobre errores que se van a cometer | `po-35` errores + corrección | COPETE, TITULO, ERROR_N, FIX_N, CTA, HANDLE |
 
-⚠️ En estos 4 casos **se pierden los slots `FUENTE` y `FECHA`**, así que la fuente tiene que ir en el texto del posteo (campo `text` de Metricool). Para noticias normativas duras, preferir siempre la ancla `po-13d`/`po-13e`, que muestra la fuente en la placa.
+⚠️ En estos 4 casos **se pierden los slots `FUENTE` y `FECHA`**, así que la fuente tiene que ir en el texto del posteo (campo `text` de Metricool). Para noticias normativas duras, preferir siempre la ancla `po-13d`, que muestra la fuente en la placa.
 
 ### 3. Generar el post de Gestión PyME (viernes)
 
@@ -640,9 +632,9 @@ El viernes NO está atado a `po-04`. Los 18 ids de abajo son del catálogo viejo
 - Si el pool quedó vacío (las 18 usadas en 4 semanas — improbable), elegir la **menos reciente** del historial.
 - Si ningún template existente encaja bien con el ángulo, **crear uno nuevo** usando estos como referencia de estilo (mismo sistema de marca).
 
-⚠️ **Ojo: en el kit 4.4 estos 18 ids son sólo 11 placas distintas.** `po-24` = `po-26` = `po-28` = `po-31` = `po-33`, `po-21` = `po-27` = `po-29` y `po-30` = `po-35`. Las descripciones y slots de las tablas de abajo son del catálogo viejo: sirven como idea de qué ángulo encaja, pero cómo se ve cada id hoy y qué slots tiene sale de `--list-slots` y de renderizarlo. Para bloquear, `node scripts/grupos-kit.js --bloqueadas` (paso 0).
+⚠️ **Ojo: en el kit 4.4 estos 16 ids son sólo 11 placas distintas.** `po-24` = `po-26` = `po-28` = `po-31` = `po-33` y `po-30` = `po-35` (`po-27` y `po-29` eran copias idénticas de `po-21` y salieron del design system el 09/12/2026). Las descripciones y slots de las tablas de abajo son del catálogo viejo: sirven como idea de qué ángulo encaja, pero cómo se ve cada id hoy y qué slots tiene sale de `--list-slots` y de renderizarlo. Para bloquear, `node scripts/grupos-kit.js --bloqueadas` (paso 0).
 
-⚠️ **Los templates del viernes son un pool real, no una lista decorativa.** Con 18 opciones y bloqueo de 4 semanas, cada viernes hay como mínimo 14 plantillas disponibles: no hay excusa para repetir. Si te encontrás eligiendo `po-04` por default, revisá el historial de nuevo.
+⚠️ **Los templates del viernes son un pool real, no una lista decorativa.** Con 16 opciones y bloqueo de 4 semanas, cada viernes hay como mínimo 12 plantillas disponibles: no hay excusa para repetir. Si te encontrás eligiendo `po-04` por default, revisá el historial de nuevo.
 
 **Texto-driven:**
 | ID | Estilo | Slots |
@@ -658,9 +650,7 @@ El viernes NO está atado a `po-04`. Los 18 ids de abajo son del catálogo viejo
 | ID | Estilo | Slots |
 |---|---|---|
 | `po-26` | 3 íconos en fila (papel) | COPETE, TITULO, LABEL_1..3, CTA, HANDLE |
-| `po-27` | Ícono grande central (navy) | COPETE, TITULO, BAJADA, CTA, HANDLE |
 | `po-28` | Proceso en 3 pasos con íconos (papel) | COPETE, TITULO, PASO_1..3, CTA, HANDLE |
-| `po-29` | Ícono + frase (navy) | COPETE, FRASE, CTA, HANDLE |
 | `po-30` | Grid 2×2 de servicios (blanco), casi sin texto | COPETE, TITULO, LABEL_1..4, HANDLE |
 
 **Contenido y engagement (paquete jul 2026):**
@@ -678,11 +668,11 @@ El viernes NO está atado a `po-04`. Los 18 ids de abajo son del catálogo viejo
 |---|---|
 | Un gancho/pregunta que abre curiosidad | `po-21` |
 | Mostrar el contraste problema vs. solución | `po-22` |
-| Una postura o frase con autoridad | `po-23`, `po-25`, `po-29` |
+| Una postura o frase con autoridad | `po-23`, `po-25` |
 | Un autodiagnóstico ("¿tenés esto resuelto?") | `po-24` |
 | Enumerar beneficios concretos | `po-04`, `po-26` |
 | Explicar cómo trabajamos / un proceso | `po-28` (una línea por paso) o `po-31` (título + cuerpo por paso) |
-| Una sola idea fuerte y limpia | `po-25`, `po-27`, `po-29` |
+| Una sola idea fuerte y limpia | `po-25` |
 | Mostrar la amplitud de servicios | `po-30` |
 | Tip con varios puntos prácticos | `po-04` |
 | Corregir una creencia equivocada del cliente | `po-34` |
@@ -722,7 +712,7 @@ JUEVES_TIPO=$(( $(date +%V) % 4 ))
 
 Hasta el 06/10/2026 el ciclo 1 era una encuesta (`st-10`) y el 3 una cita (`st-08*`). Ver la opción C. Hasta el 18/10/2026 el ciclo 2 era siempre la historia `st-09`; del 18/10 al 24/11/2026, una placa institucional. Desde el 24/11/2026 **el jueves es siempre noticia** (Juan: «quiero que te enfoques más en noticias»).
 
-Dentro de las opciones con variante de color (`st-09`/`st-09b`, y las placas de respaldo `st-08`/`st-08b`/`st-08c`), elegir la que **no** figure en el historial del slot `jueves` en las últimas 4 semanas. Si ninguna figura, empezar por la versión base.
+Las historias `st-09` y `st-08` ya no tienen variantes de color: `st-09b`, `st-08b` y `st-08c` eran copias idénticas y salieron del design system el 09/12/2026.
 
 > Las historias de Instagram duran 24 h. Si en alguna semana querés que el contenido del jueves quede en el feed, la alternativa vertical es el carrusel de calendario (`ca-cover` + `ca-q1` + `ca-q2`), que se guarda y se comparte. Para un vencimiento puntual va `sq-01`, con la fecha grande.
 >
@@ -736,7 +726,7 @@ Juan, 24/11/2026: «quiero que te enfoques más en noticias». El jueves del cic
 - **Texto**: con la estructura de la noticia (paso 7): la primera oración es el titular, qué cambió, qué implica en la práctica y el servicio. La regla «Menos sueldos» del paso 2 vale también acá.
 - **Si no hay una segunda noticia que valga**: una actualización de una noticia anterior (qué cambió desde entonces) o un ángulo nuevo de la del miércoles. Recién si tampoco hay eso, la placa institucional de antes (abajo), y se avisa en el reporte.
 
-**Último recurso, la placa institucional** (lo que era el ciclo 2 del 18/10 al 24/11/2026). Desde el 18/10/2026 (Juan: «empezame a usar todas»), el ciclo 2 iba con **una placa de marca del pool institucional del mapa del kit**: en el feed `mn-01`, `mn-08`, `mn-03`, `mn-07`, `in-02`, `sq-03` (con un dato aprobado del estudio) o `sv-07`; o como historia `st-09` / `st-09b`, `st-08b` o `st-08c`. La que no esté bloqueada y, entre las que encajan con el mensaje, la menos usada (`node scripts/grupos-kit.js --usos`). En el feed va a Instagram y LinkedIn con la vertical compartida (paso 6); como historia, LinkedIn recibe una horizontal (paso 4b). El mensaje es del estudio (cómo trabaja, qué resuelve, sus datos aprobados), nunca una noticia, y el copy cierra con la página de la web que corresponda. `mn-01` y `mn-08` no llevan texto en la placa: el mensaje va entero en el copy. Las demás placas institucionales tienen sus slots en `--list-slots`; abajo, los de la historia `st-09`.
+**Último recurso, la placa institucional** (lo que era el ciclo 2 del 18/10 al 24/11/2026). Desde el 18/10/2026 (Juan: «empezame a usar todas»), el ciclo 2 iba con **una placa de marca del pool institucional del mapa del kit**: en el feed `mn-01`, `mn-08`, `mn-03`, `mn-07`, `in-02`, `sq-03` (con un dato aprobado del estudio) o `sv-07`; o como historia `st-09` o `st-08`. La que no esté bloqueada y, entre las que encajan con el mensaje, la menos usada (`node scripts/grupos-kit.js --usos`). En el feed va a Instagram y LinkedIn con la vertical compartida (paso 6); como historia, LinkedIn recibe una horizontal (paso 4b). El mensaje es del estudio (cómo trabaja, qué resuelve, sus datos aprobados), nunca una noticia, y el copy cierra con la página de la web que corresponda. `mn-01` y `mn-08` no llevan texto en la placa: el mensaje va entero en el copy. Las demás placas institucionales tienen sus slots en `--list-slots`; abajo, los de la historia `st-09`.
 
 Slots en el kit 4.4 (confirmar con `--list-slots`):
 - `VOLANTA` — frase de contexto, ej: "Estás pensando en armar tu empresa"
@@ -756,7 +746,7 @@ Contenido de la placa institucional (sólo como último recurso): institucional,
 Desde el 07/10/2026 el jueves de semana impar es **el video de la semana**: un video de Motion (regla del video y paso 4c) que desarrolla **la segunda noticia de la semana** (la que no salió el miércoles, ver paso 2), o un ángulo nuevo de la del miércoles si el newsletter no trajo otra que valga. Es lo que salió el 08/10/2026 (Fondo de Asistencia Laboral, RG 5907) y Juan aprobó: su receta está en `mdo-templates/videos-ejemplo/fal-historia.json` y sirve de guion (desde el 02/11/2026 el video se hace en Motion).
 
 - Como es una noticia, **sí** puede llevar el dato real (la resolución, el formulario, el plazo, la cifra), siempre de la fuente.
-- **Placa de respaldo**: `st-08`, `st-08b` (con foto) o `st-08c`, la que no esté en el historial del slot `jueves`, con el titular del video partido en `TITULAR_1`, `TITULAR_2` y `TITULAR_3` (máx ~110 caracteres en total). Es el PNG del post: el panel la muestra y la regenera (el video se rehace después, en la pasada de reposición). No se publica en lugar del video: el post en video sale con video o no sale (Juan, 02/11/2026).
+- **Placa de respaldo**: `st-08`, con el titular del video partido en `TITULAR_1`, `TITULAR_2` y `TITULAR_3` (máx ~110 caracteres en total). Es el PNG del post: el panel la muestra y la regenera (el video se rehace después, en la pasada de reposición). No se publica en lugar del video: el post en video sale con video o no sale (Juan, 02/11/2026).
 - LinkedIn del jueves: una horizontal con la misma noticia (paso 4b): `li-01` con la fecha, `li-03` con el número, o `li-02` (una frase) si no hay fecha ni número; entre las que encajan, la menos usada.
 - El tema tiene que ser algo que le toca a una empresa y que el estudio resuelve (servicios de la sección 5 de `CONTEXTO-PUBLICIDAD.md`). Esta regla vale para todos los días: el ángulo es libre, el tema no.
 - ❌ **Ya no hay encuesta (`st-10`) ni cita como historia del jueves.** La encuesta la rechazó Juan el 06/10/2026 («muy básico, muy inteligencia artificial, poco profesional») y la cita en tres renglones empuja a las frases de cuadrito que la regla de voz prohíbe. `st-10` queda en el kit sin usar: no proponerla.
@@ -851,10 +841,10 @@ Templates por día (todos verticales — ver "Formatos correctos de imagen"):
 | Día | Template | Tamaño |
 |---|---|---|
 | ~~Lunes~~ | **no se publica** | — |
-| Miércoles | `po-13d` / `po-13e` (o excepción de 2b) | 1080×1350 |
+| Miércoles | `po-13d` (o excepción de 2b) | 1080×1350 |
 | Jueves, ciclo 0 | `cb-cover` + `cb-tip1..3` (un render por slide) | 1080×1350 |
-| Jueves, ciclos 1 y 3 (historia en video) | `st-08` / `st-08b` / `st-08c` (placa de respaldo) + el video del paso 4c | 1080×1920 |
-| Jueves, ciclo 2 | la segunda noticia: una placa del pool del miércoles, distinta de la de ese día (la institucional `st-09` / `st-09b`, 1080×1920, sólo como último recurso) | 1080×1350 |
+| Jueves, ciclos 1 y 3 (historia en video) | `st-08` (placa de respaldo) + el video del paso 4c | 1080×1920 |
+| Jueves, ciclo 2 | la segunda noticia: una placa del pool del miércoles, distinta de la de ese día (la institucional `st-09`, 1080×1920, sólo como último recurso) | 1080×1350 |
 | Viernes | la elegida del mapa del kit | 1080×1350 |
 | Sábado (semanas pares) | la elegida del mapa del kit | 1080×1350 |
 
@@ -1311,7 +1301,7 @@ Cuando todos los drafts estén creados y el historial escrito:
 
 Antes de cerrar, comparar las plantillas de esta corrida contra las 4 semanas anteriores del historial:
 
-- ¿Alguna plantilla se repite respecto de las últimas 4 semanas (fuera de la ancla `po-13d`/`po-13e`)? → **es un error**: volver a elegir y re-renderizar. Se compara por placa, no por id: si `node scripts/grupos-kit.js --grupo <id>` muestra que la elegida es equivalente a una bloqueada, también es repetición.
+- ¿Alguna plantilla se repite respecto de las últimas 4 semanas (fuera de la ancla `po-13d`)? → **es un error**: volver a elegir y re-renderizar. Se compara por placa, no por id: si `node scripts/grupos-kit.js --grupo <id>` muestra que la elegida es equivalente a una bloqueada, también es repetición.
 - ¿Los posts de la semana se ven distintos entre sí en la grilla (modo de color, composición)? Si los 3-4 quedaron todos en navy o todos en papel, cambiar uno.
 - ¿Cada día eligió mirando **todas** sus placas del mapa del kit, y entre las que encajaban la menos usada (`node scripts/grupos-kit.js --usos`)? Si se eligió una muy usada habiendo otra que servía igual, cambiarla.
 
@@ -1323,7 +1313,7 @@ Antes de cerrar, comparar las plantillas de esta corrida contra las 4 semanas an
 - **Branch**: la rutina automática corre sobre `main` (default branch). Las sesiones manuales pueden trabajar sobre branches `claude/*` efímeras, pero al final todo se mergea a `main`.
 - **Timezone**: Argentina = UTC-3. Sin DST. La rutina pasa de lunes a viernes a las 7:50, 13:50 y 19:50 ARG (desde el 21/10/2026; el cron está escrito con `CRON_TZ=America/Argentina/Buenos_Aires 50 7,13,19 * * 1-5`). El armado de la semana es la pasada del lunes a las 7:50: la de las 7:50 llega antes de los posts de las 9.
 - **Diseño**: la fuente es el design system «MDO - Diseño» (https://claude.ai/code/artifact/44406cc7-a5b6-4e92-8bc3-ba5e9090747b); el repo se sincroniza cada corrida (paso 0b) con `scripts/sincronizar-diseno.js`. El detalle de qué archivo del design system alimenta qué archivo del repo está en `mdo-templates/LEEME-kit-manual.md`.
-- **Templates disponibles**: las **88 placas del kit 4.4** (`mdo-templates/templates-kit-manual.jsx`, slots en `PLACEHOLDERS-kit.md` y con `--list-slots`). `PLACEHOLDERS.md` es el catálogo viejo: sirve para saber qué id existe, no para los nombres de slots.
+- **Templates disponibles**: las **76 placas del kit 4.4** (`mdo-templates/templates-kit-manual.jsx`, slots en `PLACEHOLDERS-kit.md` y con `--list-slots`). `PLACEHOLDERS.md` es el catálogo viejo: sirve para saber qué id existe, no para los nombres de slots.
 - **Historial de plantillas**: `posts/historial-plantillas.json`. Es lo que le da memoria a la rutina entre semanas. Se lee en el paso 0 y se escribe en el paso 8.
 - **Metricool**: la autenticación viene del MCP, no hardcodear nada. brand `blogId: 6267636`.
 - **Botón Regenerar**: el panel le pide el texto nuevo a Claude (capacidad `sample` del artifact) y vuelve a dibujar la placa en el navegador con el HTML que `scripts/render.js --dump-html` dejó en el documento. La vista previa es fiel porque es el mismo DOM que se fotografía en el render de verdad; el PNG para bajar lo arma html2canvas dentro de un iframe. Ver 7c.

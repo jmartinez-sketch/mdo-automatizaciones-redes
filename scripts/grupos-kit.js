@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Plantillas del kit que son LA MISMA placa con otro nombre.
 //
-// El kit 4.4 del design system trae 79 ids, pero varios apuntan al mismo HTML (ej. po-24,
+// El kit 4.4 del design system trae 76 ids, pero varios apuntan al mismo HTML (ej. po-24,
 // po-26, po-28, po-31 y po-33 son idénticas). Para la regla de variedad eso importa: usar
 // po-31 una semana y po-24 la siguiente es repetir el diseño. Este script agrupa los ids
 // que dan exactamente la misma placa y responde qué queda bloqueado por el historial.
@@ -27,6 +27,9 @@ const SALIDA = path.join(ROOT, 'mdo-templates', 'kit-grupos.json');
 const HISTORIAL = path.join(ROOT, 'posts', 'historial-plantillas.json');
 // La ancla de la noticia no se bloquea nunca (paso 2b de la skill), ni ella ni sus equivalentes.
 const ANCLA = 'po-13d';
+// Las copias idénticas que salieron del kit el 09/12/2026 (po-13e, st-09b…): en el historial
+// cuentan como la placa que queda, así el bloqueo y los usos siguen viendo lo que se publicó.
+const RETIRADAS = require(path.join(ROOT, 'mdo-templates', 'kit-retiradas.js'));
 
 function placasDelKit() {
   const jsx = fs.readFileSync(JSX, 'utf8');
@@ -87,7 +90,7 @@ function idsDe(texto) {
     if (/^\d+$/.test(tok) && prev && /\d+$/.test(prev)) out.push(prev.replace(/\d+$/, tok));
     else out.push(tok);
   });
-  return out;
+  return out.map((id) => RETIRADAS[id] || id);
 }
 
 function bloqueadas(lunesPedido) {
@@ -151,6 +154,8 @@ if (args[0] === '--bloqueadas') bloqueadas(args[1] === '--semana-del' ? args[2] 
 else if (args[0] === '--usos') usos();
 else if (args[0] === '--grupo') {
   const { grupos } = armarGrupos();
-  const g = equivalentes(args[1], grupos);
-  console.log(g.length > 1 ? g.join(' = ') : `${args[1]} no tiene equivalentes: es una placa única.`);
+  const pedido = RETIRADAS[args[1]] || args[1];
+  if (pedido !== args[1]) console.log(`${args[1]} salió del kit el 09/12/2026: era idéntica a ${pedido}.`);
+  const g = equivalentes(pedido, grupos);
+  console.log(g.length > 1 ? g.join(' = ') : `${pedido} no tiene equivalentes: es una placa única.`);
 } else escribir();

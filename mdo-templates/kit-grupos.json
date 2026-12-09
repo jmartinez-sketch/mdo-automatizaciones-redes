@@ -1,30 +1,19 @@
 {
   "_leeme": "GENERADO por scripts/grupos-kit.js desde templates-kit-manual.jsx: no editar. Cada grupo es una misma placa con varios ids. Para la variedad cuenta el grupo, no el id.",
-  "ids": 88,
-  "placas_distintas": 53,
+  "ids": 76,
+  "placas_distintas": 51,
   "grupos": [
     [
       "mn-02",
       "po-13d",
-      "po-13e",
       "sq-12",
       "po-13b",
-      "sq-12c",
       "po-13c",
       "nv-01",
       "nv-02",
       "nv-03",
       "nv-04",
       "nv-05"
-    ],
-    [
-      "sq-01",
-      "sq-01b"
-    ],
-    [
-      "sq-03",
-      "sq-03b",
-      "sq-03c"
     ],
     [
       "po-24",
@@ -35,8 +24,6 @@
     ],
     [
       "po-21",
-      "po-27",
-      "po-29",
       "nv-09"
     ],
     [
@@ -59,18 +46,12 @@
     ],
     [
       "po-05",
-      "po-05b",
       "sv-03"
-    ],
-    [
-      "st-09",
-      "st-09b"
     ],
     [
       "mn-03",
       "mn-05",
       "sq-02",
-      "sq-02c",
       "in-03",
       "in-04"
     ]
