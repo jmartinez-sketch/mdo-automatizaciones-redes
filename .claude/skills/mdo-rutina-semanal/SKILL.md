@@ -1,7 +1,7 @@
 ---
 name: mdo-rutina-semanal
 model: opus
-description: Rutina semanal de posteos MDO Consultores. Corre los lunes pero NO publica ese día. Lee el Gmail del usuario (label MDO/AUTOMATIZACIONES/Claude/Newsletter, últimos 7 días), elige la noticia más impactante, arma un post de gestión PyME, renderiza las imágenes con las placas del design system «MDO - Diseño» (kit 4.4) y carga 4 posts (Mié/Jue/Vie 9hs Argentina, + sábado 11hs en semanas pares) en el panel de aprobación de Dirección MDO, sin mandar nada a Metricool: el panel los crea en Metricool recién cuando Juan los aprueba, cada uno con Instagram y LinkedIn juntos salvo el jueves de story para la cuenta IG+LinkedIn @mdoconsultores. Rota plantillas usando posts/historial-plantillas.json para no repetir las de las últimas 4 semanas. Usar cuando el usuario diga "corré la rutina semanal", "armá los posts de la semana", "ejecutá rutina MDO", o cuando la rutina «MDO - Automatizaciones Redes» la dispare el lunes a las 7:50 (Argentina).
+description: Rutina semanal de posteos MDO Consultores. Corre los lunes pero NO publica ese día. Lee el Gmail del usuario (label MDO/AUTOMATIZACIONES/Claude/Newsletter, últimos 7 días), elige la noticia más impactante, arma un post de gestión PyME, renderiza las imágenes con las placas del design system «MDO - Diseño» (kit 4.4) y carga 4 posts (Mié/Jue/Vie 9hs Argentina, + sábado 11hs en semanas pares) en el panel de aprobación de Dirección MDO, sin mandar nada a Metricool: el panel los crea en Metricool recién cuando Juan los aprueba: cada placa va a Instagram en vertical y a LinkedIn en su versión cuadrada (render.js --cuadrada; el feed de LinkedIn recorta las 4:5), y el video del jueves va igual a las dos, para la cuenta IG+LinkedIn @mdoconsultores. Rota plantillas usando posts/historial-plantillas.json para no repetir las de las últimas 4 semanas. Usar cuando el usuario diga "corré la rutina semanal", "armá los posts de la semana", "ejecutá rutina MDO", o cuando la rutina «MDO - Automatizaciones Redes» la dispare el lunes a las 7:50 (Argentina).
 ---
 
 # Rutina semanal de posteos MDO Consultores
@@ -90,16 +90,16 @@ Al elegir plantilla dentro de cada pool, **preferir la variante cuyo fondo coinc
 
 **4 posts por semana en el panel de aprobación** (hasta el 24/11/2026 eran 5 cuando la semana ISO caía en `%4==2`, que juntaba la historia del jueves con el sábado; desde entonces el jueves de esas semanas va en el feed), para la cuenta IG+LinkedIn de **MDO Consultores** (`blogId: 6267636`, timezone `America/Argentina/Buenos_Aires`).
 
-**Cada draft lleva Instagram y LinkedIn juntos**, salvo el jueves de story — ver la regla dura del paso 6.
+**Cada post va a Instagram y LinkedIn** (menos el sábado, sólo Instagram): la placa, en vertical a Instagram y **en su versión cuadrada a LinkedIn** (desde el 10/12/2026, ver «Formatos correctos de imagen»); el video, igual a las dos. En el panel es una sola tarjeta por día; al aprobar, el panel crea en Metricool el post de Instagram y su gemelo de LinkedIn. Ver la regla dura del paso 6.
 
 `N` = el número que lleva el archivo PNG (ver paso 4). Va atado al día, no al orden: el `1` era el lunes y queda libre.
 
 | N | Día/Hora (ARG) | Tipo | Plantilla Instagram | Plantilla LinkedIn | Fuente | 🎬 Video |
 |---|---|---|---|---|---|---|
 | ~~1~~ | **Lunes** | **NO se publica** — solo corre la rutina | — | — | — | — |
-| 2 | Miércoles 9hs | Noticia de la semana | `po-13d` (ancla) | comparte la vertical | Gmail newsletter | nunca |
+| 2 | Miércoles 9hs | Noticia de la semana | `po-13d` (ancla) | la misma placa, cuadrada | Gmail newsletter | nunca |
 | 3 | Jueves 9hs    | **El video de la semana, todas las semanas** (desde el 08/12/2026): un Reel con el texto que Juan elige entre tres alternativas. Ver «El video del jueves» | placa de tapa según el tipo | el mismo Reel | Noticias, servicios o soluciones | **siempre** |
-| 4 | Viernes 9hs   | Gestión PyME (foco en un servicio); la primera semana del mes, el carrusel de calendario | mapa del kit (**) | comparte la vertical | Generado por LLM | nunca (desde el 08/12/2026) |
+| 4 | Viernes 9hs   | Gestión PyME (foco en un servicio); la primera semana del mes, el carrusel de calendario | mapa del kit (**) | la misma placa, cuadrada (el carrusel, como documento) | Generado por LLM | nunca (desde el 08/12/2026) |
 | 5 | Sábado 11hs (***) | Spotlight de servicio (quincenal) | mapa del kit | — (solo IG) | Generado por LLM | nunca |
 
 (*) **Jueves — ciclo de 4 semanas, siempre noticia** (desde el 24/11/2026), ver sección 3b: carrusel, historia en video (las semanas impares) y la segunda noticia en el feed (ciclo 2; del 18/10 al 24/11/2026 era una placa institucional). Desde el 07/10/2026 no hay encuesta ni cita.
@@ -203,11 +203,12 @@ Instagram dejó de priorizar el cuadrado: **la grilla del perfil ahora muestra t
 
 - ❌ **NUNCA usar `sq-12` ni ningún template cuadrado (1080×1080) para el feed** — se recorta en la grilla.
 
-⚠️ **LinkedIn comparte la imagen vertical de Instagram.** LinkedIn muestra las verticales 4:5 sin romperlas — no están optimizadas para su feed, pero se ven bien. Como un post de Metricool tiene una sola imagen para todas sus redes, la alternativa era duplicar los drafts, y **el usuario la rechazó explícitamente** (ver la regla dura del paso 6). Así que:
+⚠️ **REGLA DURA — LinkedIn recibe la versión CUADRADA de cada placa (desde el 10/12/2026).** El feed de LinkedIn en la computadora muestra las imágenes 4:5 **recortadas en cuadrado**: le come ~135 px arriba y abajo, y las placas salían con la volanta y el cierre cortados. Verificado el 10/12/2026 sobre las 70 publicaciones de la cuenta: LinkedIn guarda la imagen entera, pero el feed la recorta; los carruseles salían en mosaico, también recortados. Las horizontales `li-*` y los videos se ven enteros. Juan: «todas salieron cortadas en LinkedIn, además pésimo». (Hasta ese día esta skill decía que LinkedIn mostraba las verticales sin romperlas: era falso.) Juan eligió que LinkedIn reciba la misma placa ensanchada a cuadrado e Instagram siga igual. Así que:
 
-- **Miércoles y viernes**: un solo draft con IG + LinkedIn, imagen vertical compartida. **No** renderizar `-li`.
-- **Jueves de story**: es el único día que necesita una horizontal (`li-01`, `li-02` o `li-03`, paso 4b), porque LinkedIn no tiene stories y no hay forma de meterlas en el mismo post.
-- **Jueves de carrusel**: el carrusel `cb-*` va tal cual a las dos redes — LinkedIn soporta carruseles verticales sin recortarlos.
+- **Toda placa que va a LinkedIn se renderiza también en cuadrado**: `render.js --cuadrada` (paso 4) saca, junto con la vertical, `posts/YYYY-MM-DD-N-cuadrada.png` (1080×1080): la misma placa ensanchada, con el contenido reacomodado. Probado en las 70 placas 4:5 del kit. Si una placa no se puede ensanchar (una plantilla vieja), sale entera al centro con franjas de la misma placa desenfocada a los costados, y `render.js` lo avisa.
+- **Miércoles y viernes**: vertical a Instagram, cuadrada a LinkedIn. **Carrusel** (el calendario `ca-*` del viernes o un `cb-*`): cada slide con su cuadrada, y a LinkedIn va como **documento** (PDF), que LinkedIn muestra página por página sin recortar.
+- **Video** (el jueves): un solo post con las dos redes, como siempre. **Sábado**: sólo Instagram, sin cuadrada.
+- El panel crea los dos posts al aprobar (paso 6). **Las cuadradas no se le muestran a Juan para confirmar** (Juan, 10/12/2026: «Las de LinkedIn no me las mandes para que te la confirme. Entiendo que si están ok, están ok»): las revisa la rutina, igual que la vertical (paso 4).
 - **Zona segura**: logo, titular y CTA lejos de los bordes superior e inferior (la grilla 3:4 le recorta ~12% arriba/abajo a un post 4:5). Los templates ya traen padding generoso; si se edita uno, no bajar de ese margen.
 - En las **historias**, además, dejar libre el ~15% superior e inferior (ahí Instagram superpone su UI). Renderizar con `?safe=1` para ver los overlays de zona segura.
 - (Opción cero-recorte: 3:4 → 1080×1440, pero requiere rediseñar la altura de los templates. El 4:5 es el estándar y ya está validado en producción.)
@@ -720,13 +721,13 @@ Las historias `st-09` y `st-08` ya no tienen variantes de color: `st-09b`, `st-0
 
 **Opción A — Segunda noticia (ciclo = 2, desde el 24/11/2026)**
 
-Juan, 24/11/2026: «quiero que te enfoques más en noticias». El jueves del ciclo 2 ya no lleva la placa institucional: va con **la segunda noticia de la semana** (paso 2), en el feed, a Instagram y LinkedIn con la vertical compartida (un solo post, como el miércoles).
+Juan, 24/11/2026: «quiero que te enfoques más en noticias». El jueves del ciclo 2 ya no lleva la placa institucional: va con **la segunda noticia de la semana** (paso 2), en el feed, a Instagram y, con la cuadrada, a LinkedIn (como el miércoles).
 
 - **Placa**: del pool del miércoles en el mapa del kit (`po-13d` y sus iguales, las de número grande si la noticia trae una fecha o una cifra de la fuente, `sq-12b`, `nv-07`, `po-34`, `po-32`, `po-24`, `po-35`), **distinta de la del miércoles de esa semana**, sin las bloqueadas y respetando la grilla: si el miércoles es texto sobre navy, el jueves va con número grande, y al revés.
 - **Texto**: con la estructura de la noticia (paso 7): la primera oración es el titular, qué cambió, qué implica en la práctica y el servicio. La regla «Menos sueldos» del paso 2 vale también acá.
 - **Si no hay una segunda noticia que valga**: una actualización de una noticia anterior (qué cambió desde entonces) o un ángulo nuevo de la del miércoles. Recién si tampoco hay eso, la placa institucional de antes (abajo), y se avisa en el reporte.
 
-**Último recurso, la placa institucional** (lo que era el ciclo 2 del 18/10 al 24/11/2026). Desde el 18/10/2026 (Juan: «empezame a usar todas»), el ciclo 2 iba con **una placa de marca del pool institucional del mapa del kit**: en el feed `mn-01`, `mn-08`, `mn-03`, `mn-07`, `in-02`, `sq-03` (con un dato aprobado del estudio) o `sv-07`; o como historia `st-09` o `st-08`. La que no esté bloqueada y, entre las que encajan con el mensaje, la menos usada (`node scripts/grupos-kit.js --usos`). En el feed va a Instagram y LinkedIn con la vertical compartida (paso 6); como historia, LinkedIn recibe una horizontal (paso 4b). El mensaje es del estudio (cómo trabaja, qué resuelve, sus datos aprobados), nunca una noticia, y el copy cierra con la página de la web que corresponda. `mn-01` y `mn-08` no llevan texto en la placa: el mensaje va entero en el copy. Las demás placas institucionales tienen sus slots en `--list-slots`; abajo, los de la historia `st-09`.
+**Último recurso, la placa institucional** (lo que era el ciclo 2 del 18/10 al 24/11/2026). Desde el 18/10/2026 (Juan: «empezame a usar todas»), el ciclo 2 iba con **una placa de marca del pool institucional del mapa del kit**: en el feed `mn-01`, `mn-08`, `mn-03`, `mn-07`, `in-02`, `sq-03` (con un dato aprobado del estudio) o `sv-07`; o como historia `st-09` o `st-08`. La que no esté bloqueada y, entre las que encajan con el mensaje, la menos usada (`node scripts/grupos-kit.js --usos`). En el feed va a Instagram y, con la cuadrada, a LinkedIn (paso 6); como historia, LinkedIn recibe una horizontal (paso 4b). El mensaje es del estudio (cómo trabaja, qué resuelve, sus datos aprobados), nunca una noticia, y el copy cierra con la página de la web que corresponda. `mn-01` y `mn-08` no llevan texto en la placa: el mensaje va entero en el copy. Las demás placas institucionales tienen sus slots en `--list-slots`; abajo, los de la historia `st-09`.
 
 Slots en el kit 4.4 (confirmar con `--list-slots`):
 - `VOLANTA` — frase de contexto, ej: "Estás pensando en armar tu empresa"
@@ -829,12 +830,16 @@ node scripts/render.js --template po-13d --list-slots
 node scripts/render.js \
   --template po-13d \
   --out posts/YYYY-MM-DD-N.png \
+  --cuadrada \
   --slots '{"FECHA":"09.09.2026","TITULAR_1":"...","TITULAR_2":"...","BAJADA":"...","CIERRE":"..."}'
+# → posts/YYYY-MM-DD-N.png (Instagram) y posts/YYYY-MM-DD-N-cuadrada.png (LinkedIn)
 ```
+
+**`--cuadrada` va en toda placa que sale también en LinkedIn**: la del miércoles, la del viernes, cada slide del carrusel y la segunda noticia del jueves si la hubiera. No en el sábado (sólo Instagram), ni en la tapa del video, ni en las historias (`render.js` las rechaza). Sin la cuadrada, `aprobacion-doc.js` (paso 7b) no arma el panel: un post aprobado así saldría cortado en LinkedIn.
 
 Si `render.js` devuelve `ERROR: La plantilla "..." no tiene los slots ...` o `Faltan slots ...`, corregir el JSON con los nombres que imprime y reintentar. **No hay PNG hasta que pase.**
 
-**Verificación obligatoria después de cada render:** abrir el PNG (herramienta Read) y mirar que (a) no quede ningún `[NOMBRE]` impreso, (b) el texto no se salga de la placa, y (c) el diseño sea el del kit: fondo navy con degradé y fecha en itálica para noticias, degradé claro con isotipo gigante para servicios; **sin** lockup arriba ni `@mdoconsultores` al pie. Si aparece un lockup arriba a la izquierda con un chip a la derecha, es la plantilla vieja: algo está mal en el repo, frenar y reportarlo.
+**Verificación obligatoria después de cada render:** abrir el PNG (herramienta Read), y también la cuadrada, y mirar que (a) no quede ningún `[NOMBRE]` impreso, (b) el texto no se salga de la placa, y (c) el diseño sea el del kit: fondo navy con degradé y fecha en itálica para noticias, degradé claro con isotipo gigante para servicios; **sin** lockup arriba ni `@mdoconsultores` al pie. Si aparece un lockup arriba a la izquierda con un chip a la derecha, es la plantilla vieja: algo está mal en el repo, frenar y reportarlo.
 
 Templates por día (todos verticales — ver "Formatos correctos de imagen"):
 
@@ -852,20 +857,22 @@ Nombrado: `posts/YYYY-MM-DD-N.png` donde:
 - `YYYY-MM-DD` = fecha de publicación
 - `N` = **2** (miércoles), **3** (jueves), **4** (viernes), **5** (sábado). El `1` queda libre: era el lunes, que ya no se publica. No renumerar — mantener el `N` atado al día evita confundir posts viejos con nuevos.
 - Carrusel del jueves: `posts/YYYY-MM-DD-3-cover.png`, `posts/YYYY-MM-DD-3-s1.png`, etc.
+- La cuadrada de LinkedIn: el mismo nombre con `-cuadrada` (`posts/YYYY-MM-DD-N-cuadrada.png`, `posts/YYYY-MM-DD-4-cover-cuadrada.png`). La pone `render.js --cuadrada`; no renombrarla: el panel la encuentra por ese nombre.
 
-### 4b. Renderizar las imágenes de LinkedIn
+### 4b. Las imágenes de LinkedIn
 
-⚠️ **Solo hace falta UNA imagen horizontal por semana, y solo cuando el jueves es story.** El resto de los días comparten la vertical con Instagram (ver la regla del paso 6). No renderizar `-li` para el miércoles ni el viernes: esas imágenes quedarían sin usar.
+**Desde el 10/12/2026 LinkedIn recibe la cuadrada de cada placa**, que sale en el paso 4 con `--cuadrada` (ver «Formatos correctos de imagen»). No hay que renderizar nada más:
 
-| Post | Template LinkedIn | Cuándo |
-|---|---|---|
-| Miércoles (noticia) | — | Comparte la vertical con Instagram |
-| Jueves (historia) | **`li-01`, `li-02` o `li-03`** | **Único caso.** La historia no existe en LinkedIn, así que LinkedIn recibe una horizontal con el mismo mensaje |
-| Jueves (carrusel) | — | El carrusel `cb-*` va tal cual a LinkedIn |
-| Viernes (gestión) | — | Comparte la vertical con Instagram |
-| Sábado (spotlight) | — | No va a LinkedIn |
+| Post | LinkedIn |
+|---|---|
+| Miércoles (noticia) | `posts/YYYY-MM-DD-2-cuadrada.png` |
+| Jueves (video) | El mismo video (LinkedIn lo muestra entero) |
+| Viernes (gestión) | `posts/YYYY-MM-DD-4-cuadrada.png`; el carrusel de calendario, la cuadrada de cada slide, como documento |
+| Sábado (spotlight) | No va a LinkedIn |
 
-Desde el 18/10/2026 rotan las tres (mapa del kit): `li-01` (noticia, con la fecha), `li-03` (un número de la fuente o un dato aprobado del estudio) y `li-02` (una frase). Se elige la que encaje con lo que dice la historia y, entre las que encajan, la menos usada (`node scripts/grupos-kit.js --usos`). Hasta esa fecha la rutina usaba sólo `li-02`.
+Las horizontales `li-*` quedan para el caso de que el jueves vuelva a ser una historia de Instagram (hasta el 08/12/2026), que LinkedIn no tiene: ahí LinkedIn recibe una horizontal con el mismo mensaje, en otro post del panel.
+
+Si el jueves es historia, desde el 18/10/2026 rotan las tres (mapa del kit): `li-01` (noticia, con la fecha), `li-03` (un número de la fuente o un dato aprobado del estudio) y `li-02` (una frase). Se elige la que encaje con lo que dice la historia y, entre las que encajan, la menos usada (`node scripts/grupos-kit.js --usos`). Hasta esa fecha la rutina usaba sólo `li-02`.
 
 ```bash
 node scripts/render.js --template li-02 --list-slots
@@ -877,7 +884,7 @@ node scripts/render.js \
   --slots '{"TITULAR_1":"Los sueldos de tu equipo,","TITULAR_2":"al día y sin sobresaltos."}'
 ```
 
-Nombrado: **mismo nombre que la vertical + sufijo `-li`** → `posts/YYYY-MM-DD-3-li.png` (el `3` es el jueves, el único día que la usa).
+Nombrado: **mismo nombre que la vertical + sufijo `-li`** → `posts/YYYY-MM-DD-3-li.png` (el `3` es el jueves, el único día que la usaría).
 
 Slots de las horizontales en el kit 4.4 (confirmar con `--list-slots`):
 - `li-01` (noticia): `FECHA`, `TITULAR_1`, `TITULAR_2`, `CIERRE`
@@ -1044,28 +1051,26 @@ Motivo: el 24/09/2026 Juan regeneró los dos posts del jueves en el panel, pero 
 
 Todo lo que sigue sobre cuántos posts por día y cómo se arma el `info` sigue valiendo; donde dice "draft" léase "post del panel".
 
-⚠️ **REGLA DURA — un draft por día, con las dos redes. NO duplicar.**
+⚠️ **REGLA DURA — un post del panel por día, con las dos redes. NO duplicar tarjetas.**
 
-**Decisión del usuario (11/08/2026, no revisitar):** el miércoles y el viernes van en **un solo draft con `instagram` y `linkedin` juntos**, compartiendo la imagen vertical y el texto. Se probó una semana con drafts separados por red y el usuario lo rechazó: le duplicaba las tarjetas a revisar en el planificador y le parecían posts repetidos.
+**Decisión del usuario (11/08/2026, sigue valiendo para el panel):** Juan revisa **una sola tarjeta por día** con Instagram y LinkedIn juntos. Se probó una semana con drafts separados por red y lo rechazó: le duplicaba las tarjetas a revisar y le parecían posts repetidos.
 
-Un post de Metricool tiene **un solo array `media` y un solo `text`** compartidos por todos sus `providers`. Eso significa que juntarlos tiene un costo aceptado: **LinkedIn recibe la vertical 4:5 y el mismo texto que Instagram**. Está bien — LinkedIn muestra las verticales sin romperlas, solo no están optimizadas.
+**Desde el 10/12/2026 (decisión de Juan) LinkedIn recibe la cuadrada** (ver «Formatos correctos de imagen»). Un post de Metricool tiene **un solo array `media` y un solo `text`** para todas sus redes, así que **el panel crea dos posts en Metricool al aprobar**: el de Instagram con la vertical y su gemelo de LinkedIn con la cuadrada, el mismo texto y la misma hora. Todo lo que Juan hace en la tarjeta (aprobar, volver a borrador, regenerar) se le aplica a los dos. La rutina no arma nada distinto: deja el `info` con las dos redes y la vertical, como siempre, y `scripts/aprobacion-doc.js` le agrega al post el campo `linkedin` con la cuadrada (paso 7b). La lógica vive en `scripts/linkedin-cuadrada.js` y en el panel.
 
-**El jueves es la excepción obligatoria**, y no por elección: en Instagram es una **story** (9:16, sin caption) y LinkedIn no tiene stories, así que no hay forma de meterlas en el mismo post. Cuando el jueves toca **carrusel** (ciclo 0), sí va en un solo draft con las dos redes.
+**El video del jueves** va en un solo post con las dos redes (LinkedIn muestra los videos enteros). Si el jueves volviera a ser una **story** (9:16, sin caption), LinkedIn no tiene stories: iría en otro post del panel con una horizontal `li-*` (paso 4b).
 
-**Cuántos drafts crear por semana:**
+**Cuántos posts por semana:**
 
-| Día | Drafts | Detalle |
+| Día | Tarjetas en el panel | Posts en Metricool al aprobar |
 |---|---|---|
-| Miércoles (noticia) | **1** | IG + LinkedIn, imagen vertical compartida |
-| Jueves ciclo 0 (carrusel) | **1** | IG + LinkedIn, mismos slides |
-| Jueves ciclo 2 (segunda noticia, desde el 24/11/2026) | **1** | IG + LinkedIn, imagen vertical compartida |
-| Jueves ciclos 1 y 3 (historia) | **2** | IG Story (`text` vacío) + LinkedIn con texto e imagen `-li` |
-| Viernes (gestión) | **1** | IG + LinkedIn, imagen vertical compartida |
-| Sábado (semanas pares) | **1** | Solo Instagram |
+| Miércoles (noticia) | **1** | 2: Instagram (vertical) + LinkedIn (cuadrada) |
+| Jueves (video) | **1** | 1: Instagram + LinkedIn, el mismo video |
+| Viernes (gestión o carrusel de calendario) | **1** | 2: Instagram (vertical) + LinkedIn (cuadrada; el carrusel, como documento) |
+| Sábado (semanas pares) | **1** | 1: sólo Instagram |
 
-→ **Semana impar: 4.** **Semana par: 4** (el jueves va en el feed: carrusel o segunda noticia). Sólo si el jueves del ciclo 2 cae en el último recurso de la historia institucional, son 5.
+→ **4 tarjetas por semana** en el panel.
 
-**Hashtags del texto compartido**: como el texto va a las dos redes, usar **5 hashtags** — suficiente para Instagram y no spammeado para LinkedIn. (La tabla de diferencias del paso 7 aplica solo al draft de LinkedIn del jueves, que sí tiene texto propio.)
+**Hashtags del texto compartido**: como el texto va a las dos redes (el gemelo de LinkedIn lleva el mismo), usar **5 hashtags** — suficiente para Instagram y no spammeado para LinkedIn. (La tabla de diferencias del paso 7 aplica sólo a un post de LinkedIn con texto propio, como el de una historia.)
 
 > **Recordatorio de stories**: en el draft de IG Story, `instagramData.type` va como `STORY` y el campo `text` queda **vacío** (Instagram no admite caption en stories). El texto va solo en el draft de LinkedIn de ese día.
 
@@ -1112,6 +1117,7 @@ Notas:
 - Metricool descarga la imagen del repo y la copia a su CDN al crear el post, así que aunque el repo se vuelva privado después, la imagen ya queda hospedada por Metricool
 - ⚠️ Los `draft`/`autoPublish` del `info` quedan en `true`/`false` como red de seguridad: el panel los pone en `false`/`true` recién al crear el post aprobado.
 - No hay `id` ni `uuid` de Metricool: el post todavía no existe allá. El panel los guarda cuando lo crea.
+- El `info` lleva la vertical y las dos redes aunque LinkedIn vaya con la cuadrada: **no armar un `info` aparte para LinkedIn**. Al aprobar, el panel saca a LinkedIn de este `info` para el post de Instagram y arma el del gemelo con la cuadrada (`linkedin.media`), con más de una imagen como documento (`linkedinData.publishImagesAsPDF` y `documentTitle`).
 
 ### 7. Texto del posteo (campo `text` de Metricool)
 
@@ -1165,7 +1171,7 @@ Reglas de texto:
 - Siempre incluir `#MDOConsultores`
 - ❌ **Nunca el hashtag `#AFIP`** — solo `#ARCA` (aplica la regla dura de arriba también a los hashtags)
 
-**Diferencias entre el texto de Instagram y el de LinkedIn** (son drafts separados, así que pueden diferir):
+**Diferencias entre el texto de Instagram y el de LinkedIn** (sólo para un post de LinkedIn con texto propio, como el de una historia; el gemelo de la cuadrada lleva el mismo texto que Instagram):
 
 | | Instagram | LinkedIn |
 |---|---|---|
@@ -1203,6 +1209,7 @@ El panel **no se republica**: lee el documento `paneles/publicaciones` de la bas
 - `slots` (**obligatorio**): un objeto **por imagen**, en el mismo orden, con los slots exactos que se le pasaron a `scripts/render.js`. Es lo que hace andar el botón **Regenerar** del panel (ver 7c): sin esto, Juan ve la placa pero no puede pedir otra versión.
 - `video` (sólo el post que salió en video): `{ "archivo": "posts/YYYY-MM-DD-N.mp4", "asset": "<id>", "motion": { "carpeta": "posts/YYYY-MM-DD-N-motion" } }` para el video de Motion (desde el 02/11/2026), o con `"spec": <la receta, el objeto>` en vez de `motion` si salió con el plan B del paso 4c. Con `motion`, el botón Regenerar del panel rehace la placa y el texto, y el video lo rehace la pasada de reposición (7c); con `spec`, el panel muestra y regenera la receta. El `asset` sale de subir el MP4 al artifact **antes** de generar el documento, con la herramienta `Artifact`: `action: publish` · `url: https://claude.ai/code/artifact/5c6970b0-11fd-4148-a1b6-abf5eabf6790` · `file_path: posts/YYYY-MM-DD-N.mp4` · `asset: true`. La respuesta trae el id (32 caracteres). Con eso el panel muestra el video para aprobar, con el PNG de tapa. Si la subida falla, reintentarla; si no sale, el post queda en el panel con el MP4 en `info.media` (Metricool lo baja de GitHub igual) y se avisa en el reporte. Nunca cambiar la `media` al PNG: es video o nada.
 - `plantillas`: sólo para carruseles, la lista de ids en el orden de las imágenes (`["cb-cover","cb-tip1","cb-tip2","cb-tip3"]`). Para un post de una sola placa alcanza con `plantilla`.
+- `linkedin` (desde el 10/12/2026): **no hace falta escribirlo**. `aprobacion-doc.js` lo arma solo para cada post con placa que va a Instagram y LinkedIn: toma cada URL de `info.media`, le pone `-cuadrada` (`…/posts/YYYY-MM-DD-N-cuadrada.png`) y controla que el archivo exista y esté en el mismo commit de la URL. Si falta, **frena** y muestra el comando de `render.js --cuadrada` con los slots del post: correrlo, commitear y pushear, poner en `info.media` la URL del commit nuevo y volver a correr. Sólo para un carrusel se puede escribir `"linkedin": {"titulo": "..."}`: el título del documento en LinkedIn (si no, la primera línea del texto).
 - `info`: el objeto completo que armó el paso 6 (el que antes se mandaba a `createScheduledPost`), con `publicationDate`, `media` apuntando a la URL pública ya pusheada, `providers` y los `...Data` de cada red.
 - **El post del jueves** (desde el 08/12/2026) va **sin video**: `uuid` (`YYYY-MM-DD-3`), `alternativas` (los tres `{tipo, titulo, guion, texto}`), `eleccion: null`, `imagenes: []`, `slots: []`, `plantilla: ''` e `info` con la fecha del jueves, `media: []`, `text: ''` e `instagramData.type: 'REEL'`. El panel muestra los tres textos para elegir; el video se arma después (sección «El video del jueves»).
 - **Sin** `id`, `uuid` ni `plannerUrl`: el post todavía no está en Metricool. `scripts/aprobacion-doc.js` le pone como clave local el nombre de la placa, y el panel guarda el id y el uuid de Metricool cuando Juan lo aprueba.
@@ -1244,14 +1251,15 @@ Procedimiento:
 
 1. Leer el documento: `ArtifactData` · `get` · `collection: paneles` · `doc_id: publicaciones` · `url: https://claude.ai/code/artifact/5c6970b0-11fd-4148-a1b6-abf5eabf6790` · `out_dir` en el scratchpad. Anotar la `version`.
 2. Si ningún post trae `pendienteImagen`: **terminar ahí, en una línea**. Es lo normal.
-3. `node scripts/reponer-placas.js <el json bajado> out/plan-reponer.json` — renderiza el PNG nuevo (y el MP4 si era el video de la semana y es de receta: con `video-animado.js` y la receta nueva; con `video.js` si es uno viejo) con un nombre nuevo, y arma las miniaturas. Los posts que ya salieron quedan en `saltados`: no se tocan. Si avisa que el panel no mandó receta nueva, mirar que el video siga diciendo lo mismo que la placa; si no, escribir la receta nueva a mano (plan B del paso 4c), grabarla y usar esa.
+3. `node scripts/reponer-placas.js <el json bajado> out/plan-reponer.json` — renderiza el PNG nuevo (y el MP4 si era el video de la semana y es de receta: con `video-animado.js` y la receta nueva; con `video.js` si es uno viejo) con un nombre nuevo, y arma las miniaturas. Si el post lleva la cuadrada de LinkedIn (`linkedin`, desde el 10/12/2026), saca también la cuadrada de cada placa nueva (en el plan, `linkedin.archivos`); mirala como la vertical. Los posts que ya salieron quedan en `saltados`: no se tocan. Si avisa que el panel no mandó receta nueva, mirar que el video siga diciendo lo mismo que la placa; si no, escribir la receta nueva a mano (plan B del paso 4c), grabarla y usar esa.
    - **Video de Motion** (aviso `MOTION:` en la salida; en el plan, `video.motion: true` con la `carpeta` del film y el `pedido` de Juan): el script no lo graba. Rehacer el film en esa carpeta para que cuente lo que dice la placa nueva y lo que pidió Juan: los textos siempre; las escenas, si el pedido lo pide o si el texto nuevo ya no entra. Revisarlo con `--validar` y `--hoja` como en el paso 4c, grabarlo con `node scripts/motion-video.js --film <carpeta> --out <video.archivo del plan> --portada <segundo>` (deja también `video.portada`), pasarlo por la revisión final del paso 4d y seguir con el punto 4 como con cualquier video.
 4. Commitear y pushear los archivos nuevos (`git add posts/ && git commit && git push`). URL pública: `https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/<sha del commit>/<archivo>` (con el sha, no con el nombre de la rama: así no hay caché vieja). Verificar que responda 200.
-5. Para cada post del plan, en el documento: `info.media` = la URL nueva (para video: el MP4, y si es Reel `instagramData.videoThumbnailUrl` = la URL de `video.portada` del plan), `imagenes` = las `miniaturas`, borrar `pendienteImagen`. Si había video, subir el MP4 nuevo como asset (`Artifact` · `publish` · `asset: true`), poner el id en `video.asset` y borrar el asset viejo.
+5. Para cada post del plan, en el documento: `info.media` = la URL nueva (para video: el MP4, y si es Reel `instagramData.videoThumbnailUrl` = la URL de `video.portada` del plan), `imagenes` = las `miniaturas`, borrar `pendienteImagen`. Si el plan trae `linkedin`, `linkedin.media` = las URLs de `linkedin.archivos` (mismo commit). Si había video, subir el MP4 nuevo como asset (`Artifact` · `publish` · `asset: true`), poner el id en `video.asset` y borrar el asset viejo.
 6. Metricool, según el plan:
    - `enMetricool: false` y `aprobado: true` → `createScheduledPost` con `date` = `info.publicationDate.dateTime` + `-03:00` e `info` con `draft: false`, `autoPublish: true` (y `instagramData.autoPublish: true`). Guardar en el post `id`, `mcUuid` (el uuid que devuelve) y `plannerUrl`.
    - `enMetricool: false` y `aprobado: false` → nada: queda listo en el panel para que Juan lo apruebe cuando quiera.
    - `enMetricool: true` → `updateScheduledPost` con `id`, `uuid` = `mcUuid`, y el `info` con la media nueva; `draft: false` / `autoPublish: true` si `aprobado`, si no `draft: true` / `autoPublish: false`. Guardar el `id` nuevo que devuelve.
+   - **Post con la cuadrada de LinkedIn** (trae `linkedin`): son dos posts de Metricool, el de Instagram y su gemelo. No armar los `info` a mano: con el documento ya actualizado (paso 5) en un archivo, `node scripts/linkedin-cuadrada.js <documento> <uuid del post>` imprime las dos llamadas (`instagram` y `linkedin`, cada una con `herramienta` y `args`, o `null` si no hay nada que hacer), con las reglas de arriba. Hacer las dos, pasando `info` como JSON. Guardar del de Instagram lo de siempre; del gemelo, `linkedin.id` (el nuevo, si fue un update) y, si se creó, también `linkedin.mcUuid` y `linkedin.plannerUrl`. Si falla sólo el gemelo, seguir y avisarlo en el reporte: en la tarjeta aparece el botón «Mandar el de LinkedIn».
    - Si la hora de publicación ya pasó o falta menos de 15 minutos, no mandarlo: dejarlo en el panel y avisar.
 7. Escribir el documento con `ArtifactData` · `set` · `if_version` de la lectura. Si choca la versión, re-leer y rehacer sólo el paso 5 sobre el documento nuevo.
 8. Reportar en una o dos líneas qué se repuso y qué se mandó a Metricool.
@@ -1268,7 +1276,7 @@ Una vez creados todos los drafts, **agregar una entrada al array `historial` de 
   "semana_iso": 32,             // date +%V de la corrida
   "slot": "noticia",            // noticia | jueves | gestion | spotlight
   "template": "po-13d",         // plantilla de Instagram
-  "linkedin": "li-01",          // plantilla de LinkedIn, o null
+  "linkedin": "li-01",          // horizontal de LinkedIn (li-*), o null: la cuadrada es la misma placa, va null
   "formato": "imagen",          // imagen | video | carrusel
   "video": null,                // sólo el post en video: "motion · " y sus recursos, ej. "motion · camara+trazos+casilleros"
   "servicio": null,             // desde el 08/12/2026: la página del servicio que trata (ej. "comercio-exterior"), para rotar por todos
