@@ -17,13 +17,16 @@
 //     la placa animada, con video.js. El video de Motion (`video.motion`, desde el
 //     02/11/2026) no se graba acá: el plan lo marca y la rutina rehace el film con
 //     los textos nuevos y el pedido de Juan (paso 7c);
-//   - arma la miniatura JPEG que muestra el panel.
+//   - arma la miniatura JPEG que muestra el panel;
+//   - si el post lleva la versión cuadrada para LinkedIn (`linkedin`, desde el 10/12/2026),
+//     la vuelve a sacar junto con cada placa nueva (…-cuadrada.png). El plan dice si el
+//     gemelo de LinkedIn ya está en Metricool (`linkedin.id`) para actualizarlo también.
 // Escribe un plan con lo que falta hacer afuera (push, Metricool, base del panel).
 // Lo usa la rutina "MDO - Automatizaciones Redes" en cada pasada (paso 7c de la skill).
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
-const { render } = require('./render');
+const { render, rutaCuadrada } = require('./render');
 
 const [, , docPath, planPath] = process.argv;
 if (!docPath || !planPath) {
@@ -75,10 +78,15 @@ async function miniatura(browser, abs, ancho) {
       const archivos = [], miniaturas = [];
       const redes = (p.redes || []).join(' ').toLowerCase();
       const ancho = redes.includes('linkedin') && !redes.includes('instagram') ? 720 : 540;
+      const conLinkedin = !!(p.linkedin && Array.isArray(p.linkedin.media) && p.linkedin.media.length);
+      const cuadradas = [];
       for (let i = 0; i < (pi.plantillas || []).length; i++) {
         const rel = `posts/${fecha}-${pi.plantillas[i]}-regen-${sello}${pi.plantillas.length > 1 ? '-' + (i + 1) : ''}.png`;
-        await render({ template: pi.plantillas[i], slots: pi.slots[i], outPath: path.join(ROOT, rel) });
+        const relCuadrada = conLinkedin ? rutaCuadrada(rel) : null;
+        await render({ template: pi.plantillas[i], slots: pi.slots[i], outPath: path.join(ROOT, rel),
+          cuadrada: relCuadrada ? path.join(ROOT, relCuadrada) : null });
         archivos.push(rel);
+        if (relCuadrada) cuadradas.push(relCuadrada);
         miniaturas.push(await miniatura(browser, path.join(ROOT, rel), ancho));
       }
       let video = null;
@@ -121,8 +129,14 @@ async function miniatura(browser, abs, ancho) {
         aprobado: !!(p.aprobado || pi.estabaAprobado),
         publicacion: f || null,
         archivos, miniaturas, video,
+        // El gemelo de LinkedIn (versión cuadrada): `archivos` va a `linkedin.media` del post.
+        // Si ya está en Metricool (id), se actualiza con la cuadrada nueva igual que el de
+        // Instagram; si no, se crea junto con él cuando el post está aprobado.
+        ...(conLinkedin ? { linkedin: { archivos: cuadradas, id: p.linkedin.id != null ? p.linkedin.id : null,
+          mcUuid: p.linkedin.mcUuid || null, enMetricool: p.linkedin.id != null && p.linkedin.id !== '' } } : {}),
       });
-      console.log(`${p.dia} (${pi.plantillas.join(', ')}) → ${archivos.join(', ')}${video ? ' + ' + video.archivo + (video.portada ? ' + ' + video.portada : '') : ''}`);
+      console.log(`${p.dia} (${pi.plantillas.join(', ')}) → ${archivos.join(', ')}${cuadradas.length ? ' + ' + cuadradas.join(', ') : ''}` +
+        `${video ? ' + ' + video.archivo + (video.portada ? ' + ' + video.portada : '') : ''}`);
     }
   } finally { await browser.close(); }
   fs.writeFileSync(planPath, JSON.stringify(plan, null, 2));

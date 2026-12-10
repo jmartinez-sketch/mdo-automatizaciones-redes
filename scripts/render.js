@@ -10,8 +10,19 @@
 //     --out posts/2026-09-09-2.png \
 //     --slots '{"FECHA":"09.09.2026","TITULAR_1":"...","TITULAR_2":"...","BAJADA":"...","CIERRE":"..."}'
 //
+//   --cuadrada   además de la placa, saca su versión cuadrada para LinkedIn
+//                (posts/2026-09-09-2-cuadrada.png, 1080×1080). También acepta una ruta.
+//
 // Los slots se validan contra la placa: un slot que la placa no tiene, o uno
 // que falta, frena el render con error. No hay reemplazo silencioso.
+//
+// La versión cuadrada (desde el 10/12/2026): el feed de LinkedIn en la computadora
+// muestra las imágenes 4:5 recortadas en cuadrado (le come ~135 px arriba y abajo a
+// la placa) y salían cortadas. LinkedIn recibe la misma placa ensanchada a 1350×1350
+// (el contenido se reacomoda solo: la raíz de la placa y los bloques de 1080 px de
+// ancho pasan al ancho nuevo) y achicada a 1080×1080. Si una placa no tiene esa
+// estructura (una plantilla vieja), sale la vertical entera sobre una franja de
+// fondo hecha con la misma placa desenfocada.
 
 const path = require('path');
 const fs = require('fs');
@@ -63,7 +74,42 @@ function sizeForTemplate(id) {
 // Copias idénticas que salieron del kit el 09/12/2026: id retirado → la placa que queda.
 const KIT_RETIRADAS = require(path.resolve(__dirname, '..', 'mdo-templates', 'kit-retiradas.js'));
 
-async function render({ template, slots, outPath, listSlots = false, dumpHtml = null }) {
+// Ruta de la versión cuadrada de una placa: posts/x.png → posts/x-cuadrada.png
+function rutaCuadrada(outPath) {
+  return outPath.replace(/(\.png)?$/i, '-cuadrada.png');
+}
+
+// Arma la cuadrada a partir de la vertical ya guardada: la placa entera al centro y, a
+// los costados, la misma placa ampliada, desenfocada y oscurecida. Es el plan B, para
+// placas que no se pueden ensanchar (plantillas viejas, o una pieza armada aparte, como
+// la felicitación a Gonzalo del 04/12/2026, que se volvió a subir así a LinkedIn).
+async function cuadradaConFranjas(browser, verticalPath, outPath) {
+  const page = await browser.newPage();
+  try {
+    await page.setViewport({ width: 1080, height: 1080, deviceScaleFactor: 1 });
+    await page.setContent('<body style="margin:0"><canvas id="c" width="1080" height="1080"></canvas></body>');
+    const b64 = fs.readFileSync(verticalPath).toString('base64');
+    const png = await page.evaluate(async (src) => {
+      const img = new Image();
+      await new Promise((ok, ko) => { img.onload = ok; img.onerror = ko; img.src = src; });
+      const c = document.getElementById('c'), ctx = c.getContext('2d');
+      const L = 1080, w = img.naturalWidth, h = img.naturalHeight;
+      const fondo = Math.max(L / w, L / h);
+      ctx.filter = 'blur(70px) brightness(0.62)';
+      ctx.drawImage(img, (L - w * fondo) / 2, (L - h * fondo) / 2, w * fondo, h * fondo);
+      ctx.filter = 'none';
+      const k = Math.min(L / w, L / h), dw = w * k, dh = h * k, dx = (L - dw) / 2, dy = (L - dh) / 2;
+      // Una sombra suave separa la placa de las franjas.
+      ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 40; ctx.fillStyle = '#000';
+      ctx.fillRect(dx, dy, dw, dh); ctx.restore();
+      ctx.drawImage(img, dx, dy, dw, dh);
+      return c.toDataURL('image/png');
+    }, 'data:image/png;base64,' + b64);
+    fs.writeFileSync(outPath, Buffer.from(png.split(',')[1], 'base64'));
+  } finally { await page.close(); }
+}
+
+async function render({ template, slots, outPath, listSlots = false, dumpHtml = null, cuadrada = null }) {
   // Si alguien pide una copia retirada (un post viejo del panel, el historial), se renderiza la
   // placa que queda: era idéntica, así que el PNG sale igual.
   if (KIT_RETIRADAS[template]) {
@@ -75,6 +121,14 @@ async function render({ template, slots, outPath, listSlots = false, dumpHtml = 
   if (!fs.existsSync(renderHtml)) throw new Error(`No existe ${renderHtml}`);
 
   const { w, h } = sizeForTemplate(template);
+
+  // La cuadrada es para las placas del feed (4:5, o cuadradas de origen). Las historias
+  // y las horizontales li-* no van a LinkedIn como placa del feed: no tienen cuadrada.
+  if (cuadrada === true) cuadrada = rutaCuadrada(outPath);
+  if (cuadrada && !listSlots && !(w === 1080 && (h === 1350 || h === 1080))) {
+    throw new Error(`"${template}" mide ${w}×${h}: la versión cuadrada es sólo para las placas del feed (1080×1350). ` +
+      'Las historias no van a LinkedIn y las horizontales li-* ya se ven enteras.');
+  }
 
   const browser = await puppeteer.launch({
     headless: true,
@@ -187,6 +241,40 @@ async function render({ template, slots, outPath, listSlots = false, dumpHtml = 
       clip: { x: 0, y: 0, width: w, height: h },
       omitBackground: false,
     });
+
+    if (cuadrada) {
+      fs.mkdirSync(path.dirname(path.resolve(cuadrada)), { recursive: true });
+      if (h === w) {
+        // Ya es cuadrada: LinkedIn la muestra entera tal cual.
+        fs.copyFileSync(outPath, cuadrada);
+      } else {
+        // Se ensancha la placa a 1350×1350 y se saca a 0,8 (1080×1080). La raíz es el
+        // primer elemento que mide 1080×1350 sin escalar (las placas del kit 4.4; las
+        // plantillas viejas están maquetadas a 540 y escaladas, y van al plan B). Dentro,
+        // los bloques de 1080 px fijos (fotos, mitades de color) pasan al ancho nuevo.
+        const ensanchada = await page.evaluate(() => {
+          const stage = document.getElementById('stage');
+          const wrap = stage.querySelector('.__scaled') || stage;
+          if (wrap.offsetWidth !== 1080 || wrap.offsetHeight !== 1350) return false;
+          const raiz = Array.from(wrap.querySelectorAll('*')).find((e) => e.offsetWidth === 1080 && e.offsetHeight === 1350);
+          if (!raiz) return false;
+          for (const e of [document.body, stage, wrap, raiz]) { e.style.width = '1350px'; e.style.height = '1350px'; }
+          raiz.querySelectorAll('[style*="width:1080px"], [style*="width: 1080px"]').forEach((e) => { e.style.width = '100%'; });
+          return true;
+        });
+        if (ensanchada) {
+          await page.setViewport({ width: 1350, height: 1350, deviceScaleFactor: 0.8 });
+          await page.evaluate(() => Promise.all(
+            Array.from(document.images).map((img) => img.complete ? null : new Promise((ok) => { img.onload = ok; img.onerror = ok; }))
+          ));
+          await page.screenshot({ path: cuadrada, type: 'png', clip: { x: 0, y: 0, width: 1350, height: 1350 }, omitBackground: false });
+        } else {
+          console.warn(`AVISO: "${template}" no se puede ensanchar: la cuadrada sale con la placa entera y franjas a los costados.`);
+          await cuadradaConFranjas(browser, outPath, cuadrada);
+        }
+      }
+    }
+    return { out: outPath, cuadrada: cuadrada || null };
   } finally {
     await browser.close();
   }
@@ -202,9 +290,15 @@ if (require.main === module) {
   const slots = args.slots ? JSON.parse(args.slots) : {};
   const outPath = path.resolve(args.out || `out/${args.template}.png`);
   const dumpHtml = typeof args['dump-html'] === 'string' ? path.resolve(args['dump-html']) : null;
-  render({ template: args.template, slots, outPath, listSlots, dumpHtml })
-    .then(() => { if (!listSlots && Object.keys(slots).length) console.log('OK →', outPath); })
+  const cuadrada = typeof args.cuadrada === 'string' ? path.resolve(args.cuadrada) : !!args.cuadrada;
+  render({ template: args.template, slots, outPath, listSlots, dumpHtml, cuadrada })
+    .then((r) => {
+      if (!listSlots && Object.keys(slots).length) {
+        console.log('OK →', outPath);
+        if (r && r.cuadrada) console.log('OK →', r.cuadrada, '(cuadrada, para LinkedIn)');
+      }
+    })
     .catch((err) => { console.error('ERROR:', err.message || err); process.exit(1); });
 }
 
-module.exports = { render };
+module.exports = { render, rutaCuadrada, cuadradaConFranjas };
