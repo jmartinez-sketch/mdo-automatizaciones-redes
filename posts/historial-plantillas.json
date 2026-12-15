@@ -656,6 +656,28 @@
       "formato": "imagen",
       "video": null,
       "nota": "Servicio del eje de la semana: Auditoría de empresas. Problema: un socio administra y los demás aprueban en la asamblea un balance que no vieron armar; la auditoría les da la opinión de un profesional independiente. po-23 (claro, la menos usada del pool de servicios que encaja; sv-01 y sv-02 bloqueadas) · sólo Instagram"
+    },
+    {
+      "fecha": "2026-12-16",
+      "semana_iso": 51,
+      "slot": "noticia",
+      "template": "nv-06",
+      "linkedin": null,
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Impuestos nacionales",
+      "nota": "Noticia: ARCA adelantó al miércoles 23/12/2026 vencimientos que caían el 24 y el 29 de diciembre (RG 5934/2026, BO 11/12): IVA de noviembre (DDJJ y saldo), pago diferido de septiembre de micro y pequeñas e IVA agropecuario de las CUIT terminadas en 8 y 9; impuestos internos a los cigarrillos (operaciones del 11 al 20/12) y segundo anticipo de diciembre de combustibles, todas las CUIT. Fuente Contadores en Red 11/12. nv-06 (vencimiento con número grande «23 dic»), la menos usada de las de fecha libres; con su cuadrada para LinkedIn."
+    },
+    {
+      "fecha": "2026-12-18",
+      "semana_iso": 51,
+      "slot": "gestion",
+      "template": "po-22",
+      "linkedin": null,
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Análisis Integral de Ingresos Brutos",
+      "nota": "Ingresos Brutos (eje 0) · banco de temas: exenciones o alícuotas reducidas que nadie pidió (la actividad tiene un tratamiento menor según la ley impositiva de la provincia y la empresa sigue liquidando con la general; en algunas provincias hay que pedirlo). po-22 (antes y después), la menos usada de las que encajaban; con su cuadrada para LinkedIn."
     }
   ],
   "temas_previos": [

@@ -571,6 +571,13 @@
       "pieza": "Placas del feed en LinkedIn (todas desde julio)",
       "decision": "corregido",
       "motivo": "Salían cortadas en LinkedIn: el feed de la computadora muestra las 4:5 recortadas en cuadrado. Juan eligió la versión cuadrada para LinkedIn (desde la semana 51) y decidió no borrar las publicadas. La felicitación a Gonzalo del 04/12 se volvió a subir a LinkedIn en cuadrado el 10/12 (entera, con franjas de la misma foto a los costados, porque es una pieza armada aparte)."
+    },
+    {
+      "fecha": "2026-12-15",
+      "semana": 51,
+      "pieza": "Armado de la semana 51 (16 al 18/12)",
+      "decision": "armado",
+      "motivo": "Las pasadas del viernes 11/12 a la tarde y del lunes 14/12 no corrieron: el límite de uso de la cuenta frenó todas las rutinas hasta el martes 15/12 a la 01:00 AR. El armado salió en la primera pasada posible (martes, como prevé la rutina si falla el lunes). Semana impar: sin sábado. Jueves: tres textos con la noticia primero, porque la semana anterior Juan eligió servicio."
     }
   ]
 }

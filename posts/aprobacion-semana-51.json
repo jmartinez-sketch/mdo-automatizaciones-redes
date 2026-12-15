@@ -1,0 +1,217 @@
+{
+ "semana": 51,
+ "rango": "16 al 18 de diciembre de 2026",
+ "blogId": "6267636",
+ "posts": [
+  {
+   "uuid": "2026-12-16-2",
+   "dia": "Miércoles 16/12",
+   "hora": "9:00",
+   "redes": [
+    "Instagram",
+    "LinkedIn"
+   ],
+   "plantilla": "nv-06",
+   "imagenes": [
+    "posts/2026-12-16-2.png"
+   ],
+   "slots": [
+    {
+     "VOLANTA": "Impuestos · ARCA",
+     "NUMERO": "23",
+     "UNIDAD": "dic",
+     "TITULAR_1": "IVA de noviembre:",
+     "TITULAR_2": "las CUIT terminadas en 8 y 9 vencen antes",
+     "CIERRE": "ARCA adelantó la fecha con la RG 5934/2026."
+    }
+   ],
+   "nota": "Noticia: ARCA adelantó al miércoles 23/12 vencimientos del 24 y el 29 de diciembre (RG 5934/2026, BO 11/12): IVA de noviembre, pago diferido de septiembre de micro y pequeñas e IVA agropecuario de las CUIT 8 y 9; cigarrillos y combustibles para todas. Fuente Contadores en Red 11/12, confirmado en BAE Negocios y Blog del Contador. Placa nv-06 (vencimiento con número grande, la menos usada de las de fecha libres). Descartadas: IGJ y ARCA unifican inscripción y CUIT (va como alternativa del video), recupero de IVA de exportaciones para importaciones (ya salió el 11/12 y el memo), calendario 2027 de Convenio Multilateral (cruza con Ingresos Brutos del viernes), FAL (laboral) y Ley de propiedad privada (no es de empresas).",
+   "info": {
+    "text": "IVA de noviembre: las empresas con CUIT terminada en 8 y 9 lo presentan y lo pagan el miércoles 23 de diciembre.\n\nCon la RG 5934/2026, publicada en el Boletín Oficial el 11 de diciembre, ARCA adelantó al 23 de diciembre, por excepción, vencimientos que caían el 24 y el 29. Para las CUIT terminadas en 8 y 9 alcanza a la declaración jurada y el saldo de IVA de noviembre, al pago diferido del saldo de septiembre de las micro y pequeñas empresas y a la declaración de noviembre del IVA agropecuario. Para todas las CUIT pasan también al 23 los impuestos internos a los cigarrillos por las operaciones del 11 al 20 de diciembre y el segundo anticipo de diciembre de los impuestos sobre los combustibles.\n\nQué implica en la práctica: las compras y las ventas de noviembre tienen que estar cerradas antes, y el saldo a pagar, disponible el 23. El resto del calendario de diciembre no cambia.\n\n—\n\nLlevamos los vencimientos de impuestos de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/impuestos-nacionales\n\nFuente: Contadores en Red · RG 5934/2026 de ARCA\n\n#MDOConsultores #ARCA #IVA #Vencimientos #Impuestos",
+    "draft": true,
+    "autoPublish": false,
+    "providers": [
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "linkedin"
+     }
+    ],
+    "publicationDate": {
+     "dateTime": "2026-12-16T09:00:00",
+     "timezone": "America/Argentina/Buenos_Aires"
+    },
+    "media": [
+     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/7dc11c2854e5cc2914fa576eabe3497c2369b5ac/posts/2026-12-16-2.png"
+    ],
+    "mediaAltText": [
+     "Vencimiento el 23 de diciembre: el IVA de noviembre de las CUIT terminadas en 8 y 9 vence antes. ARCA adelantó la fecha con la RG 5934/2026."
+    ],
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "descendants": [],
+    "instagramData": {
+     "type": "POST",
+     "showReelOnFeed": true,
+     "collaborators": []
+    },
+    "linkedinData": {
+     "type": "post",
+     "previewIncluded": true
+    }
+   }
+  },
+  {
+   "uuid": "2026-12-17-3",
+   "dia": "Jueves 17/12",
+   "hora": "9:00",
+   "redes": [
+    "Instagram",
+    "LinkedIn"
+   ],
+   "plantilla": "",
+   "imagenes": [],
+   "slots": [],
+   "nota": "Video de la semana: tres textos para elegir. Primero la noticia (la semana pasada elegiste servicio): IGJ y ARCA unifican inscripción y CUIT (RG Conjunta 5935/2026, BO 11/12; rige desde la fecha que fije la IGJ). Solución: retenciones de IVA y Ganancias que nadie descuenta. Servicio: tasas municipales (Seguridad e Higiene), que todavía no había salido.",
+   "alternativas": [
+    {
+     "tipo": "Noticia",
+     "titulo": "Sociedades en la IGJ: la inscripción y la CUIT pasan a ser un solo trámite",
+     "texto": "Una sociedad que se inscribe en la IGJ va a sacar la CUIT en el mismo trámite.",
+     "guion": [
+      "Inscribir tu sociedad en la IGJ y sacar su CUIT eran dos trámites.",
+      "Con la RG Conjunta 5935 de la IGJ y ARCA, pasan a ser uno solo.",
+      "Los cambios de autoridades, sede o capital también se informan una sola vez.",
+      "Armamos el trámite y la sociedad queda inscripta en los dos lados."
+     ]
+    },
+    {
+     "tipo": "Solución · Impuestos nacionales",
+     "titulo": "Retenciones que nadie descuenta: impuesto que la empresa paga dos veces",
+     "texto": "Cada retención que le hacen a tu empresa y nadie descuenta es impuesto pagado dos veces.",
+     "guion": [
+      "Tus clientes le retienen IVA y Ganancias a tu empresa cada vez que le pagan.",
+      "Esas retenciones se descuentan en las declaraciones juradas.",
+      "La que nadie descuenta es impuesto que la empresa paga dos veces.",
+      "Cruzamos cada retención con lo que declara tu empresa."
+     ]
+    },
+    {
+     "tipo": "Servicio · Impuestos y tasas municipales",
+     "titulo": "Una tasa de Seguridad e Higiene en cada municipio donde la empresa tiene un local",
+     "texto": "Cada municipio donde tu empresa tiene un local, un depósito o una oficina le cobra su tasa.",
+     "guion": [
+      "Tu empresa abrió un depósito en otro municipio y nadie se ocupó de la tasa.",
+      "Cada municipio con un local de la empresa cobra su tasa de Seguridad e Higiene.",
+      "La que no se paga se acumula con intereses hasta que llega la intimación.",
+      "Inscribimos la empresa en cada municipio y liquidamos sus tasas."
+     ]
+    }
+   ],
+   "eleccion": null,
+   "info": {
+    "text": "",
+    "draft": true,
+    "autoPublish": false,
+    "providers": [
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "linkedin"
+     }
+    ],
+    "publicationDate": {
+     "dateTime": "2026-12-17T09:00:00",
+     "timezone": "America/Argentina/Buenos_Aires"
+    },
+    "media": [],
+    "mediaAltText": [],
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "descendants": [],
+    "instagramData": {
+     "type": "REEL",
+     "showReelOnFeed": true,
+     "collaborators": []
+    },
+    "linkedinData": {
+     "type": "post",
+     "previewIncluded": true
+    }
+   }
+  },
+  {
+   "uuid": "2026-12-18-4",
+   "dia": "Viernes 18/12",
+   "hora": "9:00",
+   "redes": [
+    "Instagram",
+    "LinkedIn"
+   ],
+   "plantilla": "po-22",
+   "imagenes": [
+    "posts/2026-12-18-4.png"
+   ],
+   "slots": [
+    {
+     "VOLANTA": "Ingresos Brutos",
+     "TITULAR_1": "La actividad tiene una alícuota menor",
+     "TITULAR_2": "y la empresa paga la general",
+     "ANTES": "Sin revisar: la empresa liquida con la alícuota general todos los meses, aunque su actividad tenga una menor.",
+     "DESPUES": "Con la revisión hecha: la alícuota reducida o la exención que la provincia prevé para esa actividad, pedida donde hace falta.",
+     "CIERRE": "Revisamos tu actividad en cada provincia."
+    }
+   ],
+   "nota": "Ingresos Brutos (eje 0) · banco de temas: exenciones o alícuotas reducidas que nadie pidió; la actividad tiene un tratamiento menor y la empresa sigue pagando la general. po-22 (antes y después), la menos usada de las que encajan.",
+   "info": {
+    "text": "Tu empresa puede estar pagando la alícuota general de Ingresos Brutos en una actividad que tiene una menor.\n\nCada provincia fija en su ley impositiva qué actividades pagan la alícuota general y cuáles tienen una reducida o una exención. Si la empresa se inscribió con un código amplio, o cambió lo que hace y nadie revisó el tratamiento, sigue liquidando con la general. En algunas provincias el beneficio se aplica directo; en otras hay que pedirlo o cumplir requisitos, y mientras no se pide, el fisco cobra de más todos los meses.\n\nLo que revisaríamos: qué actividad hace hoy la empresa en cada provincia, con qué código está inscripta, qué alícuota le corresponde según la norma de esa provincia y qué hay que pedir para aplicarla.\n\n—\n\nRevisamos cómo liquida Ingresos Brutos tu empresa. Escribinos: mdo-consultores.com.ar/servicios/analisis-ingresos-brutos\n\n#MDOConsultores #GestiónPyME #IngresosBrutos #Impuestos #Empresas",
+    "draft": true,
+    "autoPublish": false,
+    "providers": [
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "linkedin"
+     }
+    ],
+    "publicationDate": {
+     "dateTime": "2026-12-18T09:00:00",
+     "timezone": "America/Argentina/Buenos_Aires"
+    },
+    "media": [
+     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/7dc11c2854e5cc2914fa576eabe3497c2369b5ac/posts/2026-12-18-4.png"
+    ],
+    "mediaAltText": [
+     "Ingresos Brutos: la actividad tiene una alícuota menor y la empresa paga la general. Antes, sin revisar: liquida con la alícuota general. Después: la alícuota reducida o la exención que prevé la provincia."
+    ],
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "descendants": [],
+    "instagramData": {
+     "type": "POST",
+     "showReelOnFeed": true,
+     "collaborators": []
+    },
+    "linkedinData": {
+     "type": "post",
+     "previewIncluded": true
+    }
+   }
+  }
+ ]
+}
