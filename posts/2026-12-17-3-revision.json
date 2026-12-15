@@ -1,0 +1,21 @@
+{
+  "video": "posts/2026-12-17-3.mp4",
+  "film": "posts/2026-12-17-3-motion",
+  "vueltas": 3,
+  "control": {
+    "vuelta1": "15 errores de orden: textos fuera de cuadro durante los paneos (IGJ, Un solo trámite, Autoridades, Sede, Capital). Corregido: lo que sale de cuadro se apaga antes del paneo.",
+    "vuelta2": "0 errores; avisos de tiempo de lectura (frases 2 y 4) y de una caja que desaparecía de golpe en el encastre.",
+    "final": "0 errores, 1 aviso: 63 palabras en pantalla (las 53 de las cuatro frases que eligió Juan más los rótulos IGJ, ARCA, IGJ · ARCA, Autoridades, Sede, Capital y la firma). Se deja: los rótulos son lo que cuentan los casilleros."
+  },
+  "segundaMirada": [
+    { "vuelta": 1, "puntajes": { "gancho": 6, "lectura": 7, "prolijidad": 5, "orden": 6, "marca": 8, "exactitud": 10, "ritmo": 6 },
+      "problemas": ["3,9–4,5 s filas encimadas y fila unida que se vaciaba", "palabras sueltas al salir cada frase", "lista de cambios fuera del margen y tildes chicos"] },
+    { "vuelta": 2, "puntajes": { "gancho": 7, "lectura": 6, "prolijidad": 6, "orden": 6, "marca": 8, "exactitud": 10, "ritmo": 6 },
+      "problemas": ["pantallas vacías entre escenas", "fusión de filas confusa", "márgenes y tamaños distintos por escena"] },
+    { "vuelta": 3, "puntajes": { "gancho": 7, "lectura": 6, "prolijidad": 7, "orden": 6, "marca": 8, "exactitud": 10, "ritmo": 6 },
+      "problemas": ["la frase 4 con poco tiempo de lectura (después se aceleró la entrada de todas las frases)", "el rótulo ARCA se apaga antes de que su fila encastre", "mitad de abajo de la pantalla vacía; rótulos chicos"] }
+  ],
+  "quedoFlojo": "A la tercera vuelta la segunda mirada siguió por debajo de 8 en gancho, lectura, orden y ritmo (6-7): composición concentrada arriba, rótulos chicos para el celular y el encastre de las dos filas poco claro. Va igual al panel, con la nota, como dice el paso 4d.",
+  "recursos": "motion · casilleros+camara",
+  "nota_recursos": "Los últimos 4 videos ya usaron 11 de los 12 recursos: solo quedaba casilleros. Se sumó camara, el de hace más tiempo (semana 47)."
+}

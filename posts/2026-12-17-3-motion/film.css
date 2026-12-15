@@ -1,0 +1,12 @@
+/* Casilleros de este film sobre el navy: papel para lo que se llena. Esquinas rectas. */
+.so-tag { position:absolute; font-family:"Chivo-700", var(--mono, ui-monospace, monospace); font-weight:700; text-transform:uppercase;
+  font-size:44px; line-height:52px; letter-spacing:.14em; white-space:nowrap; color:color-mix(in srgb, var(--second) 78%, transparent) }
+.so-c { position:absolute; width:150px; height:150px; box-sizing:border-box; border:3px solid color-mix(in srgb, var(--second) 55%, transparent) }
+.so-k { position:absolute; width:380px; height:130px; box-sizing:border-box; border:3px solid color-mix(in srgb, var(--second) 55%, transparent);
+  display:flex; align-items:center; gap:18px; padding:0 30px; font-family:"OpenSans-700", var(--sans, system-ui, sans-serif); font-weight:700;
+  font-size:44px; color:var(--second); white-space:nowrap }
+.so-k .icono { display:block; flex:none }
+.so-tk { position:absolute; width:72px; height:72px; color:var(--second) }
+.so-tk .icono { display:block }
+.so-vol { font-family:"Chivo-700", var(--mono, ui-monospace, monospace); font-weight:700; text-transform:uppercase;
+  font-size:44px; line-height:52px; letter-spacing:.12em; white-space:nowrap; color:color-mix(in srgb, var(--second) 82%, transparent) }

@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "stage": "final",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60,
+ "background": "#06162D",
+ "look": "Sobre el navy de Novedades, casilleros de papel: dos filas de trámite (IGJ y ARCA) que se llenan por separado, se juntan en una sola, y la cámara recorre hacia los cambios que se informan una vez. Cuatro frases arriba, una por vez. Un solo acento: el papel sobre el navy.",
+ "scenes": [
+  {
+   "id": "dos",
+   "name": "Dos trámites",
+   "dur": 3.0,
+   "desc": "Inscribir la sociedad en la IGJ y sacar su CUIT eran dos trámites: dos filas de casilleros, IGJ y ARCA, se llenan una después de la otra."
+  },
+  {
+   "id": "uno",
+   "name": "Uno solo",
+   "dur": 3.2,
+   "desc": "Con la RG Conjunta 5935 pasan a ser uno solo: la fila de ARCA sube y encastra sobre la de IGJ, y queda una sola fila, «IGJ · ARCA»."
+  },
+  {
+   "id": "cambios",
+   "name": "Los cambios",
+   "dur": 3.0,
+   "desc": "Los cambios de autoridades, sede o capital se informan una sola vez: la cámara recorre hasta tres casilleros que se encienden una vez cada uno."
+  },
+  {
+   "id": "estudio",
+   "name": "Lo que hacemos",
+   "dur": 3.1,
+   "desc": "Armamos el trámite y la sociedad queda inscripta en los dos lados: aparecen IGJ y ARCA y se tildan."
+  },
+  {
+   "id": "firma",
+   "name": "Firma",
+   "dur": 2.7,
+   "desc": "El logo de MDO Consultores y el servicio: Societario e IGJ."
+  }
+ ]
+}
