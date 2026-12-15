@@ -578,6 +578,13 @@
       "pieza": "Armado de la semana 51 (16 al 18/12)",
       "decision": "armado",
       "motivo": "Las pasadas del viernes 11/12 a la tarde y del lunes 14/12 no corrieron: el límite de uso de la cuenta frenó todas las rutinas hasta el martes 15/12 a la 01:00 AR. El armado salió en la primera pasada posible (martes, como prevé la rutina si falla el lunes). Semana impar: sin sábado. Jueves: tres textos con la noticia primero, porque la semana anterior Juan eligió servicio."
+    },
+    {
+      "fecha": "2026-12-15",
+      "semana": 51,
+      "pieza": "Video del jueves 17/12: elección entre tres textos",
+      "decision": "eligió noticia",
+      "motivo": "Entre noticia (IGJ y ARCA, un solo trámite), solución (retenciones que nadie descuenta) y servicio (tasas municipales), Juan eligió la noticia (índice 0). Elecciones hasta ahora: 11/12 servicio (comercio exterior), 17/12 noticia."
     }
   ]
 }

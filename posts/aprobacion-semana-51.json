@@ -74,10 +74,23 @@
     "Instagram",
     "LinkedIn"
    ],
-   "plantilla": "",
-   "imagenes": [],
-   "slots": [],
-   "nota": "Video de la semana: tres textos para elegir. Primero la noticia (la semana pasada elegiste servicio): IGJ y ARCA unifican inscripción y CUIT (RG Conjunta 5935/2026, BO 11/12; rige desde la fecha que fije la IGJ). Solución: retenciones de IVA y Ganancias que nadie descuenta. Servicio: tasas municipales (Seguridad e Higiene), que todavía no había salido.",
+   "plantilla": "nv-16",
+   "imagenes": [
+    "posts/2026-12-17-3.png"
+   ],
+   "slots": [
+    {
+     "VOLANTA": "Societario · IGJ y ARCA",
+     "ROTULO_1": "Hasta hoy",
+     "ANTES_1": "Inscribir la sociedad en la IGJ",
+     "ANTES_2": "y sacar su CUIT eran dos trámites",
+     "ROTULO_2": "Con la RG 5935",
+     "AHORA_1": "Un solo trámite digital",
+     "AHORA_2": "para inscribirla, sacar la CUIT e informar los cambios",
+     "CIERRE": "RG Conjunta 5935/2026 de la IGJ y ARCA."
+    }
+   ],
+   "nota": "Video de la semana con el texto que elegiste (noticia · IGJ y ARCA unifican inscripción y CUIT, RG Conjunta 5935/2026). Reel en Motion de 15 s sobre el navy, con casilleros y cámara: dos filas de trámite que se juntan en una. Placa de tapa nv-16 (antes y ahora, nunca usada). Revisión final: el control automático quedó sin errores, pero a la tercera vuelta la segunda mirada siguió en 6-7 en lectura en el celular, orden y ritmo (la composición se concentra arriba y los rótulos quedan chicos): miralo antes de aprobar.",
    "alternativas": [
     {
      "tipo": "Noticia",
@@ -113,9 +126,13 @@
      ]
     }
    ],
-   "eleccion": null,
+   "eleccion": {
+    "cuando": "2026-12-15T12:15:03.650Z",
+    "indice": 0,
+    "pedido": ""
+   },
    "info": {
-    "text": "",
+    "text": "Sociedades en la IGJ: la inscripción y la CUIT pasan a ser un solo trámite.\n\nCon la Resolución General Conjunta 5935/2026, publicada en el Boletín Oficial el 11 de diciembre, la IGJ y ARCA unifican en un solo trámite digital, por el sistema SODA de la IGJ, la inscripción de la sociedad y la asignación de su CUIT. Si la sociedad ya tiene CUIT, la conserva. Las SAS que usan el modelo de la IGJ pasan a ARCA de forma automática.\n\nLos cambios posteriores de razón social, objeto, capital, domicilio, sede y autoridades se informan una sola vez, en la IGJ, que los comunica a ARCA. Rige desde la fecha que fije la IGJ.\n\nQué significa para tu empresa: una sola presentación al constituir la sociedad o al cambiar sus autoridades, su sede o su capital. Lo que hay que cuidar es que el trámite salga completo la primera vez.\n\n—\n\nConstituimos y llevamos las sociedades ante la IGJ y ARCA. Escribinos: mdo-consultores.com.ar/servicios/societario-igj\n\nFuente: Contadores en Red · RG Conjunta 5935/2026 de la IGJ y ARCA\n\n#MDOConsultores #ARCA #IGJ #Sociedades #Societario",
     "draft": true,
     "autoPublish": false,
     "providers": [
@@ -130,8 +147,12 @@
      "dateTime": "2026-12-17T09:00:00",
      "timezone": "America/Argentina/Buenos_Aires"
     },
-    "media": [],
-    "mediaAltText": [],
+    "media": [
+     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/d09f4aee39fa436136a5d9c497bdd48217b7799d/posts/2026-12-17-3.mp4"
+    ],
+    "mediaAltText": [
+     "Sociedades en la IGJ: inscribir la sociedad y sacar su CUIT eran dos trámites; con la RG Conjunta 5935/2026 de la IGJ y ARCA pasan a ser uno solo, y los cambios de autoridades, sede o capital se informan una sola vez."
+    ],
     "shortener": false,
     "smartLinkData": {
      "ids": []
@@ -142,12 +163,20 @@
     "instagramData": {
      "type": "REEL",
      "showReelOnFeed": true,
-     "collaborators": []
+     "collaborators": [],
+     "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/d09f4aee39fa436136a5d9c497bdd48217b7799d/posts/2026-12-17-3-portada.png"
     },
     "linkedinData": {
      "type": "post",
      "previewIncluded": true
     }
+   },
+   "video": {
+    "archivo": "posts/2026-12-17-3.mp4",
+    "motion": {
+     "carpeta": "posts/2026-12-17-3-motion"
+    },
+    "asset": "626a5bd2240c346816f2301db890b820"
    }
   },
   {
