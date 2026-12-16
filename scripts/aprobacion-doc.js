@@ -124,13 +124,17 @@ async function placaDe(templateId) {
 
 (async () => {
   const posts = [];
-  // LinkedIn recibe la versión cuadrada de cada placa (desde el 10/12/2026, ver
-  // scripts/linkedin-cuadrada.js). Si falta alguna, no se escribe el documento: un post
-  // aprobado sin cuadrada saldría cortado en LinkedIn, que es lo que se quiso arreglar.
+  // LinkedIn recibe la versión cuadrada de cada placa (desde el 10/12/2026) y de cada video
+  // (desde el 16/12/2026), ver scripts/linkedin-cuadrada.js. Si falta alguna, no se escribe el
+  // documento: un post aprobado sin cuadrada saldría cortado en LinkedIn, que es lo que se
+  // quiso arreglar.
   const sinCuadrada = [];
   for (const p of spec.posts) {
     const li = linkedinDe(p);
-    if (li && li.error) {
+    if (li && li.error && li.video) {
+      const mp4 = (p.video && p.video.archivo) || '<posts/AAAA-MM-DD-N.mp4>';
+      sinCuadrada.push(`- ${p.dia}: ${li.error}.\n  node scripts/video-cuadrado.js ${mp4}`);
+    } else if (li && li.error) {
       const ids = plantillasDe(p), slots = Array.isArray(p.slots) ? p.slots : (p.slots ? [p.slots] : []);
       const comandos = (p.imagenes || []).map((img, i) => `  node scripts/render.js --template ${ids[i] || '<plantilla>'} --out ${img} --cuadrada ` +
         `--slots '${JSON.stringify(slots[i] || {}).replace(/'/g, "'\\''")}'`);
@@ -139,8 +143,9 @@ async function placaDe(templateId) {
   }
   if (sinCuadrada.length) {
     throw new Error('Falta la versión cuadrada de LinkedIn (paso 4):\n' + sinCuadrada.join('\n') +
-      '\nRenderizala con los mismos slots (el comando de arriba rehace la vertical igual y le agrega la cuadrada), ' +
-      'commiteala y pusheala, poné en info.media la URL del commit nuevo y volvé a correr esto.');
+      '\nPlacas: renderizalas con los mismos slots (el comando de arriba rehace la vertical igual y le agrega la cuadrada). ' +
+      'Video: el comando de arriba saca el video cuadrado y su tapa. ' +
+      'Commitealas y pushealas, poné en info.media la URL del commit nuevo y volvé a correr esto.');
   }
   for (const p of spec.posts) {
     const esHorizontal = (p.redes || []).join(' ').toLowerCase().includes('linkedin')
@@ -184,8 +189,8 @@ async function placaDe(templateId) {
       // El video del jueves (desde el 08/12/2026): llega sin video, con tres textos para que
       // Juan elija en el panel ({ tipo, titulo, guion, texto }). La elección queda en `eleccion`.
       ...(Array.isArray(p.alternativas) && p.alternativas.length ? { alternativas: p.alternativas, eleccion: p.eleccion || null } : {}),
-      // La cuadrada para LinkedIn ({ media, documento, titulo }): al aprobar, el panel crea
-      // el post de Instagram con la vertical y su gemelo de LinkedIn con esto.
+      // La cuadrada para LinkedIn ({ media, documento, titulo, portada }): al aprobar, el panel
+      // crea el post de Instagram con la vertical (o el Reel) y su gemelo de LinkedIn con esto.
       ...(linkedinDe(p) ? { linkedin: linkedinDe(p) } : {}),
     });
   }

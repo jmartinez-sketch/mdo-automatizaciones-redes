@@ -196,8 +196,14 @@
     {
       "desde": "2026-12-10",
       "tema": "linkedin",
-      "regla": "Toda placa que va a LinkedIn sale también en cuadrado (render.js --cuadrada) y LinkedIn recibe la cuadrada en un post aparte que crea el panel al aprobar; Instagram sigue con la vertical. Los carruseles van a LinkedIn como documento (PDF). Los videos van enteros, en el mismo post. Las cuadradas no se le muestran a Juan para confirmar: las revisa la rutina.",
+      "regla": "Toda placa que va a LinkedIn sale también en cuadrado (render.js --cuadrada) y LinkedIn recibe la cuadrada en un post aparte que crea el panel al aprobar; Instagram sigue con la vertical. Los carruseles van a LinkedIn como documento (PDF). Los videos también, desde el 16/12/2026 (ver la lección de ese día). Las cuadradas no se le muestran a Juan para confirmar: las revisa la rutina.",
       "origen": "Juan, 10/12/2026: «todas salieron cortadas en LinkedIn, además pésimo»; eligió la versión cuadrada y dijo «Las de LinkedIn no me las mandes para que te la confirme. Entiendo que si están ok, están ok». El feed de LinkedIn en la computadora recorta las 4:5 en cuadrado (~135 px arriba y abajo)."
+    },
+    {
+      "desde": "2026-12-16",
+      "tema": "linkedin",
+      "regla": "Cada pieza, placa o video, sale siempre en el formato de su red: vertical para Instagram y cuadrada para LinkedIn, sin preguntarle a Juan ni mandarle la cuadrada para confirmar. El video del jueves va como Reel 9:16 a Instagram y, en un post aparte, en cuadrado a LinkedIn con su tapa cuadrada (scripts/video-cuadrado.js, sin cortar nada; mirar la hoja).",
+      "origen": "Juan, 16/12/2026, molesto: «ya lo hablamos mil veces, el formato de salida tiene que ser el de LinkedIn para LinkedIn y el de Instagram para Instagram». El Reel 9:16 del 11/12 había salido recortado en LinkedIn (15/12: «error gravísimo»); el del 17/12 se hizo en cuadrado a mano y desde el 16/12 sale solo."
     }
   ],
   "decisiones": [
@@ -585,6 +591,13 @@
       "pieza": "Video del jueves 17/12: elección entre tres textos",
       "decision": "eligió noticia",
       "motivo": "Entre noticia (IGJ y ARCA, un solo trámite), solución (retenciones que nadie descuenta) y servicio (tasas municipales), Juan eligió la noticia (índice 0). Elecciones hasta ahora: 11/12 servicio (comercio exterior), 17/12 noticia."
+    },
+    {
+      "fecha": "2026-12-16",
+      "semana": 51,
+      "pieza": "Formato del video en LinkedIn",
+      "decision": "regla fija",
+      "motivo": "Juan no quiere que se le vuelva a consultar por formato: cada pieza sale en el formato de su red. El video del jueves pasa a tener gemelo cuadrado en LinkedIn, igual que las placas desde el 10/12."
     }
   ]
 }
