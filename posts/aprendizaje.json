@@ -598,6 +598,13 @@
       "pieza": "Formato del video en LinkedIn",
       "decision": "regla fija",
       "motivo": "Juan no quiere que se le vuelva a consultar por formato: cada pieza sale en el formato de su red. El video del jueves pasa a tener gemelo cuadrado en LinkedIn, igual que las placas desde el 10/12."
+    },
+    {
+      "fecha": "2026-12-21",
+      "semana": 52,
+      "pieza": "Armado de la semana 52 (23 al 26/12)",
+      "decision": "armado",
+      "motivo": "Primera pasada del lunes. Jueves: tres textos con el servicio primero (asesoramiento estratégico y financiero), después la solución (una sola persona maneja la empresa en ARCA) y la noticia (certificado MiPyME y Ganancias web), porque la semana anterior Juan eligió noticia. Viernes de contabilidad con tema nuevo (el banco no tenía disponibles): se le proponen temas para sumar. 24 y 25/12 son Nochebuena y Navidad."
     }
   ]
 }

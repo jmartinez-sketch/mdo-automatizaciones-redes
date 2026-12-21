@@ -689,6 +689,39 @@
       "video": null,
       "servicio": "Análisis Integral de Ingresos Brutos",
       "nota": "Ingresos Brutos (eje 0) · banco de temas: exenciones o alícuotas reducidas que nadie pidió (la actividad tiene un tratamiento menor según la ley impositiva de la provincia y la empresa sigue liquidando con la general; en algunas provincias hay que pedirlo). po-22 (antes y después), la menos usada de las que encajaban; con su cuadrada para LinkedIn."
+    },
+    {
+      "fecha": "2026-12-23",
+      "semana_iso": 52,
+      "slot": "noticia",
+      "template": "nv-10",
+      "linkedin": null,
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Análisis Integral de Ingresos Brutos",
+      "nota": "Noticia: CABA publicó el Código Fiscal (Ley 7019) y la Ley Impositiva 2027 (Ley 7020), BO porteño 16/12/2026, rigen desde el 1/1/2027: alícuotas generales sin cambios, topes de ingresos actualizados (el principal de $2.154,3 a $2.542,5 millones). Fuentes Contadores en Red 18/12 y Errepar 17/12. nv-10 (número grande «2.542,5 millones»; nv-17 y sq-03 bloqueadas); con su cuadrada para LinkedIn."
+    },
+    {
+      "fecha": "2026-12-25",
+      "semana_iso": 52,
+      "slot": "gestion",
+      "template": "po-35",
+      "linkedin": null,
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Outsourcing Administrativo y Contable",
+      "nota": "Contabilidad y back office (eje 1) · tema nuevo (el banco no tenía disponibles): el banco que nadie concilia (comisiones y cargos que nadie aprobó, débitos que salieron dos veces, cobros sin identificar, cheques emitidos sin cobrar). po-35 (lo que aparece), la menos usada de las que encajan; con su cuadrada para LinkedIn."
+    },
+    {
+      "fecha": "2026-12-26",
+      "semana_iso": 52,
+      "slot": "spotlight",
+      "template": "sv-06",
+      "linkedin": null,
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Impuestos Internacionales",
+      "nota": "Servicio que nunca había salido: Impuestos internacionales (pagos al exterior sin la retención debida, un ingreso con impuesto acá y afuera, IVA de servicios del exterior sin liquidar, rentas del exterior sin declarar). sv-06 (lista), sólo Instagram."
     }
   ],
   "temas_previos": [

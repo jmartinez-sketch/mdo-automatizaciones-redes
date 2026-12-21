@@ -1,0 +1,274 @@
+{
+  "semana": 52,
+  "rango": "23 al 26 de diciembre de 2026",
+  "blogId": 6267636,
+  "posts": [
+    {
+      "uuid": "2026-12-23-2",
+      "dia": "Miércoles 23/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "nv-10",
+      "imagenes": [
+        "posts/2026-12-23-2.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Ingresos Brutos · CABA 2027",
+          "NUMERO": "2.542,5",
+          "UNIDAD": "millones",
+          "TITULAR_1": "de pesos de ingresos al año:",
+          "TITULAR_2": "el nuevo tope de la alícuota menor",
+          "CIERRE": "Las alícuotas no cambian. Leyes 7019 y 7020."
+        }
+      ],
+      "nota": "Noticia: CABA publicó el Código Fiscal (Ley 7019) y la Ley Impositiva 2027 (Ley 7020) en el Boletín Oficial porteño del 16/12; rigen desde el 1/1/2027. Alícuotas generales sin cambios; los topes de ingresos suben (el principal, de $2.154,3 a $2.542,5 millones). Fuentes: Contadores en Red 18/12 y Errepar 17/12. Placa nv-10 (número grande; nv-17 y sq-03 bloqueadas). Descartadas: Presupuesto 2027 (vuelve a Diputados, no es ley), régimen de ARBA (ya salió el 28/10), IGJ RG 9/2026 (doctrina), Certificado MiPyME y Ganancias web (va como alternativa del video).",
+      "info": {
+        "text": "CABA actualizó los topes de Ingresos Brutos para 2027: las alícuotas no cambian, los montos sí.\n\nCon las leyes 7019 y 7020, publicadas en el Boletín Oficial porteño el 16 de diciembre, la Ciudad fijó el Código Fiscal y la Ley Impositiva que rigen desde el 1 de enero de 2027. Las alícuotas generales quedan como estaban. Lo que cambia son los montos de ingresos que deciden qué alícuota paga cada empresa: el que se usa en varias actividades pasa de $2.154,3 millones a $2.542,5 millones al año.\n\nQué implica en la práctica: la alícuota de 2027 sale de comparar lo que la empresa facturó en 2026 con los montos nuevos. Una empresa que creció cerca del tope puede seguir en la alícuota menor, y una que lo pasó tiene que liquidar con la mayor desde el anticipo de enero.\n\n—\n\nRevisamos cómo liquida Ingresos Brutos tu empresa en cada jurisdicción. Escribinos: mdo-consultores.com.ar/servicios/analisis-ingresos-brutos\n\nFuente: Contadores en Red y Errepar · Leyes 7019 y 7020 de la Ciudad de Buenos Aires\n\n#MDOConsultores #IngresosBrutos #CABA #AGIP #Impuestos",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-23T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/b80c9659fe7227f239a70a41e41c37ab06da097f/posts/2026-12-23-2.png"
+        ],
+        "mediaAltText": [
+          "Ingresos Brutos en CABA para 2027: 2.542,5 millones de pesos de ingresos al año es el nuevo tope de la alícuota menor. Las alícuotas no cambian. Leyes 7019 y 7020."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
+    },
+    {
+      "uuid": "2026-12-24-3",
+      "dia": "Jueves 24/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "",
+      "imagenes": [],
+      "slots": [],
+      "nota": "Video de la semana: elegí uno de los tres textos. La semana pasada elegiste la noticia, así que esta va primero el servicio (Asesoramiento estratégico y financiero, que nunca salió). Con el que elijas armo el Reel de 12 a 15 s y vuelve al panel para aprobar.",
+      "alternativas": [
+        {
+          "tipo": "Servicio · Asesoramiento estratégico y financiero",
+          "titulo": "La empresa arranca el año sin presupuesto y el faltante de caja aparece el día de pagar",
+          "texto": "Tu empresa arranca el año sin un presupuesto: el faltante de caja aparece el día de pagar.",
+          "guion": [
+            "Tu empresa arranca el año sin un presupuesto.",
+            "Con ventas, costos y caja proyectados mes por mes, el faltante se ve antes.",
+            "Sin eso, aparece el día que hay que pagar sueldos o impuestos.",
+            "Armamos el presupuesto con vos y lo comparamos con lo real cada mes."
+          ]
+        },
+        {
+          "tipo": "Solución · Impuestos nacionales",
+          "titulo": "Una sola persona maneja la clave fiscal de la empresa",
+          "texto": "Si una sola persona maneja tu empresa en ARCA, el día que falta nadie puede facturar.",
+          "guion": [
+            "Una sola persona maneja los servicios de tu empresa en ARCA.",
+            "Esos servicios se pueden delegar en otra persona de confianza.",
+            "Si no, el día que esa persona falta, nadie factura ni presenta.",
+            "Revisamos quién tiene cada acceso y dejamos un reemplazo listo."
+          ]
+        },
+        {
+          "tipo": "Noticia · Certificado MiPyME",
+          "titulo": "Ganancias por el servicio web nuevo de ARCA: revisá que el certificado MiPyME siga vigente",
+          "texto": "Si tu empresa presentó Ganancias por el servicio web nuevo de ARCA, revisá que el certificado MiPyME siga vigente.",
+          "guion": [
+            "Tu empresa presentó Ganancias por el servicio web nuevo de ARCA.",
+            "Se informaron casos en que después el certificado MiPyME no se renovó.",
+            "Sin certificado, la empresa puede perder el pago diferido del IVA.",
+            "Revisamos la vigencia y, si se cayó, presentamos el balance para recuperarlo."
+          ]
+        }
+      ],
+      "eleccion": null,
+      "info": {
+        "text": "",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-24T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [],
+        "mediaAltText": [],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "REEL",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
+    },
+    {
+      "uuid": "2026-12-25-4",
+      "dia": "Viernes 25/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "po-35",
+      "imagenes": [
+        "posts/2026-12-25-4.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Contabilidad y back office",
+          "TITULAR_1": "Lo que aparece",
+          "TITULAR_2": "cuando se concilia el banco",
+          "ITEM_1": "Comisiones y cargos que nadie aprobó.",
+          "ITEM_2": "Débitos que salieron dos veces.",
+          "ITEM_3": "Cobros de clientes sin identificar.",
+          "ITEM_4": "Cheques emitidos que nunca se cobraron.",
+          "CIERRE": "Conciliamos banco contra libros cada mes."
+        }
+      ],
+      "nota": "Contabilidad y back office (eje 1). El banco no tenía temas disponibles (el único, ventas que nadie cobra, salió el 20/11): tema nuevo con el mismo enfoque, el banco sin conciliar. po-35 (lo que aparece), la menos usada de las que encajan. Ojo: el 25/12 es Navidad.",
+      "info": {
+        "text": "El banco debita comisiones y cargos todos los meses, y en muchas empresas nadie los controla.\n\nCuando nadie concilia el extracto contra los libros, el saldo del banco pasa a ser el único número que mira el dueño. Ahí quedan escondidos los cargos que nadie aprobó, los débitos que salieron dos veces y los cobros que no se sabe de qué cliente son: plata que se va sin que nadie la vea y clientes a los que se les reclama algo que ya pagaron.\n\nLo que revisaríamos: cada movimiento del extracto contra su registro, los cargos del banco contra lo que se pactó y cada cobro sin identificar hasta saber de quién es.\n\n—\n\nLlevamos la contabilidad y el back office de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/outsourcing-administrativo\n\n#MDOConsultores #GestiónPyME #OutsourcingAdministrativo #Contabilidad",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-25T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/b80c9659fe7227f239a70a41e41c37ab06da097f/posts/2026-12-25-4.png"
+        ],
+        "mediaAltText": [
+          "Contabilidad y back office: lo que aparece cuando se concilia el banco. Comisiones y cargos que nadie aprobó, débitos que salieron dos veces, cobros de clientes sin identificar y cheques emitidos que nunca se cobraron."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      }
+    },
+    {
+      "uuid": "2026-12-26-5",
+      "dia": "Sábado 26/12",
+      "hora": "11:00",
+      "redes": [
+        "Instagram"
+      ],
+      "plantilla": "sv-06",
+      "imagenes": [
+        "posts/2026-12-26-5.png"
+      ],
+      "slots": [
+        {
+          "VOLANTA": "Servicios",
+          "TITULAR_1": "Impuestos internacionales",
+          "ITEM_1": "Pagos al exterior sin la retención debida",
+          "ITEM_2": "Un ingreso que paga impuesto acá y afuera",
+          "ITEM_3": "Servicios del exterior con el IVA sin liquidar",
+          "ITEM_4": "Rentas del exterior sin declarar"
+        }
+      ],
+      "nota": "Servicio que nunca salió: Impuestos internacionales (distinto del viernes y de la alternativa de servicio del jueves). sv-06 (lista de problemas, la menos usada de las que encajan). Sólo Instagram.",
+      "info": {
+        "text": "Tu empresa le paga a un proveedor del exterior, cobra de un cliente de afuera o tiene una inversión en otro país.\n\nCada una de esas operaciones tiene su propio tratamiento: la retención que corresponde al pagar afuera, el IVA de un servicio que se presta desde el exterior y se usa acá y, con los países que tienen convenio, cómo evitar pagar el mismo impuesto dos veces. Cuando nadie lo mira, la empresa paga de más o queda expuesta a un reclamo.\n\nRevisamos cada operación con el exterior antes de pagarla o de cobrarla.\n\n—\n\nImpuestos internacionales para empresas. Escribinos: mdo-consultores.com.ar/servicios/impuestos-internacionales\n\n#MDOConsultores #ImpuestosInternacionales #ComercioExterior #Impuestos",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-26T11:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/b80c9659fe7227f239a70a41e41c37ab06da097f/posts/2026-12-26-5.png"
+        ],
+        "mediaAltText": [
+          "Servicios, impuestos internacionales: pagos al exterior sin la retención debida, un ingreso que paga impuesto acá y afuera, servicios del exterior con el IVA sin liquidar y rentas del exterior sin declarar."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        }
+      }
+    }
+  ]
+}
