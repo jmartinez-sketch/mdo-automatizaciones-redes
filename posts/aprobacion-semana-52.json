@@ -20,14 +20,14 @@
           "VOLANTA": "Ingresos Brutos · CABA 2027",
           "NUMERO": "2.542,5",
           "UNIDAD": "millones",
-          "TITULAR_1": "de pesos de ingresos al año:",
-          "TITULAR_2": "el nuevo tope de la alícuota menor",
-          "CIERRE": "Las alícuotas no cambian. Leyes 7019 y 7020."
+          "TITULAR_1": "facturados en 2026: hasta ahí,",
+          "TITULAR_2": "servicios, gastronomía y hoteles pagan 3%",
+          "CIERRE": "Por encima, de 3,75% a 5%. Comercio: 3% hasta $461,5 millones."
         }
       ],
-      "nota": "Noticia: CABA publicó el Código Fiscal (Ley 7019) y la Ley Impositiva 2027 (Ley 7020) en el Boletín Oficial porteño del 16/12; rigen desde el 1/1/2027. Alícuotas generales sin cambios; los topes de ingresos suben (el principal, de $2.154,3 a $2.542,5 millones). Fuentes: Contadores en Red 18/12 y Errepar 17/12. Placa nv-10 (número grande; nv-17 y sq-03 bloqueadas). Descartadas: Presupuesto 2027 (vuelve a Diputados, no es ley), régimen de ARBA (ya salió el 28/10), IGJ RG 9/2026 (doctrina), Certificado MiPyME y Ganancias web (va como alternativa del video).",
+      "nota": "Noticia: CABA publicó el Código Fiscal (Ley 7019) y la Ley Impositiva 2027 (Ley 7020) en el Boletín Oficial porteño del 16/12; rigen desde el 1/1/2027. Alícuotas generales sin cambios; los topes de ingresos suben (el principal, de $2.154,3 a $2.542,5 millones). Fuentes: Contadores en Red 18/12 y Errepar 17/12. Placa nv-10 (número grande; nv-17 y sq-03 bloqueadas). Descartadas: Presupuesto 2027 (vuelve a Diputados, no es ley), régimen de ARBA (ya salió el 28/10), IGJ RG 9/2026 (doctrina), Certificado MiPyME y Ganancias web (va como alternativa del video). Corregida el 22/12 a pedido de Juan: la placa decía «tope de la alícuota menor» sin decir cuál ni para quién. Verificado contra el anexo de la Ley 7020 (arts. 3, 5, 6 y 8 a 11).",
       "info": {
-        "text": "CABA actualizó los topes de Ingresos Brutos para 2027: las alícuotas no cambian, los montos sí.\n\nCon las leyes 7019 y 7020, publicadas en el Boletín Oficial porteño el 16 de diciembre, la Ciudad fijó el Código Fiscal y la Ley Impositiva que rigen desde el 1 de enero de 2027. Las alícuotas generales quedan como estaban. Lo que cambia son los montos de ingresos que deciden qué alícuota paga cada empresa: el que se usa en varias actividades pasa de $2.154,3 millones a $2.542,5 millones al año.\n\nQué implica en la práctica: la alícuota de 2027 sale de comparar lo que la empresa facturó en 2026 con los montos nuevos. Una empresa que creció cerca del tope puede seguir en la alícuota menor, y una que lo pasó tiene que liquidar con la mayor desde el anticipo de enero.\n\n—\n\nRevisamos cómo liquida Ingresos Brutos tu empresa en cada jurisdicción. Escribinos: mdo-consultores.com.ar/servicios/analisis-ingresos-brutos\n\nFuente: Contadores en Red y Errepar · Leyes 7019 y 7020 de la Ciudad de Buenos Aires\n\n#MDOConsultores #IngresosBrutos #CABA #AGIP #Impuestos",
+        "text": "Ingresos Brutos en CABA para 2027: cuánto paga tu empresa depende de lo que facturó en 2026.\n\nCon las leyes 7019 y 7020, publicadas en el Boletín Oficial porteño el 16 de diciembre, la Ciudad fijó los montos que rigen desde el 1 de enero de 2027. Las alícuotas no cambian; los topes de facturación, sí.\n\nCómo queda:\n• Servicios (empresariales, inmobiliarios, salud, comunicaciones, enseñanza), restaurantes y hoteles: si la empresa facturó hasta $2.542,5 millones en 2026, paga 3%. Si facturó más, entre 3,75% y 5% según la actividad. El año pasado ese tope era de $2.154,3 millones.\n• Comercio y reparaciones: 3% si facturó hasta $461,53 millones en 2026; por encima, 5%.\n• La industria (1%) y la construcción (2%) no dependen de estos montos.\n\nQué implica en la práctica: la alícuota de 2027 se define con lo facturado en 2026, y se aplica desde el anticipo de enero. Una empresa que creció y pasó el tope de su actividad tiene que liquidar con la alícuota mayor desde el primer mes.\n\n—\n\nRevisamos cómo liquida Ingresos Brutos tu empresa en cada jurisdicción. Escribinos: mdo-consultores.com.ar/servicios/analisis-ingresos-brutos\n\nFuente: Leyes 7019 y 7020 de la Ciudad de Buenos Aires (anexo de la Ley Impositiva 2027)\n\n#MDOConsultores #IngresosBrutos #CABA #AGIP #Impuestos",
         "draft": true,
         "autoPublish": false,
         "providers": [
@@ -43,10 +43,10 @@
           "timezone": "America/Argentina/Buenos_Aires"
         },
         "media": [
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/b80c9659fe7227f239a70a41e41c37ab06da097f/posts/2026-12-23-2.png"
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/9edbcef785938e5159cb724f3f8ebf3be7dfd62e/posts/2026-12-23-2.png"
         ],
         "mediaAltText": [
-          "Ingresos Brutos en CABA para 2027: 2.542,5 millones de pesos de ingresos al año es el nuevo tope de la alícuota menor. Las alícuotas no cambian. Leyes 7019 y 7020."
+          "Ingresos Brutos en CABA para 2027: hasta 2.542,5 millones de pesos facturados en 2026, servicios, gastronomía y hoteles pagan 3%. Por encima, de 3,75% a 5%. Comercio: 3% hasta 461,5 millones de pesos."
         ],
         "shortener": false,
         "smartLinkData": {
