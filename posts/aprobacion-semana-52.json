@@ -75,10 +75,20 @@
         "Instagram",
         "LinkedIn"
       ],
-      "plantilla": "",
-      "imagenes": [],
-      "slots": [],
-      "nota": "Video de la semana: elegí uno de los tres textos. La semana pasada elegiste la noticia, así que esta va primero el servicio (Asesoramiento estratégico y financiero, que nunca salió). Con el que elijas armo el Reel de 12 a 15 s y vuelve al panel para aprobar.",
+      "plantilla": "nv-15",
+      "imagenes": [
+        "posts/2026-12-24-3.png"
+      ],
+      "slots": [
+        {
+          "FECHA": "24.12.2026",
+          "TITULAR_1": "Si tu empresa presentó Ganancias",
+          "TITULAR_2": "con el sistema nuevo, revisá su certificado MiPyME",
+          "BAJADA": "En algunos casos, ARCA no lo renovó después. Sin el certificado, la empresa pierde beneficios, como pagar el IVA más tarde.",
+          "CIERRE": "Revisamos el certificado y, si se cayó, hacemos el trámite."
+        }
+      ],
+      "nota": "Video de la semana con el texto que elegiste (noticia · certificado MiPyME y Ganancias por el sistema nuevo de ARCA). Reel en Motion de 14,6 s sobre el navy: una ventana de ARCA con tres renglones, tildes y tachaduras a mano. Placa de tapa nv-15 (noticia en papel, nunca usada). Revisión final: el control automático quedó sin errores; a la tercera vuelta la segunda mirada siguió en 6-7 en lectura en el celular, orden y ritmo (la ventana ocupa la mitad de arriba y deja vacío el tercio de abajo): miralo antes de aprobar. Fuente: Contadores en Red, 15/12/2026.",
       "alternativas": [
         {
           "tipo": "Servicio · Asesoramiento estratégico y financiero",
@@ -114,9 +124,12 @@
           ]
         }
       ],
-      "eleccion": null,
+      "eleccion": {
+        "cuando": "2026-12-22T13:11:07.521Z",
+        "indice": 2,
+        "pedido": ""
+      },
       "info": {
-        "text": "",
         "draft": true,
         "autoPublish": false,
         "providers": [
@@ -131,8 +144,13 @@
           "dateTime": "2026-12-24T09:00:00",
           "timezone": "America/Argentina/Buenos_Aires"
         },
-        "media": [],
-        "mediaAltText": [],
+        "text": "Si tu empresa presentó Ganancias con el sistema nuevo de ARCA, revisá que siga teniendo el certificado MiPyME.\n\nQué pasa: desde octubre, las sociedades pueden presentar Ganancias con un servicio web nuevo de ARCA. Se informaron casos en que, después de presentar por ahí, el certificado MiPyME no se renovó, porque la información no llegó al organismo que lo otorga.\n\nA quién le toca: a las sociedades que presentaron Ganancias con ese sistema. Hoy es optativo; desde marzo de 2027 va a ser obligatorio.\n\nQué tiene que mirar tu empresa: que el certificado MiPyME siga vigente. Sin él, la empresa pierde beneficios, como pagar el IVA más tarde, y aunque después lo recupere, ese IVA ya se pagó antes.\n\n—\n\nRevisamos el certificado y, si se cayó, presentamos el balance para recuperarlo. Escribinos: mdo-consultores.com.ar/servicios/certificado-mipyme\n\nFuente: Contadores en Red, 15/12/2026\n\n#MDOConsultores #CertificadoMiPyME #ARCA #Ganancias #Impuestos",
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/d3ec009d96390bd293f805486289eb20b55ee4eb/posts/2026-12-24-3.mp4"
+        ],
+        "mediaAltText": [
+          "Video: tu empresa presentó Ganancias con el sistema nuevo de ARCA; en algunos casos, después ARCA no renovó el certificado MiPyME; sin ese certificado, la empresa pierde beneficios, como pagar el IVA más tarde. Revisamos el certificado y, si se cayó, hacemos el trámite para recuperarlo."
+        ],
         "shortener": false,
         "smartLinkData": {
           "ids": []
@@ -143,12 +161,20 @@
         "instagramData": {
           "type": "REEL",
           "showReelOnFeed": true,
-          "collaborators": []
+          "collaborators": [],
+          "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/d3ec009d96390bd293f805486289eb20b55ee4eb/posts/2026-12-24-3-portada.png"
         },
         "linkedinData": {
           "type": "post",
           "previewIncluded": true
         }
+      },
+      "video": {
+        "archivo": "posts/2026-12-24-3.mp4",
+        "motion": {
+          "carpeta": "posts/2026-12-24-3-motion"
+        },
+        "asset": "a0140aae5a762dd74649ec12f9a04a9b"
       }
     },
     {

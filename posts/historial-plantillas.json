@@ -26,7 +26,18 @@
     "",
     "temas_previos: temas ya publicados (reconstruidos por OCR de las placas el 17/08/2026).",
     "La rutina los lee junto con las notas del historial para NO repetir ningún tema",
-    "publicado en las últimas 13 semanas (3 meses). Ver la regla de contenido en la skill."
+    "publicado en las últimas 13 semanas (3 meses). Ver la regla de contenido en la skill.",
+    {
+      "fecha": "2026-12-24",
+      "semana_iso": 52,
+      "slot": "jueves",
+      "template": "nv-15",
+      "linkedin": null,
+      "formato": "video",
+      "video": "motion · ventana+trazos",
+      "servicio": "Certificado MiPyME",
+      "nota": "Video de la semana con el texto que eligió Juan entre tres (noticia · certificado MiPyME y Ganancias por el servicio web nuevo de ARCA, Contadores en Red 15/12). Reel en Motion de 14,6 s sobre el navy: una ventana de ARCA en papel con tres renglones; tilde, tachaduras y óvalo a mano. Recursos: ventana (la más vieja de las últimas 4 semanas) y trazos (libre). Placa de tapa nv-15 (nunca usada). Revisión final: control sin errores; segunda mirada 6-7 a la tercera vuelta (composición arriba), va con nota en el panel."
+    }
   ],
   "historial": [
     {
