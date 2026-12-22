@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "stage": "final",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60,
+ "background": "#06162D",
+ "look": "Sobre el navy de Novedades, una ventana de sistema en papel con tres renglones (Ganancias, certificado MiPyME, IVA más tarde). Trazos a mano: un tilde, una tachadura que tumba el certificado y un óvalo cuando vuelve a estar vigente. Cuatro frases arriba, una por vez. Un solo acento: el papel sobre el navy.",
+ "scenes": [
+  {
+   "id": "presento",
+   "name": "Presentó Ganancias",
+   "dur": 2.8,
+   "desc": "La ventana entra; el renglón de Ganancias pasa a «Presentada» y se tilda a mano."
+  },
+  {
+   "id": "cayo",
+   "name": "No se renovó",
+   "dur": 2.9,
+   "desc": "El renglón del certificado MiPyME dice «Vigente»; un trazo lo tacha y aparece «No renovado»."
+  },
+  {
+   "id": "pierde",
+   "name": "Pierde beneficios",
+   "dur": 3.2,
+   "desc": "El renglón «Pagar el IVA más tarde» se tacha y se apaga: el beneficio se pierde con el certificado."
+  },
+  {
+   "id": "estudio",
+   "name": "Lo que hacemos",
+   "dur": 3.0,
+   "desc": "El certificado vuelve a «Vigente», un óvalo lo rodea y el beneficio vuelve a encenderse."
+  },
+  {
+   "id": "firma",
+   "name": "Firma",
+   "dur": 2.7,
+   "desc": "El logo de MDO Consultores y el tema: Certificado MiPyME."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "video": "posts/2026-12-24-3.mp4",
+  "film": "posts/2026-12-24-3-motion",
+  "vueltas": 3,
+  "control": {
+    "vuelta1": "0 errores; avisos: 62 palabras en pantalla, «Presentada» entraba encima de «Declaración jurada», 4 tamaños de letra. Corregido: la fila de Ganancias arranca en «Presentada», «Beneficio» sin «MiPyME», cabecera y estados a 44 px.",
+    "vuelta2": "0 errores; el logo se veía 2,37 s. Firma a 2,7 s.",
+    "final": "0 errores, 1 aviso: el óvalo queda encima de «Vigente» (10,0–11,9 s). Se deja: es el trazo que lo marca como recuperado.",
+    "falsosAvisos": ["5,70 s · «ARCA se corre 499 px» en la vuelta 1: en los cuadros no se mueve nada; el control confundió la palabra ARCA de la frase que sale con la de la cabecera de la ventana."]
+  },
+  "segundaMirada": [
+    { "vuelta": 1, "puntajes": { "gancho": 6, "lectura": 5, "prolijidad": 6, "orden": 7, "marca": 8, "exactitud": 10, "ritmo": 6 },
+      "problemas": ["lo que cambia pasa en las líneas chicas de una tarjeta quieta", "salida de la tarjeta gris y hueco antes del logo", "el primer segundo no engancha"] },
+    { "vuelta": 2, "puntajes": { "gancho": 8, "lectura": 6, "prolijidad": 6, "orden": 5, "marca": 8, "exactitud": 10, "ritmo": 6 },
+      "problemas": ["con el acercamiento 1,2 la tarjeta quedaba cortada a la derecha", "cierre de la tarjeta muy corto", "poco contraste en las filas apagadas"] },
+    { "vuelta": 3, "puntajes": { "gancho": 7, "lectura": 6, "prolijidad": 7, "orden": 6, "marca": 9, "exactitud": 10, "ritmo": 6 },
+      "problemas": ["la segunda línea de cada frase va en el tono liviano de la marca", "el acercamiento sacaba la tarjeta del margen", "cuadro vacío antes del logo"] }
+  ],
+  "despuesDeLaVuelta3": "Se sacó el acercamiento (la tarjeta queda siempre en el margen) y el logo entra encadenado con la salida de la tarjeta. El tono liviano de la segunda línea es el de la marca (titular en dos tonos) y queda.",
+  "quedoFlojo": "Lectura en el celular, orden y ritmo en 6-7 en la segunda mirada: la tarjeta ocupa la mitad de arriba y deja vacío el tercio de abajo."
+}
