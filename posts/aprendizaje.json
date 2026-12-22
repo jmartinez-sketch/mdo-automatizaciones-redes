@@ -204,6 +204,12 @@
       "tema": "linkedin",
       "regla": "Cada pieza, placa o video, sale siempre en el formato de su red: vertical para Instagram y cuadrada para LinkedIn, sin preguntarle a Juan ni mandarle la cuadrada para confirmar. El video del jueves va como Reel 9:16 a Instagram y, en un post aparte, en cuadrado a LinkedIn con su tapa cuadrada (scripts/video-cuadrado.js, sin cortar nada; mirar la hoja).",
       "origen": "Juan, 16/12/2026, molesto: «ya lo hablamos mil veces, el formato de salida tiene que ser el de LinkedIn para LinkedIn y el de Instagram para Instagram». El Reel 9:16 del 11/12 había salido recortado en LinkedIn (15/12: «error gravísimo»); el del 17/12 se hizo en cuadrado a mano y desde el 16/12 sale solo."
+    },
+    {
+      "desde": "2026-12-22",
+      "tema": "claridad",
+      "regla": "Cada placa se entiende sola, para un cliente que no es contador: una sola idea, qué cambia y a quién le toca, sin términos del oficio sin traducir (alícuota, tope, conciliar). El número grande sólo si la placa dice de qué es y a quién se aplica; si no, nv-19, nv-16 o nv-13. El copy en orden: qué cambia, a quién le toca, qué tiene que mirar. Ver la regla dura en la skill.",
+      "origen": "Juan, 22/12/2026, sobre la placa nv-10 de Ingresos Brutos CABA 2027: «No se entiende. Regenérame esa que no tiene nada que ver». Se rehízo en nv-19 y se reescribieron el jueves 24 y el viernes 25 con el mismo criterio."
     }
   ],
   "decisiones": [
@@ -605,6 +611,13 @@
       "pieza": "Armado de la semana 52 (23 al 26/12)",
       "decision": "armado",
       "motivo": "Primera pasada del lunes. Jueves: tres textos con el servicio primero (asesoramiento estratégico y financiero), después la solución (una sola persona maneja la empresa en ARCA) y la noticia (certificado MiPyME y Ganancias web), porque la semana anterior Juan eligió noticia. Viernes de contabilidad con tema nuevo (el banco no tenía disponibles): se le proponen temas para sumar. 24 y 25/12 son Nochebuena y Navidad."
+    },
+    {
+      "fecha": "2026-12-22",
+      "semana": 52,
+      "pieza": "Miércoles 23/12, Ingresos Brutos CABA 2027",
+      "decision": "rehecha",
+      "motivo": "Juan: «no se entiende». La nv-10 con el número solo no decía de qué era ni a quién le tocaba. Rehecha en nv-19 con los topes por actividad verificados en la Ley 7020."
     }
   ]
 }

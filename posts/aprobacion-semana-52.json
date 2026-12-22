@@ -11,23 +11,24 @@
         "Instagram",
         "LinkedIn"
       ],
-      "plantilla": "nv-10",
+      "plantilla": "nv-19",
       "imagenes": [
         "posts/2026-12-23-2.png"
       ],
       "slots": [
         {
-          "VOLANTA": "Ingresos Brutos · CABA 2027",
-          "NUMERO": "2.542,5",
-          "UNIDAD": "millones",
-          "TITULAR_1": "facturados en 2026: hasta ahí,",
-          "TITULAR_2": "servicios, gastronomía y hoteles pagan 3%",
-          "CIERRE": "Por encima, de 3,75% a 5%. Comercio: 3% hasta $461,5 millones."
+          "VOLANTA": "Ingresos Brutos · Ciudad de Buenos Aires",
+          "TITULAR_1": "Cuánto paga tu empresa en 2027",
+          "TITULAR_2": "depende de lo que facturó en 2026",
+          "ITEM_1": "Servicios, restaurantes y hoteles: 3% si facturó hasta $2.542,5 millones. Si facturó más, entre 3,75% y 5%.",
+          "ITEM_2": "Comercio: 3% si facturó hasta $461,5 millones. Si facturó más, 5%.",
+          "ITEM_3": "Rige desde el pago de enero de 2027.",
+          "CIERRE": "Revisamos qué porcentaje le toca a tu empresa."
         }
       ],
-      "nota": "Noticia: CABA publicó el Código Fiscal (Ley 7019) y la Ley Impositiva 2027 (Ley 7020) en el Boletín Oficial porteño del 16/12; rigen desde el 1/1/2027. Alícuotas generales sin cambios; los topes de ingresos suben (el principal, de $2.154,3 a $2.542,5 millones). Fuentes: Contadores en Red 18/12 y Errepar 17/12. Placa nv-10 (número grande; nv-17 y sq-03 bloqueadas). Descartadas: Presupuesto 2027 (vuelve a Diputados, no es ley), régimen de ARBA (ya salió el 28/10), IGJ RG 9/2026 (doctrina), Certificado MiPyME y Ganancias web (va como alternativa del video). Corregida el 22/12 a pedido de Juan: la placa decía «tope de la alícuota menor» sin decir cuál ni para quién. Verificado contra el anexo de la Ley 7020 (arts. 3, 5, 6 y 8 a 11).",
+      "nota": "Noticia: Ley Impositiva 2027 de la Ciudad (Ley 7020, BO porteño 16/12), rige desde el 1/1/2027. Rehecha desde cero el 22/12 a pedido de Juan («no se entiende»): una sola idea, lo que la empresa facturó en 2026 define cuánto paga en 2027. Placa nv-19 en lugar de nv-10: el número grande solo no decía de qué era ni a quién le tocaba. Datos verificados en el anexo de la Ley 7020: arts. 3, 6 y 8 a 11 (3% hasta $2.542,5 M; más arriba 3,75% a 5%), art. 5 comercio y reparaciones (3% hasta $461,53 M; más arriba 5%), art. 2 industria 1%, art. 4 construcción 2% y art. 7 transporte 2%, sin tope.",
       "info": {
-        "text": "Ingresos Brutos en CABA para 2027: cuánto paga tu empresa depende de lo que facturó en 2026.\n\nCon las leyes 7019 y 7020, publicadas en el Boletín Oficial porteño el 16 de diciembre, la Ciudad fijó los montos que rigen desde el 1 de enero de 2027. Las alícuotas no cambian; los topes de facturación, sí.\n\nCómo queda:\n• Servicios (empresariales, inmobiliarios, salud, comunicaciones, enseñanza), restaurantes y hoteles: si la empresa facturó hasta $2.542,5 millones en 2026, paga 3%. Si facturó más, entre 3,75% y 5% según la actividad. El año pasado ese tope era de $2.154,3 millones.\n• Comercio y reparaciones: 3% si facturó hasta $461,53 millones en 2026; por encima, 5%.\n• La industria (1%) y la construcción (2%) no dependen de estos montos.\n\nQué implica en la práctica: la alícuota de 2027 se define con lo facturado en 2026, y se aplica desde el anticipo de enero. Una empresa que creció y pasó el tope de su actividad tiene que liquidar con la alícuota mayor desde el primer mes.\n\n—\n\nRevisamos cómo liquida Ingresos Brutos tu empresa en cada jurisdicción. Escribinos: mdo-consultores.com.ar/servicios/analisis-ingresos-brutos\n\nFuente: Leyes 7019 y 7020 de la Ciudad de Buenos Aires (anexo de la Ley Impositiva 2027)\n\n#MDOConsultores #IngresosBrutos #CABA #AGIP #Impuestos",
+        "text": "En la Ciudad de Buenos Aires, lo que tu empresa facturó en 2026 define cuánto Ingresos Brutos paga en 2027.\n\nQué cambia: la Ley Impositiva 2027 de la Ciudad (Ley 7020) subió los montos de facturación que separan el 3% de un porcentaje más alto. Los porcentajes son los mismos de este año.\n\nA quién le toca:\n• Servicios, restaurantes y hoteles: pagan 3% si facturaron hasta $2.542,5 millones en 2026. Si facturaron más, entre 3,75% y 5%, según la actividad.\n• Comercio y reparaciones: pagan 3% si facturaron hasta $461,5 millones. Si facturaron más, 5%.\n• Industria, construcción y transporte tienen un porcentaje fijo y no dependen de estos montos.\n\nQué tiene que mirar tu empresa: cuánto facturó en todo 2026 y en qué actividad está inscripta. Con eso se sabe qué porcentaje paga desde el pago de enero de 2027.\n\n—\n\nRevisamos cómo paga Ingresos Brutos tu empresa en cada jurisdicción. Escribinos: mdo-consultores.com.ar/servicios/analisis-ingresos-brutos\n\nFuente: Ley 7020 de la Ciudad de Buenos Aires (Ley Impositiva 2027), publicada el 16/12/2026\n\n#MDOConsultores #IngresosBrutos #CABA #AGIP #Impuestos",
         "draft": true,
         "autoPublish": false,
         "providers": [
@@ -43,10 +44,10 @@
           "timezone": "America/Argentina/Buenos_Aires"
         },
         "media": [
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/9edbcef785938e5159cb724f3f8ebf3be7dfd62e/posts/2026-12-23-2.png"
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/308536805a33d128db2277d2314d6fc4f805b916/posts/2026-12-23-2.png"
         ],
         "mediaAltText": [
-          "Ingresos Brutos en CABA para 2027: hasta 2.542,5 millones de pesos facturados en 2026, servicios, gastronomía y hoteles pagan 3%. Por encima, de 3,75% a 5%. Comercio: 3% hasta 461,5 millones de pesos."
+          "Ingresos Brutos en la Ciudad de Buenos Aires: cuánto paga tu empresa en 2027 depende de lo que facturó en 2026. Servicios, restaurantes y hoteles: 3% si facturó hasta 2.542,5 millones de pesos; si facturó más, entre 3,75% y 5%. Comercio: 3% si facturó hasta 461,5 millones; si facturó más, 5%. Rige desde el pago de enero de 2027."
         ],
         "shortener": false,
         "smartLinkData": {
@@ -81,35 +82,35 @@
       "alternativas": [
         {
           "tipo": "Servicio · Asesoramiento estratégico y financiero",
-          "titulo": "La empresa arranca el año sin presupuesto y el faltante de caja aparece el día de pagar",
-          "texto": "Tu empresa arranca el año sin un presupuesto: el faltante de caja aparece el día de pagar.",
+          "titulo": "Tu empresa arranca el año sin presupuesto y se queda sin plata el día de pagar",
+          "texto": "Tu empresa arranca el año sin presupuesto: se entera de que le falta plata el día que tiene que pagar.",
           "guion": [
-            "Tu empresa arranca el año sin un presupuesto.",
-            "Con ventas, costos y caja proyectados mes por mes, el faltante se ve antes.",
+            "Tu empresa arranca el año sin presupuesto.",
+            "Con ventas, gastos y caja proyectados mes por mes, la falta de plata se ve con tiempo.",
             "Sin eso, aparece el día que hay que pagar sueldos o impuestos.",
             "Armamos el presupuesto con vos y lo comparamos con lo real cada mes."
           ]
         },
         {
           "tipo": "Solución · Impuestos nacionales",
-          "titulo": "Una sola persona maneja la clave fiscal de la empresa",
-          "texto": "Si una sola persona maneja tu empresa en ARCA, el día que falta nadie puede facturar.",
+          "titulo": "Una sola persona puede entrar a ARCA por tu empresa",
+          "texto": "Si una sola persona puede entrar a ARCA por tu empresa, el día que falta nadie puede facturar.",
           "guion": [
-            "Una sola persona maneja los servicios de tu empresa en ARCA.",
-            "Esos servicios se pueden delegar en otra persona de confianza.",
-            "Si no, el día que esa persona falta, nadie factura ni presenta.",
-            "Revisamos quién tiene cada acceso y dejamos un reemplazo listo."
+            "Una sola persona puede entrar a ARCA por tu empresa.",
+            "ARCA permite darle acceso también a otra persona de confianza.",
+            "Si no, el día que esa persona falta, nadie puede facturar ni presentar nada.",
+            "Revisamos quién tiene acceso y dejamos un reemplazo listo."
           ]
         },
         {
           "tipo": "Noticia · Certificado MiPyME",
-          "titulo": "Ganancias por el servicio web nuevo de ARCA: revisá que el certificado MiPyME siga vigente",
-          "texto": "Si tu empresa presentó Ganancias por el servicio web nuevo de ARCA, revisá que el certificado MiPyME siga vigente.",
+          "titulo": "Presentaste Ganancias con el sistema nuevo de ARCA: revisá que tu empresa siga siendo MiPyME",
+          "texto": "Si tu empresa presentó Ganancias con el sistema nuevo de ARCA, revisá que siga teniendo el certificado MiPyME.",
           "guion": [
-            "Tu empresa presentó Ganancias por el servicio web nuevo de ARCA.",
-            "Se informaron casos en que después el certificado MiPyME no se renovó.",
-            "Sin certificado, la empresa puede perder el pago diferido del IVA.",
-            "Revisamos la vigencia y, si se cayó, presentamos el balance para recuperarlo."
+            "Tu empresa presentó Ganancias con el sistema nuevo de ARCA.",
+            "En algunos casos, después ARCA no renovó el certificado MiPyME.",
+            "Sin ese certificado, la empresa pierde beneficios, como pagar el IVA más tarde.",
+            "Revisamos el certificado y, si se cayó, hacemos el trámite para recuperarlo."
           ]
         }
       ],
@@ -165,18 +166,18 @@
       "slots": [
         {
           "VOLANTA": "Contabilidad y back office",
-          "TITULAR_1": "Lo que aparece",
-          "TITULAR_2": "cuando se concilia el banco",
+          "TITULAR_1": "Lo que aparece cuando se compara",
+          "TITULAR_2": "el banco con la contabilidad",
           "ITEM_1": "Comisiones y cargos que nadie aprobó.",
           "ITEM_2": "Débitos que salieron dos veces.",
           "ITEM_3": "Cobros de clientes sin identificar.",
           "ITEM_4": "Cheques emitidos que nunca se cobraron.",
-          "CIERRE": "Conciliamos banco contra libros cada mes."
+          "CIERRE": "Hacemos esa comparación todos los meses."
         }
       ],
       "nota": "Contabilidad y back office (eje 1). El banco no tenía temas disponibles (el único, ventas que nadie cobra, salió el 20/11): tema nuevo con el mismo enfoque, el banco sin conciliar. po-35 (lo que aparece), la menos usada de las que encajan. Ojo: el 25/12 es Navidad.",
       "info": {
-        "text": "El banco debita comisiones y cargos todos los meses, y en muchas empresas nadie los controla.\n\nCuando nadie concilia el extracto contra los libros, el saldo del banco pasa a ser el único número que mira el dueño. Ahí quedan escondidos los cargos que nadie aprobó, los débitos que salieron dos veces y los cobros que no se sabe de qué cliente son: plata que se va sin que nadie la vea y clientes a los que se les reclama algo que ya pagaron.\n\nLo que revisaríamos: cada movimiento del extracto contra su registro, los cargos del banco contra lo que se pactó y cada cobro sin identificar hasta saber de quién es.\n\n—\n\nLlevamos la contabilidad y el back office de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/outsourcing-administrativo\n\n#MDOConsultores #GestiónPyME #OutsourcingAdministrativo #Contabilidad",
+        "text": "El banco debita comisiones y cargos todos los meses, y en muchas empresas nadie los controla.\n\nCuando nadie compara el resumen del banco con la contabilidad, el saldo del banco pasa a ser el único número que mira el dueño. Ahí quedan escondidos los cargos que nadie aprobó, los débitos que salieron dos veces y los cobros que no se sabe de qué cliente son: plata que se va sin que nadie la vea y clientes a los que se les reclama algo que ya pagaron.\n\nLo que revisaríamos: cada movimiento del resumen del banco contra lo registrado, los cargos del banco contra lo que se pactó y cada cobro sin identificar hasta saber de quién es.\n\n—\n\nLlevamos la contabilidad y el back office de tu empresa. Escribinos: mdo-consultores.com.ar/servicios/outsourcing-administrativo\n\n#MDOConsultores #GestiónPyME #OutsourcingAdministrativo #Contabilidad",
         "draft": true,
         "autoPublish": false,
         "providers": [
@@ -192,10 +193,10 @@
           "timezone": "America/Argentina/Buenos_Aires"
         },
         "media": [
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/b80c9659fe7227f239a70a41e41c37ab06da097f/posts/2026-12-25-4.png"
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/308536805a33d128db2277d2314d6fc4f805b916/posts/2026-12-25-4.png"
         ],
         "mediaAltText": [
-          "Contabilidad y back office: lo que aparece cuando se concilia el banco. Comisiones y cargos que nadie aprobó, débitos que salieron dos veces, cobros de clientes sin identificar y cheques emitidos que nunca se cobraron."
+          "Lo que aparece cuando se compara el banco con la contabilidad: comisiones y cargos que nadie aprobó, débitos que salieron dos veces, cobros de clientes sin identificar y cheques emitidos que nunca se cobraron. Hacemos esa comparación todos los meses."
         ],
         "shortener": false,
         "smartLinkData": {

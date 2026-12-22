@@ -108,6 +108,17 @@ Al elegir plantilla dentro de cada pool, **preferir la variante cuyo fondo coinc
 
 (***) **Sábado — solo semanas pares** (`$(( $(date +%V) % 2 )) == 0`): post institucional de marca. **Solo Instagram, NO LinkedIn.** Ver sección 3c.
 
+### ⚠️ Regla dura — cada placa se entiende sola, para un cliente que no es contador (desde el 22/12/2026)
+
+Juan, 22/12/2026, sobre la placa de Ingresos Brutos de CABA (un «2.542,5 millones» grande con «el nuevo tope de la alícuota menor»): «No se entiende. Regenérame esa que no tiene nada que ver». El número era correcto, pero la placa no decía de qué era ni a quién le tocaba. Vale para todos los días, placas, textos de video y copys:
+
+- **Una sola idea por placa**, dicha como la diría el dueño de una empresa, no un contador. Quien ve sólo la placa, sin leer el posteo, tiene que entender **qué cambia y a quién le toca**.
+- **El número grande** (`nv-10`, `nv-17`, `sq-03`…) va sólo si la misma placa dice de qué es ese número y a quién se aplica. Si hacen falta dos números o una condición («hasta tanto, tal porcentaje»), va otra plantilla: `nv-19` (tres puntos), `nv-16` (antes y ahora), `nv-13` (escala).
+- **Nada de términos del oficio sin traducir**: «alícuota», «tope», «conciliar», «extracto contra libros», «servicio web», «régimen». Se dice lo que es: «el porcentaje que paga», «si facturó hasta», «comparar el banco con la contabilidad», «el sistema de ARCA».
+- **Datos completos, no a medias**: si una cifra vale sólo para algunas actividades, la placa dice cuáles; si hay otra cifra para otro grupo, se nombra o se aclara que es sólo para ese grupo. Cada dato, verificado contra la norma (no sólo contra la nota que la comenta).
+- **El copy sigue la misma idea y en este orden**: qué cambia, a quién le toca y qué tiene que mirar la empresa. Después, lo que hace el estudio.
+- **Control antes de cargar al panel**: releer cada placa como un cliente que la ve pasar en el celular. Si hay que leer el posteo para entenderla, se rehace.
+
 ### ⚠️ Regla dura — NO repetir contenido de los últimos 3 meses
 
 Además de las plantillas (regla siguiente), **el CONTENIDO no se repite**. Antes de elegir la noticia, el ángulo del jueves, el tip del viernes o el spotlight:
