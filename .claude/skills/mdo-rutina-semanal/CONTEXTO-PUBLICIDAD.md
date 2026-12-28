@@ -159,7 +159,7 @@ Si el tema no tiene página propia: `mdo-consultores.com.ar/servicios` o `/conta
 | IVA y planificación | Anticipos de más: si este año vende menos que el anterior, adelanta Ganancias sobre un año que ya no existe | usado el 04/12/2026 |
 | IVA y planificación | Saldo de IVA que crece mes a mes y nadie usa | disponible |
 | Sociedades | El socio que se quiere ir: si el contrato no lo prevé, discutir cuánto vale su parte frena a la empresa | desde el 17/01/2027 (se parece al 16/10) |
-| Sociedades | Préstamos y facturas entre empresas del mismo dueño sin contrato: ARCA puede cuestionarlos | disponible (Juan lo sumó al banco el 24/11/2026) |
+| Sociedades | Préstamos y facturas entre empresas del mismo dueño sin contrato: ARCA puede cuestionarlos | usado el 01/01/2027 (Juan lo sumó al banco el 24/11/2026) |
 | Sociedades | Autoridades con el mandato vencido: el banco no acepta la firma | desde el 18/12/2026 (se parece al 18/09; Juan lo sumó el 24/11/2026) |
 | Sociedades | Plata que pusieron los socios y nunca se pasó a capital: figura como deuda de la sociedad | desde el 18/12/2026 (se parece al 18/09; Juan lo sumó el 24/11/2026) |
 | Sociedades | La sociedad que nadie usa sigue sumando vencimientos | usado el 27/11/2026 (tema nuevo; Juan lo aprobó) |

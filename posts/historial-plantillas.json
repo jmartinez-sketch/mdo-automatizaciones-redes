@@ -26,18 +26,7 @@
     "",
     "temas_previos: temas ya publicados (reconstruidos por OCR de las placas el 17/08/2026).",
     "La rutina los lee junto con las notas del historial para NO repetir ningún tema",
-    "publicado en las últimas 13 semanas (3 meses). Ver la regla de contenido en la skill.",
-    {
-      "fecha": "2026-12-24",
-      "semana_iso": 52,
-      "slot": "jueves",
-      "template": "nv-15",
-      "linkedin": null,
-      "formato": "video",
-      "video": "motion · ventana+trazos",
-      "servicio": "Certificado MiPyME",
-      "nota": "Video de la semana con el texto que eligió Juan entre tres (noticia · certificado MiPyME y Ganancias por el servicio web nuevo de ARCA, Contadores en Red 15/12). Reel en Motion de 14,6 s sobre el navy: una ventana de ARCA en papel con tres renglones; tilde, tachaduras y óvalo a mano. Recursos: ventana (la más vieja de las últimas 4 semanas) y trazos (libre). Placa de tapa nv-15 (nunca usada). Revisión final: control sin errores; segunda mirada 6-7 a la tercera vuelta (composición arriba), va con nota en el panel."
-    }
+    "publicado en las últimas 13 semanas (3 meses). Ver la regla de contenido en la skill."
   ],
   "historial": [
     {
@@ -733,6 +722,39 @@
       "video": null,
       "servicio": "Impuestos Internacionales",
       "nota": "Servicio que nunca había salido: Impuestos internacionales (pagos al exterior sin la retención debida, un ingreso con impuesto acá y afuera, IVA de servicios del exterior sin liquidar, rentas del exterior sin declarar). sv-06 (lista), sólo Instagram."
+    },
+    {
+      "fecha": "2026-12-24",
+      "semana_iso": 52,
+      "slot": "jueves",
+      "template": "nv-15",
+      "linkedin": null,
+      "formato": "video",
+      "video": "motion · ventana+trazos",
+      "servicio": "Certificado MiPyME",
+      "nota": "Video de la semana con el texto que eligió Juan entre tres (noticia · certificado MiPyME y Ganancias por el servicio web nuevo de ARCA, Contadores en Red 15/12). Reel en Motion de 14,6 s sobre el navy: una ventana de ARCA en papel con tres renglones; tilde, tachaduras y óvalo a mano. Recursos: ventana (la más vieja de las últimas 4 semanas) y trazos (libre). Placa de tapa nv-15 (nunca usada). Revisión final: control sin errores; segunda mirada 6-7 a la tercera vuelta (composición arriba), va con nota en el panel. NO SALIÓ: llegó al jueves 24/12 sin aprobar en el panel."
+    },
+    {
+      "fecha": "2026-12-30",
+      "semana_iso": 53,
+      "slot": "noticia",
+      "template": "nv-12",
+      "linkedin": "cuadrada",
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Certificado MiPyME",
+      "nota": "Noticia: opción de feria fiscal de enero de ARCA (RG 5437/2023): micro y pequeñas empresas pasan el IVA de diciembre (y Ganancias de cierres de agosto) a febrero; adelanto el 18/01, se pide hasta el 15/01/2027 con el F.1239. nv-12 (cronograma, primera vez)."
+    },
+    {
+      "fecha": "2027-01-01",
+      "semana_iso": 53,
+      "slot": "gestion",
+      "template": "po-04",
+      "linkedin": "cuadrada",
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Servicios Societarios",
+      "nota": "Societario (eje 2) · banco de temas: préstamos y facturas entre empresas del mismo dueño sin contrato; ARCA puede desconocer el gasto o calcular intereses presuntos. po-04 en fondo claro."
     }
   ],
   "temas_previos": [
@@ -1055,6 +1077,16 @@
       "fecha": "2026-10-17",
       "slot": "spotlight",
       "tema": "Servicios societarios: retiros de los socios sin acta"
+    },
+    {
+      "fecha": "2026-12-30",
+      "slot": "noticia",
+      "tema": "Feria fiscal de enero: IVA de diciembre a febrero para micro y pequeñas empresas (RG 5437/2023)"
+    },
+    {
+      "fecha": "2027-01-01",
+      "slot": "gestion",
+      "tema": "Societario: préstamos y facturas entre empresas del mismo dueño sin contrato"
     }
   ]
 }

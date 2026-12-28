@@ -625,6 +625,20 @@
       "pieza": "Jueves 24/12, video",
       "decision": "eligió noticia",
       "motivo": "Juan eligió la noticia (certificado MiPyME y Ganancias por el sistema nuevo de ARCA) sobre el servicio (presupuesto del año) y la solución (una sola persona con acceso a ARCA). Segunda semana seguida que elige noticia. Eligió después de que se reescribieran los tres textos en palabras simples (22/12)."
+    },
+    {
+      "fecha": "2026-12-28",
+      "semana": 52,
+      "pieza": "Jueves 24/12, video (certificado MiPyME)",
+      "decision": "rechazado",
+      "motivo": "Llegó al jueves sin aprobar en el panel: no salió. No hubo comentario de Juan."
+    },
+    {
+      "fecha": "2026-12-28",
+      "semana": 53,
+      "pieza": "Armado de la semana 53 (30/12 al 01/01)",
+      "decision": "armado",
+      "motivo": "Primera pasada del lunes. Semana impar: sin sábado. Miércoles: feria fiscal de enero (RG 5437) en nv-12 cronograma, por claridad (tres fechas, cada una dice qué pasa). Jueves: servicio (certificación de origen de fondos), solución (domicilio fiscal electrónico en enero) y noticia (plan digital de la IGJ, Res. 612/2026), porque la última vez eligió noticia. Viernes: Societario, préstamos entre empresas del mismo dueño, en po-04 claro para cortar las placas azules."
     }
   ]
 }
