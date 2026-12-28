@@ -1,0 +1,11 @@
+/* Telones a pantalla completa. Cada uno lleva un filete gris azulado en el borde que avanza. */
+.ig-telon { position:absolute; left:0; top:0; width:1080px; height:1920px; overflow:hidden }
+.ig-filete { position:absolute; background:var(--main) }
+.ig-papel { background:var(--second); --tinta:var(--ground); color:var(--ground) }
+.ig-foto { position:absolute; left:0; top:0; background-size:cover; background-repeat:no-repeat; transform-origin:50% 40% }
+.ig-velo { position:absolute; inset:0 }
+.ig-t { font-size:98px; line-height:1.07; text-wrap:balance }
+.ig-sobre-papel { color:color-mix(in srgb, var(--ground) 78%, var(--second)) }
+.ig-serv { font-family:"Chivo-700", var(--mono, ui-monospace, monospace); font-weight:700; text-transform:uppercase;
+  font-size:50px; line-height:58px; letter-spacing:.1em; white-space:nowrap; color:color-mix(in srgb, var(--second) 92%, transparent) }
+.ig-w2 .ig-t { font-size:108px }

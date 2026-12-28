@@ -1,0 +1,17 @@
+{
+  "video": "posts/2026-12-31-3.mp4",
+  "film": "posts/2026-12-31-3-motion",
+  "vueltas": 3,
+  "control": {
+    "final": "0 errores, 14 avisos. Doce son los telones: el filete arranca desde afuera del cuadro, el cambio de escena cae en pleno barrido y el telón tapa la frase anterior. Dos son la segunda parte de la frase 1, que ocupa 4 renglones: es el texto que eligió Juan y se lee entera desde el primer cuadro."
+  },
+  "segundaMirada": [
+    { "vuelta": 1, "puntajes": { "gancho": 8, "lectura": 7, "prolijidad": 7, "orden": 8, "marca": 9, "exactitud": 10, "ritmo": 6 } },
+    { "vuelta": 2, "puntajes": { "gancho": 8, "lectura": 8, "prolijidad": 7, "orden": 7, "marca": 9, "exactitud": 10, "ritmo": 7 } },
+    { "vuelta": 3, "puntajes": { "gancho": 8, "lectura": 8, "prolijidad": 7, "orden": 8, "marca": 9, "exactitud": 10, "ritmo": 8 },
+      "problemas": ["línea clara de 4 px abajo en la escena 3", "poco contraste en el arranque de la primera frase", "la escena 2 queda con papel liso"] }
+  ],
+  "despuesDeLaVuelta3": "Se sacó la línea de abajo (comprobado en un cuadro a tamaño real) y se oscureció la foto detrás de la primera frase. No se hizo otra vuelta después de esos dos arreglos.",
+  "linkedin": "Cuadrado sacado con --franja 460-1540: recorta sin achicar. La franja automática lo achicaba y estiraba los costados de la foto.",
+  "quedoFlojo": "La escena 2 es texto solo sobre papel."
+}

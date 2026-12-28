@@ -1,0 +1,9 @@
+{"v":1,"stage":"final","width":1080,"height":1920,"fps":60,"background":"#06162D",
+ "look":"La foto de las torres y tres telones que barren la pantalla: papel que sube y tapa el edificio (ya no hace falta ir), azul noche que baja y lo devuelve (por ahora sigue igual) y el claro de servicios con el isotipo para lo que hace el estudio. Un filete gris azulado va adelante de cada telón.",
+ "scenes":[
+  {"id":"plan","name":"El plan de la IGJ","dur":3.0,"desc":"La foto de las torres con el titular; la cámara empuja apenas."},
+  {"id":"sas","name":"La primera prueba","dur":2.8,"desc":"Un telón de papel sube con la frase y termina de tapar el edificio en «sin ir a la IGJ»."},
+  {"id":"hoy","name":"Mientras tanto","dur":3.5,"desc":"El telón azul baja y trae de vuelta el edificio: todo sigue como hoy."},
+  {"id":"estudio","name":"Lo que hacemos","dur":2.8,"desc":"El telón claro cruza de izquierda a derecha con el isotipo grande."},
+  {"id":"firma","name":"Firma","dur":2.8,"desc":"El telón azul cruza y deja el logo de MDO Consultores y el servicio."}
+ ]}
