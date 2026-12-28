@@ -744,17 +744,6 @@
       "video": null,
       "servicio": "Certificado MiPyME",
       "nota": "Noticia: opción de feria fiscal de enero de ARCA (RG 5437/2023): micro y pequeñas empresas pasan el IVA de diciembre (y Ganancias de cierres de agosto) a febrero; adelanto el 18/01, se pide hasta el 15/01/2027 con el F.1239. nv-12 (cronograma, primera vez)."
-    },
-    {
-      "fecha": "2027-01-01",
-      "semana_iso": 53,
-      "slot": "gestion",
-      "template": "po-04",
-      "linkedin": "cuadrada",
-      "formato": "imagen",
-      "video": null,
-      "servicio": "Estudio contable para empresas",
-      "nota": "Cambiar de estudio contable al empezar el año: coordinamos el traspaso con el estudio anterior, pasamos los accesos a ARCA y siguen las presentaciones y los libros; primera reunión sin cargo. Reemplaza a «Plata entre empresas del mismo dueño», que Juan rechazó el 28/12 y no salió. po-04 en fondo claro."
     }
   ],
   "temas_previos": [
@@ -1082,11 +1071,6 @@
       "fecha": "2026-12-30",
       "slot": "noticia",
       "tema": "Feria fiscal de enero: IVA de diciembre a febrero para micro y pequeñas empresas (RG 5437/2023)"
-    },
-    {
-      "fecha": "2027-01-01",
-      "slot": "gestion",
-      "tema": "Estudio contable para empresas: cambiar de estudio sin frenar la empresa"
     }
   ]
 }

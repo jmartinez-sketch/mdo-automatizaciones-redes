@@ -149,11 +149,11 @@ Si el tema no tiene página propia: `mdo-consultores.com.ar/servicios` o `/conta
 
 **Enfoque.** Cada viernes arranca por algo que el dueño quiere o teme en plata: conseguir crédito, no pagar de más, no perder plata, no tener un reclamo. El servicio es el medio, nunca el tema: no «qué hace el auditor», sino «lo que te traba el crédito». La estructura no cambia: lo que se pregunta → lo que hacemos → lo que se lleva (hasta el 28/12/2026 terminaba en «qué revisaríamos», y no se entendía la solución).
 
-**Banco de temas.** Juan los marcó el 02/11/2026. Cada viernes puede tomar uno que esté disponible, pase el filtro y no haya salido en los últimos 3 meses (el historial lo dice). Al usarlo, se anota acá la fecha. Si un eje se queda sin temas disponibles, la rutina elige otro con el mismo enfoque y en el reporte del lunes le propone a Juan 2 o 3 temas nuevos para sumar.
+**Banco de temas.** Juan los marcó el 02/11/2026. Cualquier alternativa de la semana puede tomar uno que esté disponible, pase el filtro y no haya salido en los últimos 3 meses (el historial lo dice). Al usarlo, se anota acá la fecha. Si un eje se queda sin temas disponibles, la rutina elige otro con el mismo enfoque y en el reporte del lunes le propone a Juan 2 o 3 temas nuevos para sumar.
 
 | Eje | Tema | Estado |
 |---|---|---|
-| Estudio contable | Cambiar de estudio contable: el traspaso lo coordina el estudio y la empresa no se frena | usado el 01/01/2027 (pregunta de la web) |
+| Estudio contable | Cambiar de estudio contable: el traspaso lo coordina el estudio y la empresa no se frena | ofrecido para el 01/01/2027; si Juan lo elige, anotar «usado» (la placa ya está: `posts/2027-01-01-4.png`, `po-04`) |
 | Sociedades | Armar una SAS: constitución, alta en ARCA e Ingresos Brutos y contabilidad desde el primer mes. Sin prometer días | disponible (es la consulta de empresas que más llega) |
 | Sociedades | Empresa del exterior que se instala en Argentina: sociedad, CUIT, representante legal y domicilio | disponible (consulta que llega) |
 | Contabilidad y back office | Saber todos los meses si la empresa gana, por producto y por cliente: reporte mensual | disponible (pregunta de la web) |

@@ -98,7 +98,13 @@
             "Pide demostrar de dónde salió: la certificación de un contador lo resuelve.",
             "Sin ese papel, la plata queda trabada o la operación se cae.",
             "Revisamos los papeles y emitimos la certificación."
-          ]
+          ],
+          "proposito": {
+            "pregunta": "¿Cómo le demuestro al banco de dónde salió la plata?",
+            "servicio": "Certificaciones de ingresos y origen de fondos",
+            "resultado": "la certificación firmada para presentar en el banco",
+            "fuente": "servicio de la web"
+          }
         },
         {
           "tipo": "Solución · Impuestos nacionales",
@@ -109,7 +115,13 @@
             "Dejá a alguien que revise el domicilio fiscal electrónico cada semana.",
             "Una notificación que nadie abre cuenta igual como recibida a los pocos días.",
             "Miramos el domicilio fiscal de tu empresa y contestamos a tiempo."
-          ]
+          ],
+          "proposito": {
+            "pregunta": "¿Quién mira las notificaciones de ARCA cuando no estamos?",
+            "servicio": "Impuestos nacionales",
+            "resultado": "las notificaciones vistas y contestadas a tiempo",
+            "fuente": "vacaciones de enero"
+          }
         },
         {
           "tipo": "Noticia · Servicios societarios",
@@ -118,7 +130,7 @@
           "guion": [
             "La IGJ aprobó un plan para hacer todos los trámites de sociedades por internet.",
             "La primera prueba: constituir una SAS sin ir a la IGJ.",
-            "Hasta que salga el cronograma, en 30 días, todo sigue como hoy.",
+            "En 30 días la IGJ propone el cronograma. Mientras tanto, todo sigue como hoy.",
             "Seguimos cada cambio y hacemos los trámites de tu sociedad."
           ],
           "proposito": {
@@ -129,7 +141,11 @@
           }
         }
       ],
-      "eleccion": null,
+      "eleccion": {
+        "indice": 2,
+        "cuando": "2026-12-28T12:17:32.835Z",
+        "pedido": ""
+      },
       "info": {
         "draft": true,
         "autoPublish": false,
@@ -174,20 +190,9 @@
         "Instagram",
         "LinkedIn"
       ],
-      "plantilla": "po-04",
-      "slots": [
-        {
-          "VOLANTA": "Estudio contable para empresas",
-          "TITULAR_1": "Empezar el año con otro estudio contable",
-          "ITEM_1": "Coordinamos con el estudio anterior",
-          "ITEM_2": "Pasamos los accesos a ARCA",
-          "ITEM_3": "Presentaciones y libros, sin cortes",
-          "ITEM_4": "Primera reunión sin cargo"
-        }
-      ],
-      "nota": "",
+      "nota": "Tres temas distintos para el viernes. Con el que elijas armo la placa y vuelve acá para que la apruebes.",
       "info": {
-        "text": "Cambiar de estudio contable no frena a la empresa.\n\nNos ocupamos del traspaso: pedimos la información y los papeles de trabajo al estudio anterior, pasamos los accesos a ARCA y a los demás organismos, y seguimos con las presentaciones y los libros.\n\nDe ahí en más, a tu empresa la atienden un socio responsable y un equipo asignado, con un abono mensual fijo.\n\nEmpezamos con una primera reunión, sin cargo, y te mandamos la propuesta por escrito. Feliz año.\n\n—\n\nEscribinos: mdo-consultores.com.ar/servicios/estudio-contable-para-empresas\n\n#MDOConsultores #EstudioContable #GestiónPyME #Empresas",
+        "text": "",
         "draft": true,
         "autoPublish": false,
         "providers": [
@@ -202,12 +207,7 @@
           "dateTime": "2027-01-01T09:00:00",
           "timezone": "America/Argentina/Buenos_Aires"
         },
-        "media": [
-          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/e8b58c2797d4d3c4668f4007f42359e2e985ac8c/posts/2027-01-01-4.png"
-        ],
-        "mediaAltText": [
-          "Estudio contable para empresas. Empezar el año con otro estudio contable: coordinamos con el estudio anterior; pasamos los accesos a ARCA; presentaciones y libros, sin cortes; primera reunión sin cargo."
-        ],
+        "media": [],
         "shortener": false,
         "smartLinkData": {
           "ids": []
@@ -225,12 +225,64 @@
           "previewIncluded": true
         }
       },
-      "proposito": {
-        "pregunta": "¿Puedo cambiar de estudio contable sin que se me atrasen las cosas?",
-        "servicio": "Estudio contable para empresas",
-        "resultado": "el traspaso hecho por nosotros, sin presentaciones ni libros atrasados",
-        "fuente": "es una de las preguntas que contesta la página de este servicio en la web"
-      }
+      "plantilla": "",
+      "slots": [],
+      "imagenes": [],
+      "eleccion": null,
+      "alternativas": [
+        {
+          "tipo": "Servicio · Estudio contable",
+          "titulo": "Empezar el año con otro estudio contable",
+          "recomendada": "Arranca el año y es cuando más sentido tiene cambiar. Es también la que mejor muestra cómo trabajamos.",
+          "guion": [
+            "Coordinamos con el estudio anterior",
+            "Pasamos los accesos a ARCA",
+            "Presentaciones y libros, sin cortes",
+            "Primera reunión sin cargo"
+          ],
+          "texto": "Cambiar de estudio contable no frena a la empresa. Nos ocupamos del traspaso.",
+          "proposito": {
+            "pregunta": "¿Puedo cambiar de estudio contable sin que se me atrasen las cosas?",
+            "servicio": "Estudio contable para empresas",
+            "resultado": "el traspaso hecho por nosotros, sin presentaciones ni libros atrasados",
+            "fuente": "pregunta frecuente de nuestra web"
+          }
+        },
+        {
+          "tipo": "Solución · Control de gestión",
+          "titulo": "Saber todos los meses cuánto gana la empresa",
+          "guion": [
+            "Ventas, costos y caja, mes a mes",
+            "Lo real contra lo que habías previsto",
+            "Un tablero claro, que revisamos con vos",
+            "Las decisiones, sin esperar al balance"
+          ],
+          "texto": "El balance llega una vez por año. Cuánto gana tu empresa se puede saber todos los meses.",
+          "proposito": {
+            "pregunta": "Vendo más que antes, ¿estoy ganando más?",
+            "servicio": "Asesoramiento Estratégico y Financiero",
+            "resultado": "un reporte mensual para decidir precios, gastos e inversiones",
+            "fuente": "pregunta frecuente de nuestra web"
+          }
+        },
+        {
+          "tipo": "Servicio · Empresas del exterior",
+          "titulo": "Abrir en Argentina una empresa de otro país",
+          "guion": [
+            "Armamos la sociedad o inscribimos la empresa",
+            "Representante legal y domicilio en el país",
+            "Obtenemos la CUIT",
+            "Contabilidad, impuestos y sueldos, con un abono mensual"
+          ],
+          "texto": "Una empresa de otro país puede operar en Argentina con todo resuelto en un solo estudio.",
+          "proposito": {
+            "pregunta": "Somos una empresa de otro país, ¿qué necesitamos para operar en Argentina?",
+            "servicio": "Empresas del exterior en Argentina",
+            "resultado": "la empresa funcionando acá, con un solo estudio a cargo",
+            "fuente": "consultas que nos llegan"
+          }
+        }
+      ]
     }
   ]
 }

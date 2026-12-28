@@ -216,6 +216,12 @@
       "tema": "contenido",
       "regla": "PRIMERO EL PROPÓSITO, manda sobre todas las lecciones de contenido anteriores: ninguna pieza se escribe sin contestar qué se pregunta la empresa (algo que nos preguntaría de verdad), qué servicio de MDO lo resuelve y qué se lleva. Las tres se leen en la placa o en las frases del video. Si falta una, el tema se descarta aunque le toque el turno, esté en el banco o sea la única noticia. Los temas salen de las consultas que llegan y de las preguntas de la web; el turno sólo desempata. Nunca una placa que enumere problemas o riesgos. Cada post lleva `proposito` y aprobacion-doc.js frena si falta.",
       "origen": "Juan, 28/12/2026, sobre el viernes 01/01 («Plata entre empresas del mismo dueño»): «Siento que ya lo hablamos un montón de veces… este tipo de posteos son malísimos. No se entiende el servicio que prestamos, no se entiende la solución que damos. Es una problemática que la verdad las empresas no se hacen… no estás pensando el propósito del contenido». Lo mismo había dicho, con otras palabras, el 12/10, 13/10, 02/11, 30/11 y 08/12. Pidió que el criterio quede asentado para las próximas publicaciones."
+    },
+    {
+      "desde": "2026-12-28",
+      "tema": "contenido",
+      "regla": "TRES TEMAS POR DÍA: el lunes no se renderiza nada; cada día de la semana llega al panel con tres alternativas sobre temas distintos (ningún servicio repetido en la semana), con el propósito a la vista y una recomendada con su porqué. La rutina propone con criterio propio, sin limitarse a los ejemplos de Juan. Él elige, la pasada siguiente arma la placa y él la aprueba. Si no elige a tiempo, se arma la recomendada sin aprobar.",
+      "origen": "Juan, 28/12/2026: «de ahora en más, cada día, así como hiciste con el video… me ponés 3 alternativas cada día sobre 3 temas diferentes… ya sea una noticia, una solución de un servicio u otras cosas. No te limites solo a lo que te digo yo»."
     }
   ],
   "decisiones": [
@@ -665,7 +671,7 @@
       "semana": 53,
       "pieza": "Viernes 01/01, placa (préstamos entre empresas del mismo dueño)",
       "decision": "rechazado",
-      "motivo": "«Malísimos»: no se entiende el servicio ni la solución, y las empresas no se lo preguntan. Se reemplazó por «Empezar el año con otro estudio contable». Salieron del banco siete temas del mismo tipo."
+      "motivo": "«Malísimos»: no se entiende el servicio ni la solución, y las empresas no se lo preguntan. Se reemplazó por tres temas para que elija: cambiar de estudio contable (recomendado), control de gestión mensual y empresas del exterior. Salieron del banco siete temas del mismo tipo."
     }
   ]
 }

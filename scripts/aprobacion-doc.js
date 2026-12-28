@@ -129,8 +129,36 @@ const faltaProposito = (x) => (x && x.social ? [] : PROPOSITO.filter((k) => !Str
 function controlarProposito(p) {
   if (p.aprobado) return [];
   const alternativas = Array.isArray(p.alternativas) ? p.alternativas : [];
-  if (!alternativas.length) return faltaProposito(p.proposito).map((k) => `${p.dia}: proposito.${k}`);
-  return alternativas.flatMap((a, i) => faltaProposito(a.proposito).map((k) => `${p.dia}, texto ${i + 1}: proposito.${k}`));
+  if (p.proposito && p.proposito.social) return [];
+  // Desde el 28/12/2026 todos los días llegan con tres temas para que Juan elija (la placa se arma
+  // después, como el video del jueves). Un post sin alternativas ya no entra al panel.
+  if (!alternativas.length) return [`${p.dia}: faltan las tres alternativas`];
+  const fallas = alternativas.flatMap((a, i) => faltaProposito(a.proposito).map((k) => `${p.dia}, texto ${i + 1}: proposito.${k}`));
+  if (p.eleccion) return fallas;
+  if (alternativas.length !== 3) fallas.push(`${p.dia}: hay ${alternativas.length} alternativas y tienen que ser tres`);
+  if (alternativas.filter((a) => String(a.recomendada || '').trim()).length !== 1) {
+    fallas.push(`${p.dia}: una sola alternativa lleva \`recomendada\` (por qué la recomendás)`);
+  }
+  return fallas;
+}
+
+// Tres temas distintos por día, y ninguno repetido en otro día de la semana. Se compara por
+// servicio: dos alternativas del mismo servicio son el mismo tema para Juan. Los temas que ya
+// eligió o aprobó cuentan; los que descartó, no.
+function controlarTemas(posts) {
+  const vistos = new Map(), repetidos = [];
+  for (const p of posts) {
+    const alts = Array.isArray(p.alternativas) ? p.alternativas : [];
+    const elegida = p.eleccion && alts[p.eleccion.indice];
+    const propositos = elegida ? [elegida.proposito] : alts.length ? alts.map((a) => a.proposito) : [p.proposito];
+    for (const x of propositos) {
+      const k = String((x && x.servicio) || '').trim().toLowerCase();
+      if (!k) continue;
+      if (vistos.has(k)) repetidos.push(`${p.dia}: «${x.servicio}» ya está en ${vistos.get(k)}`);
+      else vistos.set(k, p.dia);
+    }
+  }
+  return repetidos;
 }
 
 // La nota de la tarjeta la lee Juan: el propósito en palabras simples y, si hace falta, algo más.
@@ -145,9 +173,11 @@ function notaDe(p) {
 (async () => {
   const sinProposito = spec.posts.flatMap(controlarProposito);
   if (sinProposito.length) {
-    throw new Error('Falta el propósito (regla dura «primero el propósito» de la skill):\n- ' + sinProposito.join('\n- ') +
-      '\nSi no se puede contestar, el tema no va: elegir otro.');
+    throw new Error('Reglas «primero el propósito» y «cada día, tres temas» de la skill:\n- ' + sinProposito.join('\n- ') +
+      '\nSi un tema no contesta las tres preguntas, no va: elegir otro.');
   }
+  const repetidos = controlarTemas(spec.posts);
+  if (repetidos.length) throw new Error('Temas repetidos en la semana (tienen que ser todos distintos):\n- ' + repetidos.join('\n- '));
   const posts = [];
   // LinkedIn recibe la versión cuadrada de cada placa (desde el 10/12/2026) y de cada video
   // (desde el 16/12/2026), ver scripts/linkedin-cuadrada.js. Si falta alguna, no se escribe el
@@ -211,8 +241,9 @@ function notaDe(p) {
       ...(p.video && p.video.asset ? { video: { asset: String(p.video.asset), archivo: p.video.archivo || '',
         ...(p.video.spec ? { spec: p.video.spec } : {}),
         ...(p.video.motion ? { motion: { carpeta: String(p.video.motion.carpeta || '') } } : {}) } } : {}),
-      // El video del jueves (desde el 08/12/2026): llega sin video, con tres textos para que
-      // Juan elija en el panel ({ tipo, titulo, guion, texto }). La elección queda en `eleccion`.
+      // Cada día llega con tres temas para que Juan elija en el panel: el video del jueves desde el
+      // 08/12/2026 y las placas desde el 28/12/2026 ({ tipo, titulo, guion, texto, proposito,
+      // recomendada }). La elección queda en `eleccion`.
       ...(Array.isArray(p.alternativas) && p.alternativas.length ? { alternativas: p.alternativas, eleccion: p.eleccion || null } : {}),
       // La cuadrada para LinkedIn ({ media, documento, titulo, portada }): al aprobar, el panel
       // crea el post de Instagram con la vertical (o el Reel) y su gemelo de LinkedIn con esto.
