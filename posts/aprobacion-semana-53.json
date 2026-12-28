@@ -251,7 +251,11 @@
       "plantilla": "",
       "slots": [],
       "imagenes": [],
-      "eleccion": null,
+      "eleccion": {
+        "indice": 2,
+        "cuando": "2026-12-28T16:44:47.202Z",
+        "pedido": ""
+      },
       "alternativas": [
         {
           "tipo": "Servicio · Estudio contable",
@@ -385,7 +389,9 @@
             }
           }
         }
-      ]
+      ],
+      "aprobado": true,
+      "id": 490361017
     }
   ]
 }

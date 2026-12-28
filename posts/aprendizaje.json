@@ -672,6 +672,13 @@
       "pieza": "Viernes 01/01, placa (préstamos entre empresas del mismo dueño)",
       "decision": "rechazado",
       "motivo": "«Malísimos»: no se entiende el servicio ni la solución, y las empresas no se lo preguntan. Se reemplazó por tres temas para que elija: cambiar de estudio contable (recomendado), control de gestión mensual y empresas del exterior. Salieron del banco siete temas del mismo tipo."
+    },
+    {
+      "fecha": "2026-12-28",
+      "semana": 53,
+      "pieza": "Viernes 01/01, placa (abrir en Argentina una empresa de otro país)",
+      "decision": "aprobado",
+      "motivo": "Eligió entre tres placas hechas: servicio (empresas del exterior, sv-07) sobre cambiar de estudio contable (po-04, la recomendada) y control de gestión mensual (po-24). La aprobó sin cambios, el mismo lunes, en una sola entrada."
     }
   ]
 }

@@ -1322,6 +1322,7 @@ Cuando Juan acepta una versión regenerada, el panel deja en el post el campo **
 **La placa elegida** (desde el 28/12/2026): los posts con `alternativas` que no son el del jueves llegan con las tres placas hechas, y es el panel el que manda la que Juan aprueba. A esta pasada le queda:
 
 - **Trae `id` y `eleccion.indice` 0, 1 o 2, y no está en el historial**: anotar historial, `temas_previos` y aprendizaje (regla «cada día, tres placas», punto 5). No hay que renderizar ni tocar Metricool.
+- **Trae `id` y `linkedin.media`, pero no `linkedin.id`**: mirar en Metricool (`getScheduledPosts`) si el gemelo de LinkedIn ya existe, con la misma fecha y el mismo texto. Si existe, anotar en el documento `linkedin.id`, `linkedin.mcUuid` y `linkedin.plannerUrl`, sin crear nada: si no, la tarjeta sigue ofreciendo «Mandar el de LinkedIn» y saldría dos veces (pasó con el viernes 01/01/2027: el post se creó y el panel no llegó a guardarlo). Si no existe, avisarle a Juan que toque ese botón.
 - **`eleccion.indice: -1`**: armar otras tres (ninguna de las anteriores) con el `pedido`, con sus placas, cuadradas y textos como el lunes; pasar **sólo ese post** al documento vivo, con `eleccion: null`, y avisarle en una línea con las tres placas adjuntas.
 - **`pendienteImagen`** (le cambió algo): el procedimiento de abajo, como cualquier placa regenerada.
 - **Sin elegir**: nada, salvo el recordatorio de las 13:44 del día anterior (punto 4).

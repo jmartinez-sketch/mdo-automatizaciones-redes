@@ -755,6 +755,17 @@
       "video": "motion · foto+cortina",
       "servicio": "Servicios Societarios",
       "nota": "Video de la semana con el texto que eligió Juan entre tres (noticia: plan de la IGJ para hacer los trámites por internet, Res. 612/2026 del Ministerio de Justicia, BO 22/12/2026). Reel en Motion de 14,9 s: foto de edificios y telones que la tapan y la devuelven. Placa de tapa nv-18 (foto completa, primera vez). Cuadrado de LinkedIn con --franja 460-1540."
+    },
+    {
+      "fecha": "2027-01-01",
+      "semana_iso": 53,
+      "slot": "spotlight",
+      "template": "sv-07",
+      "linkedin": "cuadrada",
+      "formato": "imagen",
+      "video": null,
+      "servicio": "Empresas del exterior en Argentina",
+      "nota": "Primera semana con tres placas hechas por día: Juan aprobó la tercera (servicio), no la recomendada. sv-07 (lista sobre el degradé claro, primera vez). No usadas, se pueden volver a ofrecer: cambiar de estudio contable (po-04) y cuánto gana la empresa por mes (po-24)."
     }
   ],
   "temas_previos": [
@@ -1087,6 +1098,11 @@
       "fecha": "2026-12-31",
       "slot": "jueves",
       "tema": "IGJ: plan para hacer todos los trámites de sociedades por internet, SAS primero (Res. 612/2026) (Reel)"
+    },
+    {
+      "fecha": "2027-01-01",
+      "slot": "spotlight",
+      "tema": "Empresas del exterior: abrir en Argentina una empresa de otro país (sociedad, representante, domicilio, CUIT, reportes a la casa matriz)"
     }
   ]
 }
