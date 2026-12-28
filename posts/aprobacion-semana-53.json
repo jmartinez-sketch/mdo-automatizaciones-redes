@@ -168,8 +168,10 @@
           "dateTime": "2026-12-31T09:00:00",
           "timezone": "America/Argentina/Buenos_Aires"
         },
-        "text": "La IGJ va a pasar todos los trámites de sociedades a internet. Por ahora, tu empresa los sigue haciendo igual que hasta hoy.\n\nQué pasó: el Ministerio de Justicia aprobó un plan para que los trámites ante la IGJ, el registro de sociedades de la Ciudad de Buenos Aires, se hagan por internet. La primera prueba es constituir una SAS sin ir a la IGJ.\n\nQué falta: la IGJ tiene 30 días para proponer el cronograma. Los trámites se van a ir sumando de a poco, durante 2026 y 2027.\n\nA quién le toca: a las sociedades inscriptas en la IGJ y a quien esté por abrir una en la Ciudad. Si tenés que inscribir un cambio de autoridades, una reforma del estatuto o una cesión, el trámite de hoy sigue vigente: no hace falta esperar.\n\n—\n\nSeguimos cada cambio y hacemos los trámites de tu sociedad. Escribinos: mdo-consultores.com.ar/servicios/societario-igj\n\nFuente: Resolución 612/2026 del Ministerio de Justicia, Boletín Oficial del 22/12/2026\n\n#MDOConsultores #IGJ #Sociedades #SAS #Empresas",
-        "media": [],
+        "text": "La IGJ va a pasar todos los trámites de sociedades a internet. Por ahora, tu empresa los sigue haciendo igual que hasta hoy.\n\nQué pasó: el Ministerio de Justicia aprobó un plan para que los trámites ante la IGJ, el registro de sociedades de la Ciudad de Buenos Aires, se hagan por internet. La primera prueba es constituir una SAS sin ir a la IGJ.\n\nQué falta: la IGJ tiene 30 días para proponer el cronograma. Los trámites se van a ir sumando de a poco.\n\nA quién le toca: a las sociedades inscriptas en la IGJ y a quien esté por abrir una en la Ciudad. Si tenés que inscribir un cambio de autoridades, una reforma del estatuto o una cesión, el trámite de hoy sigue vigente: no hace falta esperar.\n\n—\n\nSeguimos cada cambio y hacemos los trámites de tu sociedad. Escribinos: mdo-consultores.com.ar/servicios/societario-igj\n\nFuente: Resolución 612/2026 del Ministerio de Justicia, Boletín Oficial del 22/12/2026\n\n#MDOConsultores #IGJ #Sociedades #SAS #Empresas",
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/9c7c9336451ba8f54cb635884ffaae5566d467d7/posts/2026-12-31-3.mp4"
+        ],
         "shortener": false,
         "smartLinkData": {
           "ids": []
@@ -180,7 +182,8 @@
         "instagramData": {
           "type": "REEL",
           "showReelOnFeed": true,
-          "collaborators": []
+          "collaborators": [],
+          "videoThumbnailUrl": "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/9c7c9336451ba8f54cb635884ffaae5566d467d7/posts/2026-12-31-3-portada.png"
         },
         "linkedinData": {
           "type": "post",
