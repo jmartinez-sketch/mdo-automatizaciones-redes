@@ -102,6 +102,8 @@ Por orden de peso comercial:
 
 ## 4. Cómo se traduce en cada día
 
+**Todos los días, primero el propósito** (28/12/2026): qué se pregunta la empresa, qué servicio lo resuelve y qué se lleva. Ver la regla dura de la skill; manda sobre la rotación y sobre lo de abajo.
+
 - **Miércoles (noticia).**
   - Elegir la novedad que le cambia algo a una **empresa**. Entre dos de peso parecido, la que toque un eje de la tabla.
   - El texto es también la nota de la web:
@@ -109,7 +111,7 @@ Por orden de peso comercial:
     - el cuerpo cuenta qué cambió, a quién le toca y qué conviene hacer;
     - cierra con la página del servicio.
 - **Jueves.** Desde el 08/12/2026, el video de la semana, como Reel: Juan elige entre tres textos de tipos distintos (una noticia, un servicio, una solución…). Del 24/11 al 08/12/2026 fue siempre noticia. Ya no hay encuesta, CTA ni cita.
-- **Viernes (gestión PyME).** El eje lo fija la rotación. Mejor una situación concreta de la empresa que una moraleja. Sin números ni plazos.
+- **Viernes (gestión PyME).** El tema sale del filtro de propósito; la rotación sólo desempata. Mejor una situación concreta de la empresa que una moraleja. Sin números ni plazos.
 - **Sábado (servicio).** Rota por **todos** los servicios de la sección 5, no sólo por los cinco ejes (Juan, 08/12/2026): el que hace más tiempo que no sale. ❌ No describir el servicio con su lista de tareas: fueron los peores posts de septiembre. ✅ **Un problema concreto + el servicio que lo resuelve**, en una línea, como un anuncio. Ejemplo: "Tu empresa puede estar pagando Ingresos Brutos donde no corresponde → Análisis integral de Ingresos Brutos". Mientras dure la pauta, preferir los dos servicios de campaña.
 
 ## 5. Servicios del estudio y su página
@@ -143,13 +145,18 @@ Si el tema no tiene página propia: `mdo-consultores.com.ar/servicios` o `/conta
 
 ## 6. Enfoque y banco de temas del viernes (Juan, 02/11/2026)
 
-**Enfoque.** Cada viernes arranca por algo que el dueño quiere o teme en plata: conseguir crédito, no pagar de más, no perder plata, no tener un reclamo. El servicio es el medio, nunca el tema: no «qué hace el auditor», sino «lo que te traba el crédito». La estructura no cambia: situación que reconoce → qué pasa en la caja → qué revisaríamos.
+**Filtro (desde el 28/12/2026).** Ningún tema del banco sale sin pasar la regla «primero el propósito» de la skill: qué se pregunta la empresa, qué servicio lo resuelve y qué se lleva, las tres a la vista en la placa. El banco es la tercera fuente: antes van las consultas que llegan y las preguntas de la web.
 
-**Banco de temas.** Juan los marcó el 02/11/2026. Cada viernes toma uno de su eje que esté disponible y no haya salido en los últimos 3 meses (el historial lo dice). Al usarlo, se anota acá la fecha. Si un eje se queda sin temas disponibles, la rutina elige otro con el mismo enfoque y en el reporte del lunes le propone a Juan 2 o 3 temas nuevos para sumar.
+**Enfoque.** Cada viernes arranca por algo que el dueño quiere o teme en plata: conseguir crédito, no pagar de más, no perder plata, no tener un reclamo. El servicio es el medio, nunca el tema: no «qué hace el auditor», sino «lo que te traba el crédito». La estructura no cambia: lo que se pregunta → lo que hacemos → lo que se lleva (hasta el 28/12/2026 terminaba en «qué revisaríamos», y no se entendía la solución).
+
+**Banco de temas.** Juan los marcó el 02/11/2026. Cada viernes puede tomar uno que esté disponible, pase el filtro y no haya salido en los últimos 3 meses (el historial lo dice). Al usarlo, se anota acá la fecha. Si un eje se queda sin temas disponibles, la rutina elige otro con el mismo enfoque y en el reporte del lunes le propone a Juan 2 o 3 temas nuevos para sumar.
 
 | Eje | Tema | Estado |
 |---|---|---|
-| Auditoría | La plata que se pierde sin control: pagos duplicados, descuentos que nadie autorizó, stock que no cierra | usado el 11/12/2026 (el 06/11 había salido otro tema, el recuento de stock, que Juan descartó y no se publicó) |
+| Estudio contable | Cambiar de estudio contable: el traspaso lo coordina el estudio y la empresa no se frena | usado el 01/01/2027 (pregunta de la web) |
+| Sociedades | Armar una SAS: constitución, alta en ARCA e Ingresos Brutos y contabilidad desde el primer mes. Sin prometer días | disponible (es la consulta de empresas que más llega) |
+| Sociedades | Empresa del exterior que se instala en Argentina: sociedad, CUIT, representante legal y domicilio | disponible (consulta que llega) |
+| Contabilidad y back office | Saber todos los meses si la empresa gana, por producto y por cliente: reporte mensual | disponible (pregunta de la web) |
 | Auditoría | El crédito que espera al balance: la renovación de la línea depende del balance auditado y de cuándo llega | desde el 26/12/2026 (se parece a «¿certificado o auditado?», 25/09) |
 | Ingresos Brutos | Coeficientes viejos de Convenio Multilateral: la empresa paga en provincias donde ya casi no vende | desde el 03/01/2027 (se parece al 02/10 y al 03/10) |
 | Ingresos Brutos | Le retienen en provincias donde no tiene actividad: plata inmovilizada | desde el 03/01/2027 (se parece al 02/10) |
@@ -158,14 +165,10 @@ Si el tema no tiene página propia: `mdo-consultores.com.ar/servicios` o `/conta
 | Ingresos Brutos | Exenciones o alícuotas reducidas que nadie pidió: la actividad tiene un tratamiento menor y la empresa sigue pagando la alícuota general | usado el 18/12/2026 (Juan lo sumó al banco el 11/11/2026) |
 | IVA y planificación | Anticipos de más: si este año vende menos que el anterior, adelanta Ganancias sobre un año que ya no existe | usado el 04/12/2026 |
 | IVA y planificación | Saldo de IVA que crece mes a mes y nadie usa | disponible |
-| Sociedades | El socio que se quiere ir: si el contrato no lo prevé, discutir cuánto vale su parte frena a la empresa | desde el 17/01/2027 (se parece al 16/10) |
-| Sociedades | Préstamos y facturas entre empresas del mismo dueño sin contrato: ARCA puede cuestionarlos | usado el 01/01/2027 (Juan lo sumó al banco el 24/11/2026) |
-| Sociedades | Autoridades con el mandato vencido: el banco no acepta la firma | desde el 18/12/2026 (se parece al 18/09; Juan lo sumó el 24/11/2026) |
-| Sociedades | Plata que pusieron los socios y nunca se pasó a capital: figura como deuda de la sociedad | desde el 18/12/2026 (se parece al 18/09; Juan lo sumó el 24/11/2026) |
-| Sociedades | La sociedad que nadie usa sigue sumando vencimientos | usado el 27/11/2026 (tema nuevo; Juan lo aprobó) |
-| Sociedades | Un solo gerente y ningún suplente: si no puede firmar, la empresa se frena | usado el 28/11/2026, en el sábado (tema nuevo; Juan lo aprobó) |
 | Sueldos | Lo que cuesta de verdad un empleado además del sueldo | en pausa desde el 24/11/2026: menos sueldos (antes, desde el 12/12/2026) |
 | Sueldos | Lo que se paga «por afuera»: el riesgo que queda en cada reclamo o inspección | en pausa desde el 24/11/2026: menos sueldos |
 | Contabilidad y back office | Ventas que nadie cobra a tiempo: la empresa termina financiando a sus clientes | usado el 20/11/2026 |
+
+❌ **Descartados el 28/12/2026** (Juan: «es una problemática que la verdad las empresas no se hacen»): préstamos y facturas entre empresas del mismo dueño, autoridades con el mandato vencido, plata de los socios sin pasar a capital, la sociedad que nadie usa, un solo gerente sin suplente, el socio que se quiere ir y los pagos duplicados. No vuelven con otras palabras.
 
 ❌ **Descartados**: venderle a una empresa grande o al Estado (Juan: «nunca tuve una consulta de ese tipo»); compra-venta de empresas y due diligence («no está en el core»); el recuento de stock con el auditor y la salvedad (Juan: «no es prioridad» para los clientes); caja chica y comparación de proveedores («es más de auditoría interna»); facturas de proveedores apócrifas («no pasa»).

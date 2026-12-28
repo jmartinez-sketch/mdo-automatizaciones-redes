@@ -753,8 +753,8 @@
       "linkedin": "cuadrada",
       "formato": "imagen",
       "video": null,
-      "servicio": "Servicios Societarios",
-      "nota": "Societario (eje 2) · banco de temas: préstamos y facturas entre empresas del mismo dueño sin contrato; ARCA puede desconocer el gasto o calcular intereses presuntos. po-04 en fondo claro."
+      "servicio": "Estudio contable para empresas",
+      "nota": "Cambiar de estudio contable al empezar el año: coordinamos el traspaso con el estudio anterior, pasamos los accesos a ARCA y siguen las presentaciones y los libros; primera reunión sin cargo. Reemplaza a «Plata entre empresas del mismo dueño», que Juan rechazó el 28/12 y no salió. po-04 en fondo claro."
     }
   ],
   "temas_previos": [
@@ -1086,7 +1086,7 @@
     {
       "fecha": "2027-01-01",
       "slot": "gestion",
-      "tema": "Societario: préstamos y facturas entre empresas del mismo dueño sin contrato"
+      "tema": "Estudio contable para empresas: cambiar de estudio sin frenar la empresa"
     }
   ]
 }

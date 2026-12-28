@@ -1,217 +1,236 @@
 {
- "semana": 53,
- "rango": "30 de diciembre de 2026 al 1 de enero de 2027",
- "blogId": 6267636,
- "posts": [
-  {
-   "uuid": "2026-12-30-2",
-   "dia": "Miércoles 30/12",
-   "hora": "9:00",
-   "redes": [
-    "Instagram",
-    "LinkedIn"
-   ],
-   "plantilla": "nv-12",
-   "slots": [
+  "semana": 53,
+  "rango": "30 de diciembre de 2026 al 1 de enero de 2027",
+  "blogId": 6267636,
+  "posts": [
     {
-     "VOLANTA": "IVA · Feria fiscal de enero",
-     "TITULAR_1": "El IVA de diciembre",
-     "TITULAR_2": "se puede pagar en febrero",
-     "FECHA_1": "15 ene",
-     "HITO_1": "Último día para pedirlo",
-     "DETALLE_1": "Con clave fiscal, en el formulario 1239",
-     "FECHA_2": "18 ene",
-     "HITO_2": "Se paga un adelanto",
-     "DETALLE_2": "El monto lo calcula ARCA",
-     "FECHA_3": "Febrero",
-     "HITO_3": "Se presenta y se paga el resto",
-     "DETALLE_3": "La declaración y el saldo del IVA de diciembre",
-     "CIERRE": "Para micro y pequeñas empresas con certificado MiPyME"
-    }
-   ],
-   "nota": "Noticia: opción de feria fiscal de enero de ARCA (RG 5437/2023, vigente, se ejerce cada año). Micro y pequeñas empresas (caracterización 272/274) pasan la DDJJ y el saldo del IVA de diciembre (y Ganancias de cierres de agosto) a febrero; en enero pagan un adelanto que calcula ARCA. Se pide del 27/12 al 15/01/2027 con el F.1239; el adelanto vence el 18/01. La opción es definitiva y toma los dos impuestos. Verificado en el texto de la RG 5437 (arts. 2 a 8, biblioteca de ARCA) y en iProfesional 21/12/2026. Placa nv-12 (cronograma, nunca usada): tres fechas, cada una dice qué pasa.",
-   "info": {
-    "text": "El IVA de diciembre se puede pagar en febrero: las micro y pequeñas empresas tienen hasta el 15 de enero para pedirlo.\n\nQué cambia: con la opción de feria fiscal de ARCA, la declaración y el saldo del IVA de diciembre pasan a febrero. En enero se paga solo un adelanto, que calcula ARCA y vence el 18 de enero. Lo mismo vale para Ganancias de las empresas que cierran el ejercicio en agosto.\n\nA quién le toca: micro y pequeñas empresas con el certificado MiPyME vigente y las declaraciones de IVA de los últimos 12 meses presentadas. Se pide con clave fiscal, en el formulario 1239.\n\nQué significa para tu empresa: enero suele ser un mes de caja corta, con el aguinaldo recién pagado y las vacaciones. Pasar el IVA a febrero da un mes de aire. Ojo: la opción no se puede deshacer y toma los dos impuestos juntos. Retenciones, percepciones y cargas sociales vencen igual.\n\n—\n\nRevisamos si tu empresa puede usarla y tiene el certificado al día. Escribinos: mdo-consultores.com.ar/servicios/certificado-mipyme\n\nFuente: ARCA, Resolución General 5437/2023 (opción de feria fiscal de enero)\n\n#MDOConsultores #IVA #MiPyME #ARCA #FeriaFiscal",
-    "draft": true,
-    "autoPublish": false,
-    "providers": [
-     {
-      "network": "instagram"
-     },
-     {
-      "network": "linkedin"
-     }
-    ],
-    "publicationDate": {
-     "dateTime": "2026-12-30T09:00:00",
-     "timezone": "America/Argentina/Buenos_Aires"
-    },
-    "media": [
-     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/71bb12da25ac8332068728807dfbc6a3f7509908/posts/2026-12-30-2.png"
-    ],
-    "mediaAltText": [
-     "El IVA de diciembre se puede pagar en febrero. 15 de enero: último día para pedirlo, con clave fiscal en el formulario 1239. 18 de enero: se paga un adelanto que calcula ARCA. Febrero: se presenta y se paga el resto. Para micro y pequeñas empresas con certificado MiPyME."
-    ],
-    "shortener": false,
-    "smartLinkData": {
-     "ids": []
-    },
-    "firstCommentText": "",
-    "hasNotReadNotes": false,
-    "descendants": [],
-    "instagramData": {
-     "type": "POST",
-     "showReelOnFeed": true,
-     "collaborators": []
-    },
-    "linkedinData": {
-     "type": "post",
-     "previewIncluded": true
-    }
-   }
-  },
-  {
-   "uuid": "2026-12-31-3",
-   "dia": "Jueves 31/12",
-   "hora": "9:00",
-   "redes": [
-    "Instagram",
-    "LinkedIn"
-   ],
-   "plantilla": "",
-   "slots": [],
-   "nota": "Video de la semana: elegí uno de los tres textos y la pasada siguiente arma el video (12 a 15 s) y lo sube acá para aprobar. La semana pasada elegiste la noticia, así que primero van el servicio y la solución. Fuente de la noticia: Resolución 612/2026 del Ministerio de Justicia (BO 22/12/2026).",
-   "alternativas": [
-    {
-     "tipo": "Servicio · Certificaciones de ingresos y origen de fondos",
-     "titulo": "El banco pide demostrar de dónde salió la plata que pusieron los socios",
-     "texto": "Cuando los socios ponen plata en la empresa, el banco puede pedir que se demuestre de dónde salió.",
-     "guion": [
-      "Los socios ponen plata en la empresa y el banco la frena.",
-      "Pide demostrar de dónde salió: la certificación de un contador lo resuelve.",
-      "Sin ese papel, la plata queda trabada o la operación se cae.",
-      "Revisamos los papeles y emitimos la certificación."
-     ]
+      "uuid": "2026-12-30-2",
+      "dia": "Miércoles 30/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "nv-12",
+      "slots": [
+        {
+          "VOLANTA": "IVA · Feria fiscal de enero",
+          "TITULAR_1": "El IVA de diciembre",
+          "TITULAR_2": "se puede pagar en febrero",
+          "FECHA_1": "15 ene",
+          "HITO_1": "Último día para pedirlo",
+          "DETALLE_1": "Con clave fiscal, en el formulario 1239",
+          "FECHA_2": "18 ene",
+          "HITO_2": "Se paga un adelanto",
+          "DETALLE_2": "El monto lo calcula ARCA",
+          "FECHA_3": "Febrero",
+          "HITO_3": "Se presenta y se paga el resto",
+          "DETALLE_3": "La declaración y el saldo del IVA de diciembre",
+          "CIERRE": "Para micro y pequeñas empresas con certificado MiPyME"
+        }
+      ],
+      "nota": "Noticia: opción de feria fiscal de enero de ARCA (RG 5437/2023, vigente, se ejerce cada año). Micro y pequeñas empresas (caracterización 272/274) pasan la DDJJ y el saldo del IVA de diciembre (y Ganancias de cierres de agosto) a febrero; en enero pagan un adelanto que calcula ARCA. Se pide del 27/12 al 15/01/2027 con el F.1239; el adelanto vence el 18/01. La opción es definitiva y toma los dos impuestos. Verificado en el texto de la RG 5437 (arts. 2 a 8, biblioteca de ARCA) y en iProfesional 21/12/2026. Placa nv-12 (cronograma, nunca usada): tres fechas, cada una dice qué pasa.",
+      "info": {
+        "text": "El IVA de diciembre se puede pagar en febrero: las micro y pequeñas empresas tienen hasta el 15 de enero para pedirlo.\n\nQué cambia: con la opción de feria fiscal de ARCA, la declaración y el saldo del IVA de diciembre pasan a febrero. En enero se paga solo un adelanto, que calcula ARCA y vence el 18 de enero. Lo mismo vale para Ganancias de las empresas que cierran el ejercicio en agosto.\n\nA quién le toca: micro y pequeñas empresas con el certificado MiPyME vigente y las declaraciones de IVA de los últimos 12 meses presentadas. Se pide con clave fiscal, en el formulario 1239.\n\nQué significa para tu empresa: enero suele ser un mes de caja corta, con el aguinaldo recién pagado y las vacaciones. Pasar el IVA a febrero da un mes de aire. Ojo: la opción no se puede deshacer y toma los dos impuestos juntos. Retenciones, percepciones y cargas sociales vencen igual.\n\n—\n\nRevisamos si tu empresa puede usarla y tiene el certificado al día. Escribinos: mdo-consultores.com.ar/servicios/certificado-mipyme\n\nFuente: ARCA, Resolución General 5437/2023 (opción de feria fiscal de enero)\n\n#MDOConsultores #IVA #MiPyME #ARCA #FeriaFiscal",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-30T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/71bb12da25ac8332068728807dfbc6a3f7509908/posts/2026-12-30-2.png"
+        ],
+        "mediaAltText": [
+          "El IVA de diciembre se puede pagar en febrero. 15 de enero: último día para pedirlo, con clave fiscal en el formulario 1239. 18 de enero: se paga un adelanto que calcula ARCA. Febrero: se presenta y se paga el resto. Para micro y pequeñas empresas con certificado MiPyME."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      },
+      "aprobado": true,
+      "proposito": {
+        "pregunta": "¿Puedo pagar más tarde el IVA de diciembre?",
+        "servicio": "Certificado MiPyME",
+        "resultado": "un mes más para pagar el IVA de diciembre",
+        "fuente": "plazo de ARCA que cae ahora, del 27/12 al 15/01"
+      }
     },
     {
-     "tipo": "Solución · Impuestos nacionales",
-     "titulo": "En enero ARCA sigue notificando aunque la empresa esté de vacaciones",
-     "texto": "En enero ARCA sigue mandando notificaciones al domicilio fiscal electrónico, aunque en la empresa nadie las abra.",
-     "guion": [
-      "En enero la empresa se va de vacaciones; ARCA no.",
-      "Dejá a alguien que revise el domicilio fiscal electrónico cada semana.",
-      "Una notificación que nadie abre cuenta igual como recibida a los pocos días.",
-      "Miramos el domicilio fiscal de tu empresa y contestamos a tiempo."
-     ]
+      "uuid": "2026-12-31-3",
+      "dia": "Jueves 31/12",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "",
+      "slots": [],
+      "nota": "Video de la semana: elegí uno de los tres textos y la pasada siguiente arma el video (12 a 15 s) y lo sube acá para aprobar. La semana pasada elegiste la noticia, así que primero van el servicio y la solución. Fuente de la noticia: Resolución 612/2026 del Ministerio de Justicia (BO 22/12/2026).",
+      "alternativas": [
+        {
+          "tipo": "Servicio · Certificaciones de ingresos y origen de fondos",
+          "titulo": "El banco pide demostrar de dónde salió la plata que pusieron los socios",
+          "texto": "Cuando los socios ponen plata en la empresa, el banco puede pedir que se demuestre de dónde salió.",
+          "guion": [
+            "Los socios ponen plata en la empresa y el banco la frena.",
+            "Pide demostrar de dónde salió: la certificación de un contador lo resuelve.",
+            "Sin ese papel, la plata queda trabada o la operación se cae.",
+            "Revisamos los papeles y emitimos la certificación."
+          ]
+        },
+        {
+          "tipo": "Solución · Impuestos nacionales",
+          "titulo": "En enero ARCA sigue notificando aunque la empresa esté de vacaciones",
+          "texto": "En enero ARCA sigue mandando notificaciones al domicilio fiscal electrónico, aunque en la empresa nadie las abra.",
+          "guion": [
+            "En enero la empresa se va de vacaciones; ARCA no.",
+            "Dejá a alguien que revise el domicilio fiscal electrónico cada semana.",
+            "Una notificación que nadie abre cuenta igual como recibida a los pocos días.",
+            "Miramos el domicilio fiscal de tu empresa y contestamos a tiempo."
+          ]
+        },
+        {
+          "tipo": "Noticia · Servicios societarios",
+          "titulo": "La IGJ prepara todos los trámites de sociedades por internet; por ahora sigue todo igual",
+          "texto": "La IGJ aprobó un plan para que todos los trámites de las sociedades se hagan por internet. Por ahora, todo sigue igual.",
+          "guion": [
+            "La IGJ aprobó un plan para hacer todos los trámites de sociedades por internet.",
+            "La primera prueba: constituir una SAS sin ir a la IGJ.",
+            "Hasta que salga el cronograma, en 30 días, todo sigue como hoy.",
+            "Seguimos cada cambio y hacemos los trámites de tu sociedad."
+          ],
+          "proposito": {
+            "pregunta": "¿Voy a poder hacer los trámites de mi sociedad por internet?",
+            "servicio": "Servicios societarios",
+            "resultado": "los trámites de la sociedad hechos y el aviso de cada cambio",
+            "fuente": "noticia que eligió Juan en el panel el 28/12 (Res. 612/2026, Ministerio de Justicia)"
+          }
+        }
+      ],
+      "eleccion": null,
+      "info": {
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2026-12-31T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "text": "",
+        "media": [],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "REEL",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      },
+      "imagenes": []
     },
     {
-     "tipo": "Noticia · Servicios societarios",
-     "titulo": "La IGJ prepara todos los trámites de sociedades por internet; por ahora sigue todo igual",
-     "texto": "La IGJ aprobó un plan para que todos los trámites de las sociedades se hagan por internet. Por ahora, todo sigue igual.",
-     "guion": [
-      "La IGJ aprobó un plan para hacer todos los trámites de sociedades por internet.",
-      "La primera prueba: constituir una SAS sin ir a la IGJ.",
-      "Hasta que salga el cronograma, en 30 días, todo sigue como hoy.",
-      "Seguimos cada cambio y hacemos los trámites de tu sociedad."
-     ]
+      "uuid": "2027-01-01-4",
+      "dia": "Viernes 01/01",
+      "hora": "9:00",
+      "redes": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "plantilla": "po-04",
+      "slots": [
+        {
+          "VOLANTA": "Estudio contable para empresas",
+          "TITULAR_1": "Empezar el año con otro estudio contable",
+          "ITEM_1": "Coordinamos con el estudio anterior",
+          "ITEM_2": "Pasamos los accesos a ARCA",
+          "ITEM_3": "Presentaciones y libros, sin cortes",
+          "ITEM_4": "Primera reunión sin cargo"
+        }
+      ],
+      "nota": "",
+      "info": {
+        "text": "Cambiar de estudio contable no frena a la empresa.\n\nNos ocupamos del traspaso: pedimos la información y los papeles de trabajo al estudio anterior, pasamos los accesos a ARCA y a los demás organismos, y seguimos con las presentaciones y los libros.\n\nDe ahí en más, a tu empresa la atienden un socio responsable y un equipo asignado, con un abono mensual fijo.\n\nEmpezamos con una primera reunión, sin cargo, y te mandamos la propuesta por escrito. Feliz año.\n\n—\n\nEscribinos: mdo-consultores.com.ar/servicios/estudio-contable-para-empresas\n\n#MDOConsultores #EstudioContable #GestiónPyME #Empresas",
+        "draft": true,
+        "autoPublish": false,
+        "providers": [
+          {
+            "network": "instagram"
+          },
+          {
+            "network": "linkedin"
+          }
+        ],
+        "publicationDate": {
+          "dateTime": "2027-01-01T09:00:00",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        "media": [
+          "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/e8b58c2797d4d3c4668f4007f42359e2e985ac8c/posts/2027-01-01-4.png"
+        ],
+        "mediaAltText": [
+          "Estudio contable para empresas. Empezar el año con otro estudio contable: coordinamos con el estudio anterior; pasamos los accesos a ARCA; presentaciones y libros, sin cortes; primera reunión sin cargo."
+        ],
+        "shortener": false,
+        "smartLinkData": {
+          "ids": []
+        },
+        "firstCommentText": "",
+        "hasNotReadNotes": false,
+        "descendants": [],
+        "instagramData": {
+          "type": "POST",
+          "showReelOnFeed": true,
+          "collaborators": []
+        },
+        "linkedinData": {
+          "type": "post",
+          "previewIncluded": true
+        }
+      },
+      "proposito": {
+        "pregunta": "¿Puedo cambiar de estudio contable sin que se me atrasen las cosas?",
+        "servicio": "Estudio contable para empresas",
+        "resultado": "el traspaso hecho por nosotros, sin presentaciones ni libros atrasados",
+        "fuente": "es una de las preguntas que contesta la página de este servicio en la web"
+      }
     }
-   ],
-   "eleccion": null,
-   "info": {
-    "draft": true,
-    "autoPublish": false,
-    "providers": [
-     {
-      "network": "instagram"
-     },
-     {
-      "network": "linkedin"
-     }
-    ],
-    "publicationDate": {
-     "dateTime": "2026-12-31T09:00:00",
-     "timezone": "America/Argentina/Buenos_Aires"
-    },
-    "text": "",
-    "media": [],
-    "shortener": false,
-    "smartLinkData": {
-     "ids": []
-    },
-    "firstCommentText": "",
-    "hasNotReadNotes": false,
-    "descendants": [],
-    "instagramData": {
-     "type": "REEL",
-     "showReelOnFeed": true,
-     "collaborators": []
-    },
-    "linkedinData": {
-     "type": "post",
-     "previewIncluded": true
-    }
-   },
-   "imagenes": []
-  },
-  {
-   "uuid": "2027-01-01-4",
-   "dia": "Viernes 01/01",
-   "hora": "9:00",
-   "redes": [
-    "Instagram",
-    "LinkedIn"
-   ],
-   "plantilla": "po-04",
-   "slots": [
-    {
-     "VOLANTA": "Sociedades",
-     "TITULAR_1": "Plata entre empresas del mismo dueño",
-     "ITEM_1": "Una le presta a la otra y no hay contrato",
-     "ITEM_2": "Se facturan servicios que nadie puede mostrar",
-     "ITEM_3": "ARCA puede desconocer el gasto",
-     "ITEM_4": "O calcular intereses que nadie cobró"
-    }
-   ],
-   "nota": "Societario (eje 2, (53+4)%5=2). Tema del banco «Préstamos y facturas entre empresas del mismo dueño sin contrato» (disponible). No usé «mandato vencido»: se parece al del 28/11 (un solo gerente, el banco no acepta la firma). po-04 en fondo claro para no poner dos placas azules seguidas en la grilla. Ojo: el 01/01 es Año Nuevo.",
-   "info": {
-    "text": "Una empresa le presta plata a otra del mismo dueño, o le factura servicios, y no hay ningún papel que lo explique.\n\nPara el dueño es la misma caja. Para ARCA son dos contribuyentes distintos: si no hay contrato ni un motivo de negocio, puede desconocer el gasto en la empresa que pagó, o calcular intereses que nadie cobró y pedir el impuesto sobre ellos.\n\nLo que revisaríamos: la plata que va y viene entre las empresas del grupo, si cada factura tiene detrás un servicio que se pueda mostrar y qué contrato o acta respalda cada préstamo.\n\n—\n\nPonemos al día tu sociedad. Escribinos: mdo-consultores.com.ar/servicios/societario-igj\n\n#MDOConsultores #GestiónPyME #Societario #Sociedades",
-    "draft": true,
-    "autoPublish": false,
-    "providers": [
-     {
-      "network": "instagram"
-     },
-     {
-      "network": "linkedin"
-     }
-    ],
-    "publicationDate": {
-     "dateTime": "2027-01-01T09:00:00",
-     "timezone": "America/Argentina/Buenos_Aires"
-    },
-    "media": [
-     "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/71bb12da25ac8332068728807dfbc6a3f7509908/posts/2027-01-01-4.png"
-    ],
-    "mediaAltText": [
-     "Sociedades. Plata entre empresas del mismo dueño: una le presta a la otra y no hay contrato; se facturan servicios que nadie puede mostrar; ARCA puede desconocer el gasto o calcular intereses que nadie cobró."
-    ],
-    "shortener": false,
-    "smartLinkData": {
-     "ids": []
-    },
-    "firstCommentText": "",
-    "hasNotReadNotes": false,
-    "descendants": [],
-    "instagramData": {
-     "type": "POST",
-     "showReelOnFeed": true,
-     "collaborators": []
-    },
-    "linkedinData": {
-     "type": "post",
-     "previewIncluded": true
-    }
-   }
-  }
- ]
+  ]
 }

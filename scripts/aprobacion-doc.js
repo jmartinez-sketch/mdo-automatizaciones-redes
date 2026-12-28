@@ -122,7 +122,32 @@ async function placaDe(templateId) {
   return out;
 }
 
+// Primero el propósito (regla dura de la skill, 28/12/2026): cada pieza dice qué se pregunta la
+// empresa, qué servicio lo resuelve y qué se lleva. Sin eso no se escribe el documento.
+const PROPOSITO = ['pregunta', 'servicio', 'resultado', 'fuente'];
+const faltaProposito = (x) => (x && x.social ? [] : PROPOSITO.filter((k) => !String((x && x[k]) || '').trim()));
+function controlarProposito(p) {
+  if (p.aprobado) return [];
+  const alternativas = Array.isArray(p.alternativas) ? p.alternativas : [];
+  if (!alternativas.length) return faltaProposito(p.proposito).map((k) => `${p.dia}: proposito.${k}`);
+  return alternativas.flatMap((a, i) => faltaProposito(a.proposito).map((k) => `${p.dia}, texto ${i + 1}: proposito.${k}`));
+}
+
+// La nota de la tarjeta la lee Juan: el propósito en palabras simples y, si hace falta, algo más.
+function notaDe(p) {
+  const x = p.proposito;
+  if (!x || x.social || !x.pregunta) return p.nota || '';
+  const punto = (s) => (/[?.]$/.test(String(s).trim()) ? String(s).trim() : `${String(s).trim()}.`);
+  return [`Qué se pregunta la empresa: ${punto(x.pregunta)}`, `Qué servicio lo resuelve: ${punto(x.servicio)}`,
+    `Qué se lleva: ${punto(x.resultado)}`, `De dónde sale: ${punto(x.fuente)}`, p.nota || ''].filter(Boolean).join(' ');
+}
+
 (async () => {
+  const sinProposito = spec.posts.flatMap(controlarProposito);
+  if (sinProposito.length) {
+    throw new Error('Falta el propósito (regla dura «primero el propósito» de la skill):\n- ' + sinProposito.join('\n- ') +
+      '\nSi no se puede contestar, el tema no va: elegir otro.');
+  }
   const posts = [];
   // LinkedIn recibe la versión cuadrada de cada placa (desde el 10/12/2026) y de cada video
   // (desde el 16/12/2026), ver scripts/linkedin-cuadrada.js. Si falta alguna, no se escribe el
@@ -162,7 +187,7 @@ async function placaDe(templateId) {
     const slots = Array.isArray(p.slots) ? p.slots : (p.slots ? [p.slots] : []);
     posts.push({
       dia: p.dia, hora: p.hora, redes: p.redes || [], plantilla: p.plantilla || '',
-      nota: p.nota || '', esStory: !!p.esStory,
+      nota: notaDe(p), esStory: !!p.esStory,
       // Desde el 24/09/2026 la rutina no crea nada en Metricool: el post llega sin
       // id y el panel lo crea recién cuando Juan lo aprueba. `uuid` queda como
       // clave local (el nombre de la placa); el uuid de Metricool se guarda en

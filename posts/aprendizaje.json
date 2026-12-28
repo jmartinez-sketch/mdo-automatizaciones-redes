@@ -210,6 +210,12 @@
       "tema": "claridad",
       "regla": "Cada placa se entiende sola, para un cliente que no es contador: una sola idea, qué cambia y a quién le toca, sin términos del oficio sin traducir (alícuota, tope, conciliar). El número grande sólo si la placa dice de qué es y a quién se aplica; si no, nv-19, nv-16 o nv-13. El copy en orden: qué cambia, a quién le toca, qué tiene que mirar. Ver la regla dura en la skill.",
       "origen": "Juan, 22/12/2026, sobre la placa nv-10 de Ingresos Brutos CABA 2027: «No se entiende. Regenérame esa que no tiene nada que ver». Se rehízo en nv-19 y se reescribieron el jueves 24 y el viernes 25 con el mismo criterio."
+    },
+    {
+      "desde": "2026-12-28",
+      "tema": "contenido",
+      "regla": "PRIMERO EL PROPÓSITO, manda sobre todas las lecciones de contenido anteriores: ninguna pieza se escribe sin contestar qué se pregunta la empresa (algo que nos preguntaría de verdad), qué servicio de MDO lo resuelve y qué se lleva. Las tres se leen en la placa o en las frases del video. Si falta una, el tema se descarta aunque le toque el turno, esté en el banco o sea la única noticia. Los temas salen de las consultas que llegan y de las preguntas de la web; el turno sólo desempata. Nunca una placa que enumere problemas o riesgos. Cada post lleva `proposito` y aprobacion-doc.js frena si falta.",
+      "origen": "Juan, 28/12/2026, sobre el viernes 01/01 («Plata entre empresas del mismo dueño»): «Siento que ya lo hablamos un montón de veces… este tipo de posteos son malísimos. No se entiende el servicio que prestamos, no se entiende la solución que damos. Es una problemática que la verdad las empresas no se hacen… no estás pensando el propósito del contenido». Lo mismo había dicho, con otras palabras, el 12/10, 13/10, 02/11, 30/11 y 08/12. Pidió que el criterio quede asentado para las próximas publicaciones."
     }
   ],
   "decisiones": [
@@ -639,6 +645,27 @@
       "pieza": "Armado de la semana 53 (30/12 al 01/01)",
       "decision": "armado",
       "motivo": "Primera pasada del lunes. Semana impar: sin sábado. Miércoles: feria fiscal de enero (RG 5437) en nv-12 cronograma, por claridad (tres fechas, cada una dice qué pasa). Jueves: servicio (certificación de origen de fondos), solución (domicilio fiscal electrónico en enero) y noticia (plan digital de la IGJ, Res. 612/2026), porque la última vez eligió noticia. Viernes: Societario, préstamos entre empresas del mismo dueño, en po-04 claro para cortar las placas azules."
+    },
+    {
+      "fecha": "2026-12-28",
+      "semana": 53,
+      "pieza": "Miércoles 30/12, placa (IVA de diciembre en febrero)",
+      "decision": "aprobado",
+      "motivo": "Lo aprobó en el panel sin cambios, el mismo lunes."
+    },
+    {
+      "fecha": "2026-12-28",
+      "semana": 53,
+      "pieza": "Jueves 31/12, video",
+      "decision": "eligió noticia",
+      "motivo": "Eligió la noticia (plan digital de la IGJ) sobre el servicio (certificación de origen de fondos) y la solución (domicilio fiscal en enero). Tercera semana seguida que elige noticia. Eligió antes de recibir la propuesta del criterio nuevo."
+    },
+    {
+      "fecha": "2026-12-28",
+      "semana": 53,
+      "pieza": "Viernes 01/01, placa (préstamos entre empresas del mismo dueño)",
+      "decision": "rechazado",
+      "motivo": "«Malísimos»: no se entiende el servicio ni la solución, y las empresas no se lo preguntan. Se reemplazó por «Empezar el año con otro estudio contable». Salieron del banco siete temas del mismo tipo."
     }
   ]
 }

@@ -108,6 +108,25 @@ Al elegir plantilla dentro de cada pool, **preferir la variante cuyo fondo coinc
 
 (***) **Sábado — solo semanas pares** (`$(( $(date +%V) % 2 )) == 0`): post institucional de marca. **Solo Instagram, NO LinkedIn.** Ver sección 3c.
 
+### 🚦 Regla dura — primero el propósito, después el tema (desde el 28/12/2026) — manda sobre toda rotación, turno o lista
+
+Juan, 28/12/2026, sobre el viernes 01/01 («Plata entre empresas del mismo dueño»): «Siento que ya lo hablamos un montón de veces… este tipo de posteos son malísimos. No se entiende el servicio que prestamos, no se entiende la solución que damos. Es una problemática que la verdad las empresas no se hacen… cuando creas estos posteos realmente no estás pensando el propósito del contenido». Ya lo había dicho el 12/10, 13/10, 02/11, 30/11 y 08/12. Se repetía porque el tema salía de un turno por semana y de una lista de problemas, y cada corrección se volvía una regla de redacción.
+
+**Antes de escribir cualquier pieza** (miércoles, cada una de las tres alternativas del jueves, viernes y sábado) se contestan tres preguntas, en palabras del dueño de una empresa:
+
+1. **Qué se pregunta la empresa** (`pregunta`): algo que nos preguntaría o nos pediría de verdad, y de dónde sale (`fuente`): una consulta que llegó, una pregunta de la web o un plazo que le cae a la empresa. Si hay que explicarle que tiene el problema, no es una pregunta suya: afuera.
+2. **Qué servicio de MDO lo resuelve** (`servicio`), con el nombre que tiene en la web. No vale un trámite suelto que el estudio no toma sin abono.
+3. **Qué se lleva la empresa** (`resultado`): qué queda hecho o qué consigue. «Revisamos», solo, no es un resultado.
+
+- **Si falta una, el tema se descarta**, aunque le toque el turno, esté en el banco o sea la única noticia. La rotación sólo desempata entre temas que ya pasaron.
+- **Las tres se tienen que leer en la placa** (o en las cuatro frases del video), sin abrir el posteo: el título dice la pregunta y los ítems o el cierre dicen lo que hace el estudio y lo que se lleva la empresa. ❌ Nunca una placa que enumere problemas o riesgos.
+- **De dónde salen los temas**, en este orden:
+  1. las consultas que llegan (`mdo-publicidad`, la rama de trabajo más nueva: `BITACORA.md`, `plan/analisis-estrategia-*.md` y `.claude/skills/consultas-whatsapp/criterios.md`). Las que más llegan son de sociedades nuevas y de empresas del exterior;
+  2. las preguntas frecuentes de la web (`mdo-web/src/data/faqs.ts`), cuyas respuestas ya dicen lo que hace el estudio;
+  3. el banco de temas (sección 6 de `CONTEXTO-PUBLICIDAD.md`), pasado por este filtro.
+- **Se anota en cada post** de `posts/aprobacion-semana-NN.json`: `proposito: { pregunta, servicio, resultado, fuente }` (en el jueves, uno por alternativa). `aprobacion-doc.js` **frena** si falta y arma con eso la nota de la tarjeta. ❌ La nota nunca lleva códigos de eje, de semana ni de plantilla: Juan la lee.
+- Una pieza social (un logro del equipo, pedida por Juan) es la única sin servicio: `proposito: { social: true }`.
+
 ### ⚠️ Regla dura — cada placa se entiende sola, para un cliente que no es contador (desde el 22/12/2026)
 
 Juan, 22/12/2026, sobre la placa de Ingresos Brutos de CABA (un «2.542,5 millones» grande con «el nuevo tope de la alícuota menor»): «No se entiende. Regenérame esa que no tiene nada que ver». El número era correcto, pero la placa no decía de qué era ni a quién le tocaba. Vale para todos los días, placas, textos de video y copys:
@@ -177,7 +196,7 @@ Juan: *«empezame a usar todas… no necesariamente las que nunca salieron, pero
 | | **institucional** en el feed: `mn-01` y `mn-08` (sólo marca), `mn-03` (= `mn-05` = `sq-02` = `in-03` = `in-04`), `mn-07` e `in-02` (frase de marca), `sq-03` con un dato aprobado del estudio, `sv-07` (todo lo que hacemos); o como historia: `st-09` o `st-08` | Ciclo 2, sólo si no hay una segunda noticia (paso 3b, opción A) |
 | | LinkedIn: `li-01` (noticia con fecha), `li-02` (frase), `li-03` (número) | Cuando el jueves es historia: la que encaje con lo que dice, la menos usada (paso 4b) |
 | **Viernes · gestión** | `po-24` (lista), `po-22` (antes y después), `po-34` (mito y realidad), `po-32` (comparativa), `po-35` (errores), `po-23` (declaración), `po-25` (una idea), `po-04` (= `sv-05`, lista), `sq-03` y `nv-10` (sólo cantidades atemporales), `po-21` (= `nv-09`, pregunta) | Según el ángulo (paso 3). `po-21` sólo con un dilema real que la pieza responde (guía de voz) |
-| **Sábado · servicios** | `sv-01` (= `po-16` = `mn-04` = `sv-04`), `sv-02`, `sv-05` (= `po-04`), `sv-06`, `sv-07`, `sv-08`, `po-04b`, `po-23`, `po-25` | Paso 3c. En las de lista (`sv-05`, `sv-06`, `sv-07`, `po-04b`), cada ítem es un problema que el servicio resuelve, no una tarea |
+| **Sábado · servicios** | `sv-01` (= `po-16` = `mn-04` = `sv-04`), `sv-02`, `sv-05` (= `po-04`), `sv-06`, `sv-07`, `sv-08`, `po-04b`, `po-23`, `po-25` | Paso 3c. En las de lista (`sv-05`, `sv-06`, `sv-07`, `po-04b`), cada ítem es algo que el estudio resuelve y la empresa se lleva, no un problema suelto |
 | **Sólo con contenido real** | `po-36` (testimonio de un cliente), `po-05` (= `sv-03`, novedad del estudio) | Sábado o jueves institucional, sólo con un testimonio o una novedad que haya pasado Juan. ❌ Nunca inventados |
 | **Afuera** | `st-10` (encuesta) | Juan rechazó las encuestas el 06/10/2026 |
 
@@ -243,7 +262,7 @@ Lo que lo motivó (Metricool, los seis Reels del 02/10 al 04/12/2026): entre el 
 
 Ya no hay historias de Instagram ni horizontales `li-*`. La segunda noticia del jueves, el carrusel `cb-*` y la historia salen de la grilla; cualquiera puede volver como alternativa del video.
 
-**1. El armado del lunes no hace el video: escribe tres alternativas de texto**, cada una de un tipo distinto, y las deja en el post del jueves del panel (paso 7b):
+**1. El armado del lunes no hace el video: escribe tres alternativas de texto**, cada una de un tipo distinto, y las deja en el post del jueves del panel (paso 7b). Las tres pasan el **filtro de propósito** (desde el 28/12/2026): si esa semana no hay una noticia que lo pase, no va ninguna y se ofrece otro servicio u otra solución. Entre los servicios, gana el que más se parece a una consulta que llegó, no el que hace más tiempo que no sale:
 
 - **Noticia**: una novedad de la semana que no sea la del miércoles (o la del miércoles con otro ángulo, si no hay otra que valga), con la cuenta hecha si trae números. Ej.: «ARBA le reclama $20 millones a tu empresa: para discutirlo, primero hay que pagar $150.000». El ejemplo va en condicional y la cuenta sale de la cifra de la fuente.
 - **Servicio**: uno de **todos** los servicios de la web (sección 5 de `CONTEXTO-PUBLICIDAD.md`), no sólo los cinco ejes: comercio exterior, impuestos internacionales, tasas municipales, asesoramiento estratégico y financiero, certificaciones, representación de empresas extranjeras… El que hace más tiempo que no sale (campo `servicio` del historial), distinto del eje del viernes y del sábado de esa semana. Un problema concreto de la empresa y el servicio que lo resuelve, sin números ni fechas.
@@ -477,7 +496,9 @@ Levantar todos los threads y leer el primer mensaje de cada uno (asunto + cuerpo
 
 ### 2. Elegir la noticia de la semana
 
-Criterios de selección (en orden de prioridad):
+**Primero, el filtro de propósito** (regla dura de arriba): se descarta toda noticia que no le cambie nada concreto a la empresa hoy (un plan, un anuncio, un cronograma por salir) o en la que el estudio no tenga un servicio que ofrecer. La placa dice también qué hacemos nosotros con esa novedad.
+
+Criterios de selección entre las que pasan (en orden de prioridad):
 
 1. **Impacto normativo**: cambios ARCA, decretos, resoluciones nuevas
 2. **Vencimientos próximos**: impuestos, presentaciones, prórrogas
@@ -527,9 +548,13 @@ La **fuente** ya no va en la placa (el kit no tiene slot para eso): va en el tex
 
 > Internamente lo llamamos "el tip", pero ⚠️ **la palabra "Tip" NUNCA aparece en la placa ni en el texto publicado** (ver regla del `COPETE` más abajo).
 
-**3.1 — Determinar el eje de la semana (rotación fija)**:
+**3.1 — Elegir el tema (desde el 28/12/2026)**:
 
-El eje del viernes NO se elige a criterio: sale de la semana ISO. La rotación sigue los **ejes de la estrategia de contenido** (`CONTEXTO-PUBLICIDAD.md`). **Desde el 24/11/2026 el eje laboral no está en la rotación** (Juan: «disminuí las publicaciones sobre cosas vinculadas a sueldos… enfocate en los otros servicios»): quedan cinco ejes. El corrimiento `+ 4` deja la semana 48 en Societario y la 49 en IVA/MiPyME, como estaban.
+1. Juntar 3 a 5 candidatos de las consultas que llegan, las preguntas de la web y el banco, y pasarlos por el **filtro de propósito** (regla dura de arriba).
+2. De los que pasan, sacar lo publicado en los últimos 3 meses.
+3. Entre los que quedan, elegir el que más se parece a una consulta que llegó. **La rotación de abajo sólo desempata**: hasta el 28/12/2026 fijaba el eje, y así salió «Plata entre empresas del mismo dueño».
+
+**Rotación (desempate).** El eje sale de la semana ISO. La rotación sigue los **ejes de la estrategia de contenido** (`CONTEXTO-PUBLICIDAD.md`). **Desde el 24/11/2026 el eje laboral no está en la rotación** (Juan: «disminuí las publicaciones sobre cosas vinculadas a sueldos… enfocate en los otros servicios»): quedan cinco ejes. El corrimiento `+ 4` deja la semana 48 en Societario y la 49 en IVA/MiPyME, como estaban.
 
 ```bash
 SERVICIO_IDX=$(( ($(date +%V) + 4) % 5 ))
@@ -540,9 +565,9 @@ SERVICIO_IDX=$(( ($(date +%V) + 4) % 5 ))
 # 4 = Auditoría de estados contables
 ```
 
-⚠️ **El tema sale del banco de temas aprobado** (sección 6 de `CONTEXTO-PUBLICIDAD.md`, Juan, 02/11/2026): uno de su eje que no haya salido en los últimos 3 meses y que esté «disponible». Si el eje no tiene ninguno, se elige otro tema con el mismo enfoque y en el reporte del lunes se le proponen a Juan 2 o 3 temas nuevos para sumar al banco.
+El banco de temas está en la sección 6 de `CONTEXTO-PUBLICIDAD.md`. Estar en el banco no alcanza: también pasa el filtro.
 
-El post y el CTA giran en torno al eje de la semana. El **ángulo y la redacción son libres** (ver la regla de creatividad), pero el eje queda fijado por el cálculo y el tema tiene que ser un servicio real de la web (tabla de la sección 5 de `CONTEXTO-PUBLICIDAD.md`).
+El post y el CTA giran en torno al servicio del tema elegido. El **ángulo y la redacción son libres** (ver la regla de creatividad), y el tema tiene que ser un servicio real de la web (tabla de la sección 5 de `CONTEXTO-PUBLICIDAD.md`).
 
 | IDX | Eje | Ángulos que funcionan | CTA (cierre) y página |
 |---|---|---|---|
@@ -565,7 +590,8 @@ El post y el CTA giran en torno al eje de la semana. El **ángulo y la redacció
 
 Cada semana el post debe ser **distinto en ángulo y estructura**. Los viernes son el post de mayor potencial de guardados y comentarios, y lo que los genera es que el lector **aprenda algo que no sabía de su propia empresa**, no un gancho ingenioso. Ángulos que funcionan:
 
-- **Situación concreta**: algo que le pasa a la empresa y no ve. Ej.: "Las retenciones de Ingresos Brutos pueden superar al impuesto del mes."
+- ⚠️ Desde el 28/12/2026, sea cual sea el ángulo, la placa contesta las tres preguntas del filtro de propósito.
+- **Situación concreta**: algo que le pasa a la empresa. Ej.: "Las retenciones de Ingresos Brutos pueden superar al impuesto del mes."
 - **Decisión con su consecuencia**: qué se decide, qué arrastra. Ej.: "Elegiste cómo tributar cuando tu empresa era otra."
 - **Lo que revisa el estudio**: el control que hace un contador cuando mira los números, contado como tal. Ej.: "Al cerrar el mes, conciliamos banco contra libros partida por partida."
 - **Antes y después de un cambio**: una tarea que pasa de un lado a otro. Ej.: "Facturas que llegan al mail y se cargan a fin de mes: el IVA se computa tarde."
@@ -640,7 +666,7 @@ Ya no existen `COPETE`, `TITULO`, `BULLET_n`, `CTA` ni `HANDLE`: si los pasás, 
 El viernes NO está atado a `po-04`. Los 18 ids de abajo son del catálogo viejo, todos verticales 4:5 (1080×1350). **Son referencias y puntos de partida**: el pool vigente es el del mapa del kit (nota de arriba).
 
 **Cómo se decide el template del viernes (NO es rotación ciega):**
-- El **servicio** lo fija la rotación por semana ISO (`SERVICIO_IDX`, ver arriba).
+- El **servicio** es el del tema que pasó el filtro de propósito (paso 3.1).
 - **Descartar primero las plantillas bloqueadas por el historial** (paso 0): todo lo usado en slot `gestion` en las últimas 4 semanas queda fuera. Esto es obligatorio, no una sugerencia.
 - Del pool que queda, el **template y el ángulo los elige la IA según el contenido de esa semana**: qué querés decir y cómo se comunica mejor. Elegir el template cuya estructura potencie el mensaje (ver guía abajo).
 - Si el pool quedó vacío (las 18 usadas en 4 semanas — improbable), elegir la **menos reciente** del historial.
@@ -702,7 +728,7 @@ El viernes NO está atado a `po-04`. Los 18 ids de abajo son del catálogo viejo
 **Reglas que aplican a TODOS los templates del viernes:**
 - `COPETE` NUNCA dice "Tip". Usar "Gestión PyME" o el nombre del servicio de la semana.
 - **ARCA, nunca AFIP.**
-- Anclar al servicio de la semana (rotación `SERVICIO_IDX`, ver 3.1).
+- Anclar al servicio del tema elegido (paso 3.1).
 - **Verificar siempre la imagen renderizada**: pie/footer visible, nada cortado, márgenes ok.
 
 **Dónde vive el diseño (por si hay que crear una placa nueva o variar una):**
@@ -802,12 +828,13 @@ Objetivo: un post de **Servicios** que funcione como un anuncio: **un problema c
 
 - **Día/hora**: sábado de esa semana, 11hs Argentina (`-03:00`)
 - **Red**: **SOLO Instagram** (NO LinkedIn — es un post liviano de marca)
+- **Primero, el filtro de propósito** (desde el 28/12/2026): si el servicio que hace más tiempo que no sale no responde una pregunta que nos haría una empresa, pasa el siguiente.
 - **Servicio**: desde el 08/12/2026, **cualquiera de todos los servicios de la web** (sección 5 de `CONTEXTO-PUBLICIDAD.md`), con el nombre exacto que tiene en la web: el que hace más tiempo que no sale (campo `servicio` del historial), distinto del eje del viernes y de la alternativa de servicio del jueves de esa semana. Juan, 08/12/2026: «no entiendo por qué no diversificás sobre toda la gama de servicios que tenemos». Hasta esa fecha era uno del mismo eje que el viernes.
 
 **Placa — todas las de servicios del mapa del kit (regla «Variedad visual»), descartando las bloqueadas** (slot `spotlight`): `sv-01` (= `po-16` = `mn-04` = `sv-04`), `sv-02`, `sv-05` (= `po-04`), `sv-06`, `sv-07`, `sv-08`, `po-04b`, `po-23` y `po-25`. Entre las que encajan con el servicio y el problema, la menos usada (`node scripts/grupos-kit.js --usos`). Hasta el 18/10/2026 el pool era de 6 placas del catálogo viejo.
 
 Notas del pool:
-- En las placas de lista (`sv-05`, `sv-06`, `sv-07`, `po-04b`), **cada ítem es un problema concreto que el servicio resuelve**, no una tarea: los avisos con la lista de tareas fueron los peores posts de septiembre.
+- En las placas de lista (`sv-05`, `sv-06`, `sv-07`, `po-04b`), **cada ítem es algo que el estudio resuelve y la empresa se lleva** (desde el 28/12/2026; antes, un problema por ítem, y no se entendía la solución).
 - `sv-07` (todo lo que hacemos) no se ancla a un solo servicio: muestra la amplitud del estudio. Como máximo **1 vez cada 2 meses**.
 - `po-36` (testimonio) y `po-05` (novedad del estudio) sólo con contenido real que haya pasado Juan. ❌ Nunca inventar una cita atribuida a un cliente; el cliente se describe por sector y tamaño ("PyME textil, 12 empleados"), nunca por nombre.
 
@@ -1224,6 +1251,7 @@ El panel **no se republica**: lee el documento `paneles/publicaciones` de la bas
 - `video` (sólo el post que salió en video): `{ "archivo": "posts/YYYY-MM-DD-N.mp4", "asset": "<id>", "motion": { "carpeta": "posts/YYYY-MM-DD-N-motion" } }` para el video de Motion (desde el 02/11/2026), o con `"spec": <la receta, el objeto>` en vez de `motion` si salió con el plan B del paso 4c. Con `motion`, el botón Regenerar del panel rehace la placa y el texto, y el video lo rehace la pasada de reposición (7c); con `spec`, el panel muestra y regenera la receta. El `asset` sale de subir el MP4 al artifact **antes** de generar el documento, con la herramienta `Artifact`: `action: publish` · `url: https://claude.ai/code/artifact/5c6970b0-11fd-4148-a1b6-abf5eabf6790` · `file_path: posts/YYYY-MM-DD-N.mp4` · `asset: true`. La respuesta trae el id (32 caracteres). Con eso el panel muestra el video para aprobar, con el PNG de tapa. Si la subida falla, reintentarla; si no sale, el post queda en el panel con el MP4 en `info.media` (Metricool lo baja de GitHub igual) y se avisa en el reporte. Nunca cambiar la `media` al PNG: es video o nada.
 - `plantillas`: sólo para carruseles, la lista de ids en el orden de las imágenes (`["cb-cover","cb-tip1","cb-tip2","cb-tip3"]`). Para un post de una sola placa alcanza con `plantilla`.
 - `linkedin` (desde el 10/12/2026): **no hace falta escribirlo**. `aprobacion-doc.js` lo arma solo para cada post que va a Instagram y LinkedIn: toma cada URL de `info.media`, le pone `-cuadrada` (`…/posts/YYYY-MM-DD-N-cuadrada.png`, o `-cuadrada.mp4` con su `-cuadrada-portada.png` si es el video) y controla que el archivo exista y esté en el mismo commit de la URL. Si falta, **frena** y muestra el comando de `render.js --cuadrada` con los slots del post (o el de `video-cuadrado.js`, si es el video): correrlo, commitear y pushear, poner en `info.media` la URL del commit nuevo y volver a correr. Sólo para un carrusel se puede escribir `"linkedin": {"titulo": "..."}`: el título del documento en LinkedIn (si no, la primera línea del texto).
+- `proposito` (**obligatorio** desde el 28/12/2026): `{ pregunta, servicio, resultado, fuente }`, las respuestas del filtro de propósito; en el jueves va uno dentro de cada alternativa. Si falta, `aprobacion-doc.js` frena. Con eso arma la nota de la tarjeta; `nota` queda sólo para algo más que Juan tenga que saber, en palabras simples.
 - `info`: el objeto completo que armó el paso 6 (el que antes se mandaba a `createScheduledPost`), con `publicationDate`, `media` apuntando a la URL pública ya pusheada, `providers` y los `...Data` de cada red.
 - **El post del jueves** (desde el 08/12/2026) va **sin video**: `uuid` (`YYYY-MM-DD-3`), `alternativas` (los tres `{tipo, titulo, guion, texto}`), `eleccion: null`, `imagenes: []`, `slots: []`, `plantilla: ''` e `info` con la fecha del jueves, `media: []`, `text: ''` e `instagramData.type: 'REEL'`. El panel muestra los tres textos para elegir; el video se arma después (sección «El video del jueves»).
 - **Sin** `id`, `uuid` ni `plannerUrl`: el post todavía no está en Metricool. `scripts/aprobacion-doc.js` le pone como clave local el nombre de la placa, y el panel guarda el id y el uuid de Metricool cuando Juan lo aprueba.
