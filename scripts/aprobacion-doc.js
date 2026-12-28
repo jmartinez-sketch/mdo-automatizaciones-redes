@@ -14,6 +14,11 @@
 // Las placas van adentro del documento como JPEG chicos (540 px de ancho) en
 // base64: la página no puede cargar imágenes de otros dominios, y un documento
 // de la base no puede pasar de ~256 KB. Una semana con carrusel queda en ~230 KB.
+//
+// Desde el 28/12/2026 cada día de placa trae tres placas hechas (nueve o doce por semana), que no
+// entran así. Con `--miniaturas <carpeta>` los JPEG se escriben en esa carpeta y el documento los
+// nombra «pendiente:<archivo>»; se suben con upload_asset y se corre otra vez agregando
+// `--assets <json>`, un { "<archivo>": "/_blob/<id>" }, que los pone en su lugar.
 
 const fs = require('fs');
 const os = require('os');
@@ -22,9 +27,17 @@ const puppeteer = require('puppeteer');
 const { render } = require('./render');
 const { linkedinDe } = require('./linkedin-cuadrada');
 
-const [, , inPath, outPath] = process.argv;
+const args = process.argv.slice(2);
+const opcion = (nombre) => {
+  const i = args.indexOf(nombre);
+  return i < 0 ? null : args.splice(i, 2)[1];
+};
+const dirMiniaturas = opcion('--miniaturas');
+const rutaAssets = opcion('--assets');
+const assets = rutaAssets ? JSON.parse(fs.readFileSync(rutaAssets, 'utf8')) : {};
+const [inPath, outPath] = args;
 if (!inPath || !outPath) {
-  console.error('Uso: node scripts/aprobacion-doc.js <aprobacion-semana-NN.json> <salida.json>');
+  console.error('Uso: node scripts/aprobacion-doc.js <aprobacion-semana-NN.json> <salida.json> [--miniaturas <carpeta>] [--assets <json>]');
   process.exit(1);
 }
 
@@ -83,6 +96,18 @@ async function achicar(rutas, ancho) {
   }
 }
 
+// Lo que ve el panel de cada imagen: el JPEG adentro del documento o, con --miniaturas, el asset
+// ya subido (o su nombre, si todavía falta subirlo).
+async function miniaturas(rutas, ancho) {
+  if (!dirMiniaturas) return achicar(rutas, ancho);
+  const nombre = (rel) => path.basename(String(rel)).replace(/\.[a-z0-9]+$/i, '.jpg');
+  const faltan = rutas.filter((rel) => !assets[nombre(rel)]);
+  const jpegs = await achicar(faltan, ancho);
+  if (faltan.length) fs.mkdirSync(dirMiniaturas, { recursive: true });
+  faltan.forEach((rel, i) => fs.writeFileSync(path.join(dirMiniaturas, nombre(rel)), Buffer.from(jpegs[i].split(',')[1], 'base64')));
+  return rutas.map((rel) => assets[nombre(rel)] || `pendiente:${nombre(rel)}`);
+}
+
 // Clave local de un post que todavía no está en Metricool: el nombre de su
 // primera placa (posts/2026-09-30-2.png → 2026-09-30-2), que es único por semana.
 function claveDe(p) {
@@ -126,15 +151,27 @@ async function placaDe(templateId) {
 // empresa, qué servicio lo resuelve y qué se lleva. Sin eso no se escribe el documento.
 const PROPOSITO = ['pregunta', 'servicio', 'resultado', 'fuente'];
 const faltaProposito = (x) => (x && x.social ? [] : PROPOSITO.filter((k) => !String((x && x[k]) || '').trim()));
+const esDiaDeVideo = (p) => !!(p.info && p.info.instagramData && p.info.instagramData.type === 'REEL');
+// Lo que le falta a una alternativa de placa para que Juan la apruebe de una (regla «cada día, tres
+// placas»): la placa hecha, su texto y el alt. El video del jueves se sigue eligiendo por texto.
+function faltaPlaca(a) {
+  const x = a.placa || {}, info = x.info || {}, n = (x.imagenes || []).length;
+  return [!x.plantilla && 'plantilla', !n && 'imagenes', !(x.slots && x.slots.length) && 'slots', !String(info.text || '').trim() && 'info.text',
+    (!n || (info.media || []).length !== n) && 'info.media', (!n || (info.mediaAltText || []).length !== n) && 'info.mediaAltText'].filter(Boolean);
+}
+// El post como quedaría si Juan elige esa alternativa: con esto se arman la cuadrada y el documento.
+const postDe = (p, a) => ({ ...p, ...a.placa, linkedin: undefined, info: { ...p.info, ...a.placa.info } });
+
 function controlarProposito(p) {
   if (p.aprobado) return [];
   const alternativas = Array.isArray(p.alternativas) ? p.alternativas : [];
   if (p.proposito && p.proposito.social) return [];
-  // Desde el 28/12/2026 todos los días llegan con tres temas para que Juan elija (la placa se arma
-  // después, como el video del jueves). Un post sin alternativas ya no entra al panel.
+  // Desde el 28/12/2026 todos los días llegan con tres temas para que Juan elija: las placas, ya
+  // hechas; el video del jueves, por texto. Un post sin alternativas ya no entra al panel.
   if (!alternativas.length) return [`${p.dia}: faltan las tres alternativas`];
   const fallas = alternativas.flatMap((a, i) => faltaProposito(a.proposito).map((k) => `${p.dia}, texto ${i + 1}: proposito.${k}`));
   if (p.eleccion) return fallas;
+  if (!esDiaDeVideo(p)) fallas.push(...alternativas.flatMap((a, i) => faltaPlaca(a).map((k) => `${p.dia}, placa ${i + 1}: placa.${k}`)));
   if (alternativas.length !== 3) fallas.push(`${p.dia}: hay ${alternativas.length} alternativas y tienen que ser tres`);
   if (alternativas.filter((a) => String(a.recomendada || '').trim()).length !== 1) {
     fallas.push(`${p.dia}: una sola alternativa lleva \`recomendada\` (por qué la recomendás)`);
@@ -173,7 +210,7 @@ function notaDe(p) {
 (async () => {
   const sinProposito = spec.posts.flatMap(controlarProposito);
   if (sinProposito.length) {
-    throw new Error('Reglas «primero el propósito» y «cada día, tres temas» de la skill:\n- ' + sinProposito.join('\n- ') +
+    throw new Error('Reglas «primero el propósito» y «cada día, tres placas» de la skill:\n- ' + sinProposito.join('\n- ') +
       '\nSi un tema no contesta las tres preguntas, no va: elegir otro.');
   }
   const repetidos = controlarTemas(spec.posts);
@@ -184,7 +221,8 @@ function notaDe(p) {
   // documento: un post aprobado sin cuadrada saldría cortado en LinkedIn, que es lo que se
   // quiso arreglar.
   const sinCuadrada = [];
-  for (const p of spec.posts) {
+  const conAlternativas = spec.posts.flatMap((p) => [p, ...(p.alternativas || []).filter((a) => a.placa && !p.eleccion).map((a) => postDe(p, a))]);
+  for (const p of conAlternativas) {
     const li = linkedinDe(p);
     if (li && li.error && li.video) {
       const mp4 = (p.video && p.video.archivo) || '<posts/AAAA-MM-DD-N.mp4>';
@@ -205,7 +243,7 @@ function notaDe(p) {
   for (const p of spec.posts) {
     const esHorizontal = (p.redes || []).join(' ').toLowerCase().includes('linkedin')
       && !(p.redes || []).join(' ').toLowerCase().includes('instagram');
-    const imagenes = await achicar(p.imagenes || [], esHorizontal ? 720 : 540);
+    const imagenes = await miniaturas(p.imagenes || [], esHorizontal ? 720 : 540);
     const ids = plantillasDe(p);
     // Una entrada por imagen, en el mismo orden: si una falla va `null` y el
     // panel esconde el botón de esa placa, sin correr las demás de lugar.
@@ -215,6 +253,19 @@ function notaDe(p) {
     // Claude como punto de partida cuando Juan pide regenerar. Si la rutina no
     // los anotó, el panel regenera igual, con el copy del posteo como contexto.
     const slots = Array.isArray(p.slots) ? p.slots : (p.slots ? [p.slots] : []);
+    // Las tres placas del día, cada una con todo lo que necesita el panel para aprobarla sola.
+    const alternativas = [];
+    for (const a of p.alternativas || []) {
+      const { placa, ...resto } = a;
+      if (!placa) { alternativas.push(resto); continue; }
+      const x = postDe(p, a), dibujos = [], cuadrada = p.eleccion ? null : linkedinDe(x);
+      for (const id of plantillasDe(x)) dibujos.push(await placaDe(id));
+      alternativas.push({ ...resto, armada: {
+        plantilla: x.plantilla, slots: x.slots, placas: dibujos, imagenes: await miniaturas(x.imagenes, 720),
+        info: { text: x.info.text, media: x.info.media, mediaAltText: x.info.mediaAltText },
+        ...(cuadrada ? { linkedin: cuadrada } : {}),
+      } });
+    }
     posts.push({
       dia: p.dia, hora: p.hora, redes: p.redes || [], plantilla: p.plantilla || '',
       nota: notaDe(p), esStory: !!p.esStory,
@@ -241,10 +292,11 @@ function notaDe(p) {
       ...(p.video && p.video.asset ? { video: { asset: String(p.video.asset), archivo: p.video.archivo || '',
         ...(p.video.spec ? { spec: p.video.spec } : {}),
         ...(p.video.motion ? { motion: { carpeta: String(p.video.motion.carpeta || '') } } : {}) } } : {}),
-      // Cada día llega con tres temas para que Juan elija en el panel: el video del jueves desde el
-      // 08/12/2026 y las placas desde el 28/12/2026 ({ tipo, titulo, guion, texto, proposito,
-      // recomendada }). La elección queda en `eleccion`.
-      ...(Array.isArray(p.alternativas) && p.alternativas.length ? { alternativas: p.alternativas, eleccion: p.eleccion || null } : {}),
+      // Cada día llega con tres temas para que Juan elija en el panel: el video del jueves, por
+      // texto ({ tipo, titulo, guion, texto, proposito, recomendada }), y las placas ya hechas
+      // (`placa` en el JSON de la semana, `armada` en el documento). Elegir una placa la aprueba.
+      // La elección queda en `eleccion`.
+      ...(alternativas.length ? { alternativas, eleccion: p.eleccion || null } : {}),
       // La cuadrada para LinkedIn ({ media, documento, titulo, portada }): al aprobar, el panel
       // crea el post de Instagram con la vertical (o el Reel) y su gemelo de LinkedIn con esto.
       ...(linkedinDe(p) ? { linkedin: linkedinDe(p) } : {}),
@@ -261,6 +313,10 @@ function notaDe(p) {
   fs.writeFileSync(outPath, JSON.stringify(doc));
   const kb = Math.round(Buffer.byteLength(JSON.stringify(doc)) / 1024);
   console.log(`OK → ${path.resolve(outPath)} (${posts.length} posts, ${kb} KB)`);
+  const porSubir = [...new Set(JSON.stringify(doc).match(/pendiente:[^"]+/g) || [])].map((x) => x.slice(10));
+  if (porSubir.length) {
+    console.log(`Falta subir ${porSubir.length} miniaturas de ${dirMiniaturas} con upload_asset y volver a correr con --assets: ${porSubir.join(', ')}`);
+  }
   // La base del artifact rechaza documentos de más de ~256 KB con un "invalid-argument" que no dice
   // por qué (pasó el 28/09/2026 con un carrusel de 4 placas: 255 KB a calidad 0,82).
   if (kb > 240) console.error('⚠️ El documento pasa los 240 KB y la base lo puede rechazar: bajar la calidad o el ancho de las placas.');

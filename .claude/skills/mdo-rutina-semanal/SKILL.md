@@ -6,7 +6,7 @@ description: Rutina semanal de posteos MDO Consultores. Corre los lunes pero NO 
 
 # Rutina semanal de posteos MDO Consultores
 
-Corre **los lunes a las 7:50 hs Argentina (UTC-3)**, dentro de la rutina «MDO - Automatizaciones Redes», para armar los posteos de la semana y cargarlos en el panel de aprobación de Dirección MDO. Nada va a Metricool hasta que Juan aprueba (paso 6). La misma rutina pasa de lunes a viernes a las 7:50, 13:50 y 19:50: el lunes (o el martes, si el lunes no llegó a cargar el panel) arma la semana; en las demás pasadas arma la placa o el video con el tema que Juan eligió y repone lo que regeneró en el panel (paso 7c).
+Corre **los lunes a las 7:50 hs Argentina (UTC-3)**, dentro de la rutina «MDO - Automatizaciones Redes», para armar los posteos de la semana y cargarlos en el panel de aprobación de Dirección MDO. Nada va a Metricool hasta que Juan aprueba (paso 6). La misma rutina pasa de lunes a viernes a las 7:50, 13:50 y 19:50: el lunes (o el martes, si el lunes no llegó a cargar el panel) arma la semana; en las demás pasadas arma el video con el texto que Juan eligió, hace otras tres placas si las pidió y repone lo que regeneró en el panel (paso 7c).
 
 ⚠️ **REGLA DURA — el lunes NO se publica nada.** El lunes es solo el día en que *corre* la rutina: lee el Gmail, arma el contenido y lo carga en el panel. El primer post de la semana sale el **miércoles**. ❌ Nunca un post con fecha de lunes.
 
@@ -127,26 +127,31 @@ Juan, 28/12/2026, sobre el viernes 01/01 («Plata entre empresas del mismo dueñ
 - **Se anota en cada post** de `posts/aprobacion-semana-NN.json`: `proposito: { pregunta, servicio, resultado, fuente }` (uno por alternativa). `aprobacion-doc.js` **frena** si falta, y el panel lo muestra en cada tarjeta. ❌ Ni las alternativas ni la nota llevan códigos de eje, de semana ni de plantilla: Juan la lee.
 - Una pieza social (un logro del equipo, pedida por Juan) es la única sin servicio: `proposito: { social: true }`.
 
-### 🗂️ Regla dura — cada día, tres temas para que Juan elija (desde el 28/12/2026) — manda sobre los pasos 2, 3, 3b y 3c
+### 🗂️ Regla dura — cada día, tres placas para que Juan elija (desde el 28/12/2026) — manda sobre los pasos 2, 3, 3b y 3c
 
 Juan, 28/12/2026: «de ahora en más, cada día, así como hiciste con el video, hacé con las publicaciones de cada día. Me ponés 3 alternativas cada día sobre 3 temas diferentes. Lo que vos digas que creas que pueden ser temas relevantes, ya sea una noticia, una solución de un servicio que provee la empresa u otras cosas. No te limites solo a lo que te digo yo».
 
-**1. El armado del lunes no renderiza ninguna placa.** Para cada día de la semana (miércoles, jueves, viernes y, en semanas pares, sábado) escribe **tres alternativas sobre tres temas distintos** y las carga en el panel (paso 7b). Las nueve o doce son todas distintas: ningún servicio se repite en la semana, ni un tema de los últimos 3 meses. `aprobacion-doc.js` frena si un día no trae tres, si se repite un servicio, si falta el propósito o si no hay una recomendada.
+Y ese mismo día, cuando le llegaron los tres temas en texto para armar la placa después: «Tirame los 3 temas con las 3 placas. Y yo lo elijo. Si no tengo que entrar 2 veces hasta que se genere la placa». **Entra una sola vez**: ve las tres placas, aprueba una y esa va a Metricool. Sólo el video del jueves se sigue eligiendo por texto.
+
+**1. El armado del lunes deja las tres placas hechas.** Para cada día de placa (miércoles, viernes y, en semanas pares, sábado) arma **tres alternativas sobre tres temas distintos, cada una con su placa renderizada, su cuadrada de LinkedIn y su texto del posteo completo**, y las carga en el panel (paso 7b). Para el jueves escribe tres textos de video, sin renderizar nada. Las nueve o doce son todas distintas: ningún servicio se repite en la semana, ni un tema de los últimos 3 meses. `aprobacion-doc.js` frena si un día no trae tres, si se repite un servicio, si falta el propósito o si no hay una recomendada.
 
 - **Todas pasan el filtro de propósito** (arriba). Una noticia lo pasa si dice qué le cambia a la empresa y qué hacemos nosotros.
 - **Los temas los propone la rutina con criterio propio**, sin limitarse a los ejemplos de Juan ni al turno. Sirven: una noticia, un servicio, un problema resuelto, una consulta que llegó, un plazo que se viene, una decisión que toma una empresa en esa época del año (cerrar el ejercicio, presupuestar, abrir otra actividad, sumar un socio), el carrusel de calendario la primera semana del mes. Que las tres de un día no sean del mismo tipo.
 - **El tipo del día ya no es fijo.** En el miércoles va por lo menos una noticia, si hay una que pase el filtro; en el viernes y el sábado puede ir cualquiera. Los números y las fechas van sólo si salen de la fuente de una noticia o de un plazo oficial; en lo demás sigue la regla del tip (sin montos, alícuotas ni fechas).
 - **Una sola lleva `recomendada`**: por qué la elegiría la rutina, en una o dos frases para Juan (qué consulta contesta, por qué esa semana). Va primera.
 
-Cada alternativa de placa: `{ tipo, titulo, guion, texto, proposito, recomendada }`. `titulo` es el título de la placa; `guion`, los renglones que se leen en la placa (3 o 4, cortos); `texto`, cómo arranca el posteo. Las del jueves siguen como dice «El video del jueves» (cuatro frases), también con `proposito` y una `recomendada`.
+Cada alternativa de placa: `{ tipo, titulo, guion, texto, proposito, recomendada, placa }`. `titulo` es el título de la placa; `guion`, los renglones que se leen en la placa; `texto`, cómo arranca el posteo; `placa` es la pieza terminada: `{ plantilla, slots: [{…}], imagenes: ["posts/AAAA-MM-DD-N.png"], info: { text, media: ["<URL con el sha del commit>"], mediaAltText } }`. `aprobacion-doc.js` frena si a una le falta algo. Las del jueves siguen como dice «El video del jueves» (cuatro frases, sin `placa`), también con `proposito` y una `recomendada`.
 
-**2. Juan elige en el panel** (`eleccion: { indice, cuando, pedido }`, o `indice: -1` si pide otras tres).
+- **Archivos**: `AAAA-MM-DD-N.png`, `…-Nb.png` y `…-Nc.png`, los tres con `--cuadrada`. Las que Juan no elige quedan en el repo y no salen.
+- **Las tres del día, con diseños distintos** (mapa del kit, sin las bloqueadas, las menos usadas) y que ninguna repita el fondo de la placa vecina: Juan compara tres placas, no tres textos sobre el mismo diseño. Mirar las tres y sus cuadradas, y releer cada una como cliente, antes de cargarlas.
 
-**3. La pasada siguiente arma la placa** con esa alternativa (paso 7c, «La placa elegida») y vuelve al panel para que la apruebe. Recién ahí va a Metricool.
+**2. Juan aprueba una en el panel** («Aprobar esta y mandar a Metricool»): el panel pone esa placa en el post, crea los dos posts en Metricool (Instagram y el gemelo cuadrado de LinkedIn) y las otras dos no salen. Queda `eleccion: { indice, cuando, pedido }` y el `id` de Metricool. La rutina no tiene que armar nada.
 
-**4. Si no eligió a tiempo**: la última pasada del día anterior (19:44: martes para el miércoles, jueves para el viernes, viernes para el sábado) arma la **recomendada**, la deja **sin aprobar** y se lo dice en una línea. Nunca sale nada que no haya aprobado. El video del jueves no se arma sin elección. En la pasada de las 13:44 de ese mismo día, recordárselo en una línea.
+**3. Si quiere cambiarle algo** («Cambiarle algo», o si aprueba con un cambio escrito): no se publica. Se abre Regenerar con esa placa, él acepta la versión nueva y la aprueba ahí mismo; la pasada siguiente la renderiza y la manda (paso 7c, `pendienteImagen`). Si pide otras tres (`indice: -1`), la pasada siguiente arma otras tres **con sus placas**.
 
-**5. El historial y `temas_previos` se escriben cuando se arma la placa**, no el lunes: lo que Juan no eligió no se usó y puede volver a ofrecerse a las 4 semanas. Anotar en `aprendizaje.json` qué eligió y entre qué (tipo y tema): con varias semanas se ve qué le gusta.
+**4. Si no eligió**: no sale nada. En la pasada de las 13:44 del día anterior (martes para el miércoles, jueves para el viernes, viernes para el sábado), recordárselo en una línea. El video del jueves no se arma sin elección.
+
+**5. El historial y `temas_previos` se escriben cuando Juan aprobó una** (el post trae `id` y `eleccion.indice` 0, 1 o 2, y todavía no tiene su entrada), en la pasada siguiente, no el lunes: lo que no eligió no se usó y puede volver a ofrecerse a las 4 semanas. El `slot` dice lo que es la pieza, no el día: `noticia` sólo si eligió una noticia (la web publica como novedad lo que tiene ese slot); si no, `gestion` o `spotlight`. Anotar en `aprendizaje.json` qué eligió y entre qué (tipo y tema): con varias semanas se ve qué le gusta.
 
 ### ⚠️ Regla dura — cada placa se entiende sola, para un cliente que no es contador (desde el 22/12/2026)
 
@@ -517,7 +522,7 @@ Levantar todos los threads y leer el primer mensaje de cada uno (asunto + cuerpo
 
 ### 2. Elegir la noticia de la semana
 
-> Desde el 28/12/2026 cada día lleva **tres alternativas** (regla «cada día, tres temas»). La noticia de este paso es una de ellas, y lo que dicen los pasos 2b, 3, 3b y 3c sobre plantillas y slots se usa **cuando Juan ya eligió**.
+> Desde el 28/12/2026 cada día lleva **tres alternativas** (regla «cada día, tres placas»). La noticia de este paso es una de ellas, y lo que dicen los pasos 2b, 3, 3b y 3c sobre plantillas y slots vale para cada una de las tres.
 
 **Primero, el filtro de propósito** (regla dura de arriba): se descarta toda noticia que no le cambie nada concreto a la empresa hoy (un plan, un anuncio, un cronograma por salir) o en la que el estudio no tenga un servicio que ofrecer. La placa dice también qué hacemos nosotros con esa novedad.
 
@@ -1276,14 +1281,16 @@ El panel **no se republica**: lee el documento `paneles/publicaciones` de la bas
 - `linkedin` (desde el 10/12/2026): **no hace falta escribirlo**. `aprobacion-doc.js` lo arma solo para cada post que va a Instagram y LinkedIn: toma cada URL de `info.media`, le pone `-cuadrada` (`…/posts/YYYY-MM-DD-N-cuadrada.png`, o `-cuadrada.mp4` con su `-cuadrada-portada.png` si es el video) y controla que el archivo exista y esté en el mismo commit de la URL. Si falta, **frena** y muestra el comando de `render.js --cuadrada` con los slots del post (o el de `video-cuadrado.js`, si es el video): correrlo, commitear y pushear, poner en `info.media` la URL del commit nuevo y volver a correr. Sólo para un carrusel se puede escribir `"linkedin": {"titulo": "..."}`: el título del documento en LinkedIn (si no, la primera línea del texto).
 - `proposito` (**obligatorio** desde el 28/12/2026): `{ pregunta, servicio, resultado, fuente }`, las respuestas del filtro de propósito; va uno dentro de cada alternativa. Si falta, `aprobacion-doc.js` frena. `nota` queda sólo para algo más que Juan tenga que saber, en palabras simples.
 - `info`: el objeto completo que armó el paso 6 (el que antes se mandaba a `createScheduledPost`), con `publicationDate`, `media` apuntando a la URL pública ya pusheada, `providers` y los `...Data` de cada red.
-- **Todos los posts del lunes van sin placa ni video** (el jueves desde el 08/12/2026, los demás desde el 28/12/2026): `uuid` (`YYYY-MM-DD-N`), `alternativas` (tres `{tipo, titulo, guion, texto, proposito}`, una con `recomendada`), `eleccion: null`, `imagenes: []`, `slots: []`, `plantilla: ''`, `nota` corta e `info` con la fecha y la hora del día, `media: []` y `text: ''`. `instagramData.type` es `'REEL'` en el jueves (así el panel sabe que es el video) y `'POST'` en los demás. El panel muestra las tres para elegir; la placa o el video se arma después (7c). Ejemplo completo: el viernes de `posts/aprobacion-semana-53.json`.
+- **Los posts del lunes** llevan `uuid` (`YYYY-MM-DD-N`), `alternativas` (tres, una con `recomendada`), `eleccion: null`, `imagenes: []`, `slots: []`, `plantilla: ''`, `nota: ''` e `info` con la fecha y la hora del día, `media: []` y `text: ''`. La placa, el texto y la `media` de cada opción van dentro de su `placa` (regla «cada día, tres placas»). `instagramData.type` es `'REEL'` en el jueves (así el panel sabe que es el video, que va sin `placa`) y `'POST'` en los demás. Ejemplo completo: el viernes de `posts/aprobacion-semana-53.json`.
 - **Sin** `id`, `uuid` ni `plannerUrl`: el post todavía no está en Metricool. `scripts/aprobacion-doc.js` le pone como clave local el nombre de la placa, y el panel guarda el id y el uuid de Metricool cuando Juan lo aprueba.
 
 **2. Generar el documento del panel** (achica las placas a JPEG chicos y arma el JSON que lee el panel):
 
 ```bash
-node scripts/aprobacion-doc.js posts/aprobacion-semana-NN.json out/paneles-publicaciones.json
+node scripts/aprobacion-doc.js posts/aprobacion-semana-NN.json out/paneles-publicaciones.json --miniaturas out/mini
 ```
+
+Con tres placas por día las miniaturas no entran en el documento (el límite es de 256 KB), así que van como assets: el comando las deja en `out/mini` y dice cuáles faltan subir. Subirlas con `upload_asset` a Dirección MDO (`shared_live: "users"`), escribir `out/assets.json` con `{ "<archivo>.jpg": "/_blob/<id>" }` y volver a correrlo agregando `--assets out/assets.json`. No tiene que quedar ningún `pendiente:` en el documento.
 
 **3. Guardarlo en la base de Dirección MDO con la herramienta `Artifact`, en dos llamadas:**
 
@@ -1310,18 +1317,14 @@ Esto lo hace la rutina **«MDO - Automatizaciones Redes»** en cada pasada (de l
 
 Cuando Juan acepta una versión regenerada, el panel deja en el post el campo **`pendienteImagen`** (`{cuando, pedido, plantillas, slots}`, y en un post con video de receta también `video`, la receta nueva, que ya pasó a `video.spec`) y, si Juan lo aprueba, **`aprobado: true`**. En un post con video de Motion (`video.motion`, desde el 02/11/2026) el panel regenera la placa y el texto, y el video lo rehace esta pasada (punto 3). La placa nueva no puede viajar sola: Metricool sólo acepta URLs públicas y una página publicada no puede publicar una. Si el post ya estaba en Metricool (posts de antes del 24/09/2026, o uno que Juan aprobó y después regeneró), el panel le cambia el texto allá y lo deja **en pausa** (borrador) hasta que llegue la placa.
 
-**Antes que nada, el video elegido** (desde el 08/12/2026): si un post trae `eleccion` y no tiene `video.asset`, armar el video con esa alternativa (o escribir tres nuevas si `indice` es -1), como dice el punto 3 de «El video del jueves», con la revisión final del paso 4d antes de subirlo. Si no hay ni eso, ni una placa elegida, ni `pendienteImagen`, terminar en una línea.
+**Antes que nada, el video elegido** (desde el 08/12/2026): si un post trae `eleccion` y no tiene `video.asset`, armar el video con esa alternativa (o escribir tres nuevas si `indice` es -1), como dice el punto 3 de «El video del jueves», con la revisión final del paso 4d antes de subirlo. Si no hay ni eso, ni nada de «La placa elegida», ni `pendienteImagen`, terminar en una línea.
 
-**La placa elegida** (desde el 28/12/2026): si un post con `alternativas` trae `eleccion`, no es el del jueves y tiene `imagenes` vacío:
+**La placa elegida** (desde el 28/12/2026): los posts con `alternativas` que no son el del jueves llegan con las tres placas hechas, y es el panel el que manda la que Juan aprueba. A esta pasada le queda:
 
-- Con `indice` 0, 1 o 2:
-  1. Elegir la plantilla con el mapa del kit (la que mejor muestra ese contenido, no bloqueada, la menos usada, que no repita el fondo de la placa vecina) y completar los slots con el `titulo` y el `guion` de la alternativa y el `pedido`. Las palabras son las que Juan eligió; sólo se acortan si no entran.
-  2. Escribir `info.text` completo (paso 7) y `mediaAltText`; pasar todo por `revisar-textos.js`.
-  3. Renderizar con `--cuadrada`, mirar las dos y releer como cliente (regla «se entiende sola»). Commitear y pushear a `main`; comprobar que las URLs den 200.
-  4. En el documento del panel: `imagenes` (la miniatura, subida como asset), `placas`, `slots`, `plantilla`, `info.media` con la URL del commit, `linkedin` = lo que imprime `linkedin-cuadrada.js --campo`, `nota` corta («Con el tema que elegiste») y `aprobado: false`. `alternativas` y `eleccion` quedan como registro. Lo más simple: completar el post en `posts/aprobacion-semana-NN.json`, correr `aprobacion-doc.js` y pasar **sólo ese post** al documento vivo, sin tocar los demás.
-  5. Anotar historial, `temas_previos` y aprendizaje, y avisarle a Juan en una línea que ya la puede aprobar, con la imagen.
-- Con `indice: -1`: escribir otras tres (ninguna de las anteriores) con el `pedido`, y borrar la `eleccion`.
-- **Sin `eleccion` en la última pasada del día anterior**: armar la recomendada, sin aprobar (regla «cada día, tres temas», punto 4).
+- **Trae `id` y `eleccion.indice` 0, 1 o 2, y no está en el historial**: anotar historial, `temas_previos` y aprendizaje (regla «cada día, tres placas», punto 5). No hay que renderizar ni tocar Metricool.
+- **`eleccion.indice: -1`**: armar otras tres (ninguna de las anteriores) con el `pedido`, con sus placas, cuadradas y textos como el lunes; pasar **sólo ese post** al documento vivo, con `eleccion: null`, y avisarle en una línea con las tres placas adjuntas.
+- **`pendienteImagen`** (le cambió algo): el procedimiento de abajo, como cualquier placa regenerada.
+- **Sin elegir**: nada, salvo el recordatorio de las 13:44 del día anterior (punto 4).
 
 Procedimiento:
 
@@ -1402,7 +1405,7 @@ La lista de servicios, con la página de la web de cada uno, está en la **secci
 
 ### 9. Verificación final (OBLIGATORIA)
 
-1. **El panel tiene todos los posts de la semana**: releer `paneles/publicaciones` y contar contra la tabla del paso 6. El lunes, cada uno con sus tres alternativas y una recomendada; los que ya tienen placa o video, con `info.media` apuntando a una URL que responde 200, `placas` y `slots`.
+1. **El panel tiene todos los posts de la semana**: releer `paneles/publicaciones` y contar contra la tabla del paso 6. El lunes, cada uno con sus tres alternativas y una recomendada (las de placa, con la imagen de cada una a la vista); toda `info.media`, también la de cada alternativa, apuntando a una URL que responde 200, `placas` y `slots`.
 2. **Nada nuevo en Metricool**: `getScheduledPosts` de miércoles a sábado no tiene que traer posts de esta semana creados por la rutina. Si aparece alguno, es un error (la rutina no crea posts desde el 24/09/2026): avisarle a Juan cuál borrar, con su `plannerUrl`, porque no hay herramienta para borrar.
 3. **Ningún post con fecha de lunes.**
 
@@ -1412,7 +1415,7 @@ Cuando todos los drafts estén creados y el historial escrito:
 
 1. Reportar al usuario en chat (si la sesión es interactiva) o por log:
    - **Aclarar primero que el lunes no se publica nada** — solo corrió la rutina.
-   - Los tres temas de cada día, **uno por renglón y en palabras simples**, con el recomendado marcado y hasta cuándo puede elegir (el miércoles, hasta el martes a la noche). Sin códigos de plantilla.
+   - Los tres temas de cada día, **uno por renglón y en palabras simples**, con el recomendado marcado, las placas adjuntas y hasta cuándo puede elegir (el miércoles, hasta el martes a la noche). Sin códigos de plantilla.
    - **Nada está en Metricool todavía**: se manda recién cuando Juan aprueba en el panel.
    - **El video de la semana**: qué post fue y si quedó listo como video. Si algo falló, qué y cómo se corrige: el post en video no sale con el PNG (Juan, 02/11/2026: «es video o nada»). Si fue una historia, recordarle que **si la quiere en Destacadas la agrega a mano desde la app** después de que se publique.
    - **Dónde aprobar**: "Los posts están en Dirección MDO → Marketing → Publicaciones (https://claude.ai/code/artifact/5c6970b0-11fd-4148-a1b6-abf5eabf6790#publicaciones). Tocá Aprobar en los que quieras que salgan: recién ahí se mandan a Metricool, programados. Lo que no apruebes no se publica."

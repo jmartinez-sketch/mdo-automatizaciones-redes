@@ -86,6 +86,8 @@ if (require.main === module) {
       for (const [i, alt] of (Array.isArray(p.alternativas) ? p.alternativas : []).entries()) {
         const lineas = [alt.titulo, alt.texto, ...(alt.guion || []).map((g) => String(g).replace(/^\d+(,\d+)? s · /, ''))].filter(Boolean);
         textos.push(...deCopy(lineas.join('\n'), `${dia} · alternativa ${i + 1}`));
+        if (alt.placa && alt.placa.slots) textos.push(...deSlots(alt.placa.slots, `${dia} · placa ${i + 1}`));
+        if (alt.placa && alt.placa.info && alt.placa.info.text) textos.push(...deCopy(alt.placa.info.text, `${dia} · texto ${i + 1}`));
       }
     }
   }

@@ -201,7 +201,9 @@
         "motion": {
           "carpeta": "posts/2026-12-31-3-motion"
         }
-      }
+      },
+      "aprobado": true,
+      "id": 490124878
     },
     {
       "uuid": "2027-01-01-4",
@@ -211,7 +213,7 @@
         "Instagram",
         "LinkedIn"
       ],
-      "nota": "Tres temas distintos para el viernes. Con el que elijas armo la placa y vuelve acá para que la apruebes.",
+      "nota": "",
       "info": {
         "text": "",
         "draft": true,
@@ -267,6 +269,31 @@
             "servicio": "Estudio contable para empresas",
             "resultado": "el traspaso hecho por nosotros, sin presentaciones ni libros atrasados",
             "fuente": "pregunta frecuente de nuestra web"
+          },
+          "placa": {
+            "plantilla": "po-04",
+            "slots": [
+              {
+                "VOLANTA": "Estudio contable para empresas",
+                "TITULAR_1": "Empezar el año con otro estudio contable",
+                "ITEM_1": "Coordinamos con el estudio anterior",
+                "ITEM_2": "Pasamos los accesos a ARCA",
+                "ITEM_3": "Presentaciones y libros, sin cortes",
+                "ITEM_4": "Primera reunión sin cargo"
+              }
+            ],
+            "imagenes": [
+              "posts/2027-01-01-4.png"
+            ],
+            "info": {
+              "text": "Cambiar de estudio contable no frena a la empresa.\n\nNos ocupamos del traspaso: pedimos la información y los papeles de trabajo al estudio anterior, pasamos los accesos a ARCA y a los demás organismos, y seguimos con las presentaciones y los libros.\n\nDe ahí en más, a tu empresa la atienden un socio responsable y un equipo asignado, con un abono mensual fijo.\n\nEmpezamos con una primera reunión, sin cargo, y te mandamos la propuesta por escrito. Feliz año.\n\n—\n\nEscribinos: mdo-consultores.com.ar/servicios/estudio-contable-para-empresas\n\n#MDOConsultores #EstudioContable #GestiónPyME #Empresas",
+              "media": [
+                "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/e8b58c2797d4d3c4668f4007f42359e2e985ac8c/posts/2027-01-01-4.png"
+              ],
+              "mediaAltText": [
+                "Estudio contable para empresas. Empezar el año con otro estudio contable: coordinamos con el estudio anterior; pasamos los accesos a ARCA; presentaciones y libros, sin cortes; primera reunión sin cargo."
+              ]
+            }
           }
         },
         {
@@ -275,8 +302,8 @@
           "guion": [
             "Ventas, costos y caja, mes a mes",
             "Lo real contra lo que habías previsto",
-            "Un tablero claro, que revisamos con vos",
-            "Las decisiones, sin esperar al balance"
+            "Qué producto o cliente deja ganancia",
+            "Armamos el reporte y lo revisamos con vos."
           ],
           "texto": "El balance llega una vez por año. Cuánto gana tu empresa se puede saber todos los meses.",
           "proposito": {
@@ -284,16 +311,44 @@
             "servicio": "Asesoramiento Estratégico y Financiero",
             "resultado": "un reporte mensual para decidir precios, gastos e inversiones",
             "fuente": "pregunta frecuente de nuestra web"
+          },
+          "placa": {
+            "plantilla": "po-24",
+            "slots": [
+              {
+                "VOLANTA": "Control de gestión",
+                "TITULAR_1": "Saber todos los meses",
+                "TITULAR_2": "cuánto gana la empresa",
+                "ITEM_1": "Ventas, costos y caja, mes a mes",
+                "ITEM_2": "Lo real contra lo que habías previsto",
+                "ITEM_3": "Qué producto o cliente deja ganancia",
+                "CIERRE": "Armamos el reporte y lo revisamos con vos."
+              }
+            ],
+            "imagenes": [
+              "posts/2027-01-01-4b.png"
+            ],
+            "info": {
+              "text": "El balance llega una vez por año. Cuánto gana tu empresa se puede saber todos los meses.\n\nVender más no siempre es ganar más. Para verlo hacen falta tres cosas: las ventas, los costos y la caja de cada mes; la comparación con lo que la empresa había previsto; y qué productos o clientes dejan ganancia.\n\nNosotros lo armamos. Partimos de la información que ya tenés, definimos con vos qué mirar y preparamos un reporte que revisamos juntos. Sirve para decidir precios, gastos e inversiones sin esperar al balance.\n\n—\n\nEscribinos: mdo-consultores.com.ar/servicios/asesoramiento-estrategico-financiero\n\n#MDOConsultores #ControlDeGestión #GestiónPyME #Empresas",
+              "mediaAltText": [
+                "Control de gestión. Saber todos los meses cuánto gana la empresa: ventas, costos y caja, mes a mes; lo real contra lo que habías previsto; qué producto o cliente deja ganancia. Armamos el reporte y lo revisamos con vos."
+              ],
+              "media": [
+                "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/e54039b56c087948d9c8017163b5bc9f22b758ee/posts/2027-01-01-4b.png"
+              ]
+            }
           }
         },
         {
           "tipo": "Servicio · Empresas del exterior",
           "titulo": "Abrir en Argentina una empresa de otro país",
           "guion": [
-            "Armamos la sociedad o inscribimos la empresa",
-            "Representante legal y domicilio en el país",
+            "Armamos la sociedad argentina",
+            "Representante legal en el país",
+            "Domicilio legal y fiscal",
             "Obtenemos la CUIT",
-            "Contabilidad, impuestos y sueldos, con un abono mensual"
+            "Contabilidad, impuestos y sueldos",
+            "Reportes a la casa matriz"
           ],
           "texto": "Una empresa de otro país puede operar en Argentina con todo resuelto en un solo estudio.",
           "proposito": {
@@ -301,6 +356,33 @@
             "servicio": "Empresas del exterior en Argentina",
             "resultado": "la empresa funcionando acá, con un solo estudio a cargo",
             "fuente": "consultas que nos llegan"
+          },
+          "placa": {
+            "plantilla": "sv-07",
+            "slots": [
+              {
+                "VOLANTA": "Empresas del exterior en Argentina",
+                "TITULAR_1": "Abrir en Argentina una empresa de otro país",
+                "ITEM_1": "Armamos la sociedad argentina",
+                "ITEM_2": "Representante legal en el país",
+                "ITEM_3": "Domicilio legal y fiscal",
+                "ITEM_4": "Obtenemos la CUIT",
+                "ITEM_5": "Contabilidad, impuestos y sueldos",
+                "ITEM_6": "Reportes a la casa matriz"
+              }
+            ],
+            "imagenes": [
+              "posts/2027-01-01-4c.png"
+            ],
+            "info": {
+              "text": "Una empresa de otro país puede operar en Argentina con todo resuelto en un solo estudio.\n\nPara empezar hace falta una sociedad argentina, inscribirla, tener un representante legal y un domicilio en el país, y obtener la CUIT. Coordinamos todo el proceso y podemos asumir la representación legal y el domicilio.\n\nDespués seguimos con la contabilidad, los impuestos y los sueldos, con un abono mensual fijo y un socio a cargo de la cuenta. A la casa matriz le reportamos en inglés, en el formato del grupo.\n\n—\n\nEscribinos: mdo-consultores.com.ar/servicios/empresas-del-exterior\n\n#MDOConsultores #EmpresasDelExterior #InvertirEnArgentina #Sociedades",
+              "mediaAltText": [
+                "Empresas del exterior en Argentina. Abrir en Argentina una empresa de otro país: armamos la sociedad argentina; representante legal en el país; domicilio legal y fiscal; obtenemos la CUIT; contabilidad, impuestos y sueldos; reportes a la casa matriz."
+              ],
+              "media": [
+                "https://raw.githubusercontent.com/jmartinez-sketch/mdo-automatizaciones-redes/e54039b56c087948d9c8017163b5bc9f22b758ee/posts/2027-01-01-4c.png"
+              ]
+            }
           }
         }
       ]
